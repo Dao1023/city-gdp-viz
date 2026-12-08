@@ -8,3 +8,6 @@ node_modules/
 Thumbs.db
 build/*.png
 build/preview.png
+recon/missing/work/
+recon/cache/
+recon/work/

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>中国城市 GDP 增速 · 1995–2025</title>
 <meta name="description" content="296 个地级市 1995–2025 年 GDP 增速的逐年地图与折线图，数据整理自 CEIC 汇编的各地统计口径。">
-<link rel="stylesheet" href="assets/style.css?v=10">
+<link rel="stylesheet" href="assets/style.css?v=11">
 </head>
 <body>
 
@@ -36,7 +36,10 @@
       <input id="slider" type="range" min="0" max="30" step="1" value="5" aria-label="年份">
       <div class="ticks" id="ticks"></div>
     </div>
-    <label class="switch"><input type="checkbox" id="smooth"><span>3 年复合</span></label>
+    <div class="winctl">
+      <div class="winhd">窗口 <b id="winN">3</b> 年<span id="winrange">2022–2024 · 复合</span></div>
+      <input id="win" type="range" min="1" max="10" step="1" value="3" aria-label="滑动窗口年数">
+    </div>
     <label class="switch"><input type="checkbox" id="zero"><span>以 0 为中点</span></label>
   </div>
 </div>
@@ -49,11 +52,26 @@
     <div class="legend" id="legend">
       <div class="lg-title" id="lgtitle">2024 年名义增速</div>
       <svg id="lgbar" viewBox="0 0 240 12" preserveAspectRatio="none"></svg>
-      <div class="lg-scale"><span>低于中位</span><span>高于中位</span></div>
+      <div class="lg-scale"><span id="lgleft">0%</span><span id="lgright">10%</span></div>
       <div class="lg-note" id="lgnote">中点 = 当年 293 城增速中位数 5.2%</div>
       <div class="lg-nodata"><i></i>自治州 / 地区 / 盟：无公开年度序列</div>
     </div>
     <div class="tip" id="tip" hidden></div>
+    <button class="cfgbtn" id="cfgbtn">配色 <em id="cfgState">自适应</em></button>
+    <div class="cfgpanel" id="cfgpanel" hidden>
+      <div class="cfgt">色阶设置</div>
+      <div class="cfgr"><label>低端</label><input id="cfgLo" type="number" step="0.1" placeholder="自动"><span>%</span><input id="cfgClo" type="color" value="#08306b"></div>
+      <div class="cfgr"><label>中点</label><input id="cfgMid" type="number" step="0.1" placeholder="中位数"><span>%</span><i></i></div>
+      <div class="cfgr"><label>高端</label><input id="cfgHi" type="number" step="0.1" placeholder="自动"><span>%</span><input id="cfgChi" type="color" value="#cb181d"></div>
+      <div class="cfgnote">中点必须落在两端之间；留空 = 自动（当年中位数 ± 自适应半幅）。</div>
+      <div class="cfgbtns"><button id="cfgReset">重置为自适应</button><button id="cfgClose">收起</button></div>
+    </div>
+    <div class="zoombox">
+      <button id="zin" title="放大" aria-label="放大">＋</button>
+      <button id="zout" title="缩小" aria-label="缩小">－</button>
+      <button id="zreset" title="复位" aria-label="复位">⟲</button>
+      <span id="zoomlevel"></span>
+    </div>
   </section>
 
   <aside class="side">
@@ -94,8 +112,8 @@
   </ul>
 </footer>
 
-<script src="data/cities.js?v=10"></script>
-<script src="data/geo.js?v=10"></script>
-<script src="assets/app.js?v=10"></script>
+<script src="data/cities.js?v=11"></script>
+<script src="data/geo.js?v=11"></script>
+<script src="assets/app.js?v=13"></script>
 </body>
 </html>

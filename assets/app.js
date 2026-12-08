@@ -13,12 +13,11 @@
   const BROKEN = 0.6;                    // |名义增速| 超过 60% 视为口径断裂
   const byId = new Map(CITIES.map(c => [c.i, c]));
 
-  /* ---------- 派生：增速 ---------- */
-  const gRaw = new Map(), gSmo = new Map(), pgArr = new Map();
+  /* ---------- 派生：逐年增速 ---------- */
+  const gRaw = new Map(), pgArr = new Map(), badMap = new Map();
   let LEVEL_FIX = 0;                      // 被判定为"单年数值不衔接"而剔除的观测数
   for (const c of CITIES) {
     const raw = new Array(YEARS.length).fill(null);
-    const smo = new Array(YEARS.length).fill(null);
     const bad = new Array(YEARS.length).fill(false);
     // 单年数值与前后两年都hooked不上（如宝鸡 2024 = 1234.7，而 2023/2025 都在 2640 上下），
     // 不是增速事件而是录入/口径错误，直接判为缺失，否则会同时伪造出 -53% 和 +114% 两个假信号。
@@ -38,28 +37,48 @@
         raw[k] = Math.abs(g) > BROKEN ? null : g;
       }
     }
-    for (let k = 0; k < YEARS.length; k++) {
-      const a = raw[k - 2], b = raw[k - 1], d = raw[k];
-      // 三年复合要求这三个年增速都有效，断裂会自动传导成空值
-      smo[k] = (k >= 3 && a != null && b != null && d != null)
-        ? Math.pow((1 + a) * (1 + b) * (1 + d), 1 / 3) - 1 : null;
-    }
-    gRaw.set(c.i, raw); gSmo.set(c.i, smo);
+    gRaw.set(c.i, raw); badMap.set(c.i, bad);
     pgArr.set(c.i, c.pg || []);
+  }
+
+  /* ---------- 滑动窗口：N 年复合增速 CAGR ---------- */
+  // 用首末年的水平值算 (b/a)^(1/N)-1，而不是把逐年增速连乘：中间年份的缺口不会拖累结果，
+  // 口径也与官方"年均增长 X%"一致。窗口 1 年退化为逐年增速。
+  const winCache = new Map();
+  function cagrSeries(win) {
+    let m = winCache.get(win);
+    if (m) return m;
+    m = new Map();
+    for (const c of CITIES) {
+      const v = c.v, bad = badMap.get(c.i), out = new Array(YEARS.length).fill(null);
+      for (let k = win; k < YEARS.length; k++) {
+        const a = v[k - win], b = v[k];
+        if (a == null || b == null || a <= 0 || b <= 0) continue;
+        if (bad[k - win] || bad[k]) continue;          // 端点本身是断裂值，不用它算窗口
+        const g = Math.pow(b / a, 1 / win) - 1;
+        out[k] = Math.abs(g) > BROKEN ? null : g;
+      }
+      m.set(c.i, out);
+    }
+    winCache.set(win, m);
+    return m;
   }
 
   /* ---------- 状态 ---------- */
   const S = {
     k: 34,                 // 2024
-    smooth: false,
-    zero: false,
+    win: 3,                // 滑动窗口年数：3 表示 2022–2024 的复合增速
+    zero: false,           // 中点固定为 0
+    cfg: { lo: null, mid: null, hi: null, cLo: '#08306b', cHi: '#cb181d', on: false },
+    zoom: { s: 1, tx: 0, ty: 0 },
+    moved: false,
     pinned: [],            // adcode 数组，按加入顺序
     hover: null,
     card: null,
     playing: false,
     timer: null,
   };
-  const MAX_PIN = 6;
+  const MAX_PIN = 6, MAX_WIN = 10;
 
   /* ---------- 工具 ---------- */
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -72,23 +91,41 @@
     if (v >= 1000) return Math.round(v).toLocaleString('zh-CN') + ' 亿';
     return Math.round(v).toLocaleString('zh-CN') + ' 亿';
   }
-  const growthOf = (id, k) => (S.smooth ? gSmo : gRaw).get(id)[k];
+  const growthOf = (id, k) => (S.win === 1 ? gRaw : cagrSeries(S.win)).get(id)[k];
 
-  /* ---------- 色阶 ---------- */
-  const NEG = ['#08306b', '#08519c', '#2171b5', '#4292c6', '#6baed6', '#9ecae1', '#c6dbef', '#eff3ff'];
-  const POS = ['#fee5d9', '#fcbba1', '#fc9272', '#fb6a4a', '#ef3b2c', '#cb181d', '#a50f15'];
-  const MID = '#f7f7f7';
+  /* ---------- 色阶（两端可配置） ---------- */
+  const NODATA = '#e9e9e6';
+  const MID = [247, 247, 247];
   const hex2rgb = h => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
   const rgb2hex = a => '#' + a.map(x => clamp(Math.round(x), 0, 255).toString(16).padStart(2, '0')).join('');
-  const rampN = NEG.map(hex2rgb), rampP = POS.map(hex2rgb), midRGB = hex2rgb(MID);
-  function blend(stops, t) {
-    if (t <= 0) return rgb2hex(midRGB);
-    const x = clamp(t, 0, 1) * (stops.length - 1), i = Math.floor(x), f = x - i;
-    if (i >= stops.length - 1) return rgb2hex(stops[stops.length - 1]);
-    const a = stops[i], b = stops[i + 1];
-    return rgb2hex([a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f]);
+  const lerp3 = (a, b, f) => [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f];
+
+  // 当前生效的色阶：两端数值、中点数值、两端颜色都可以被用户覆盖
+  let SCALE = { lo: -0.1, mid: 0, hi: 0.1 };
+  function resolveScale(st) {
+    const cfg = S.cfg;
+    cfg.on = cfg.lo != null || cfg.mid != null || cfg.hi != null;
+    const med = st.med == null ? 0 : st.med;
+    const mid = cfg.mid != null ? cfg.mid : (S.zero ? 0 : med);
+    // 自适应半幅：以当年 90 分位到中位数的距离为准，保证每一帧都能用满色阶
+    const auto = S.zero ? 0.15 : Math.max(0.02, Math.min(0.25, (st.q90 == null ? 0.1 : st.q90) - med));
+    let lo = cfg.lo != null ? cfg.lo : (S.zero ? -0.10 : mid - auto);
+    let hi = cfg.hi != null ? cfg.hi : mid + auto;
+    if (!(lo < mid)) lo = mid - 0.002;   // 中点必须严格落在两端之间，否则色阶会反向
+    if (!(hi > mid)) hi = mid + 0.002;
+    SCALE = { lo, mid, hi };
   }
-  const colorFor = (t) => t >= 0 ? blend(rampP, t) : blend(rampN, -t);
+  function colorAt(v) {
+    if (v == null) return NODATA;
+    const { lo, mid, hi } = SCALE;
+    const cLo = hex2rgb(S.cfg.cLo), cHi = hex2rgb(S.cfg.cHi);
+    if (v <= mid) {
+      const f = clamp((v - lo) / (mid - lo), 0, 1);
+      return rgb2hex(lerp3(cLo, MID, Math.pow(f, 0.8)));
+    }
+    const f = clamp((v - mid) / (hi - mid), 0, 1);
+    return rgb2hex(lerp3(MID, cHi, Math.pow(f, 0.8)));
+  }
 
   /* ---------- 当年统计 ---------- */
   function yearStats(k) {
@@ -112,23 +149,27 @@
   /* ---------- 地图 ---------- */
   const mapSvg = document.getElementById('map');
   const pathOf = new Map();
+  let zoomer = null;
   function buildMap() {
+    zoomer = svgEl('g', { id: 'zoomer' });
+    mapSvg.appendChild(zoomer);
     const bg = svgEl('path', { d: (window.GEO_BG && window.GEO_BG.d) || '', class: 'bg' });
-    mapSvg.appendChild(bg);
+    zoomer.appendChild(bg);
     const gCities = svgEl('g', {});
-    mapSvg.appendChild(gCities);
+    zoomer.appendChild(gCities);
     for (const c of CITIES) {
       const geo = G.cities[c.i];
       if (!geo) continue;
       const p = svgEl('path', { d: geo.d, class: 'city', 'data-id': c.i });
       p.addEventListener('mouseenter', () => onHoverCity(c.i, true));
       p.addEventListener('mouseleave', () => onHoverCity(null, true));
-      p.addEventListener('click', () => togglePin(c.i));
+      p.dataset.id = c.i;
+      p.addEventListener('click', () => { if (S.moved) return; togglePin(c.i); });
       gCities.appendChild(p);
       pathOf.set(c.i, p);
     }
     const gLbl = svgEl('g', { id: 'maplabels' });
-    mapSvg.appendChild(gLbl);
+    zoomer.appendChild(gLbl);
     // 收紧视窗：只框住城市层实际图形，避免 1000×780 里大量留白
     try {
       const bb = gCities.getBBox();
@@ -138,6 +179,74 @@
       }
     } catch (e) { /* getBBox 需要布局，失败就用原 viewBox */ }
   }
+
+  /* ---------- 缩放 / 平移 ---------- */
+  function applyZoom() {
+    const z = S.zoom;
+    zoomer.setAttribute('transform', 'translate(' + z.tx.toFixed(2) + ',' + z.ty.toFixed(2) + ') scale(' + z.s.toFixed(4) + ')');
+    const gLbl = document.getElementById('maplabels');
+    if (gLbl) for (const t of gLbl.querySelectorAll('.label')) {
+      const cx = +t.dataset.cx, cy = +t.dataset.cy;
+      t.setAttribute('transform', 'translate(' + cx + ',' + cy + ') scale(' + (1 / z.s).toFixed(3) + ')');
+    }
+    const zl = document.getElementById('zoomlevel');
+    if (zl) zl.textContent = z.s > 1.01 ? z.s.toFixed(1) + '×' : '';
+  }
+  function zoomAt(px, py, f) {
+    const s0 = S.zoom.s, s1 = clamp(s0 * f, 1, 9);
+    if (Math.abs(s1 - s0) < 1e-4) return;
+    const k = s1 / s0;
+    S.zoom.tx = px - (px - S.zoom.tx) * k;
+    S.zoom.ty = py - (py - S.zoom.ty) * k;
+    S.zoom.s = s1;
+    if (s1 <= 1.0001) { S.zoom.s = 1; S.zoom.tx = 0; S.zoom.ty = 0; }
+    applyZoom();
+  }
+  function zoomCenter(f) {
+    const vb = mapSvg.viewBox.baseVal;
+    zoomAt(vb.x + vb.width / 2, vb.y + vb.height / 2, f);
+  }
+  function zoomReset() { S.zoom = { s: 1, tx: 0, ty: 0 }; applyZoom(); }
+
+  mapSvg.addEventListener('wheel', e => {
+    // 已经在最小缩放、并且是往下滚 —— 交还给页面滚动，否则整页会被地图卡住
+    if (S.zoom.s <= 1.0001 && e.deltaY > 0) return;
+    e.preventDefault();
+    const r = mapSvg.getBoundingClientRect(), vb = mapSvg.viewBox.baseVal;
+    const px = vb.x + (e.clientX - r.left) / r.width * vb.width;
+    const py = vb.y + (e.clientY - r.top) / r.height * vb.height;
+    zoomAt(px, py, Math.pow(1.0012, -e.deltaY));
+  }, { passive: false });
+  mapSvg.addEventListener('dblclick', zoomReset);
+
+  let drag = null;
+  function onDragMove(e) {
+    if (!drag) return;
+    const r = mapSvg.getBoundingClientRect(), vb = mapSvg.viewBox.baseVal;
+    const dx = (e.clientX - drag.x) / r.width * vb.width;
+    const dy = (e.clientY - drag.y) / r.height * vb.height;
+    if (!drag.moved && Math.abs(dx) + Math.abs(dy) < 2.5) return;
+    drag.moved = true; S.moved = true;
+    mapSvg.classList.add('grabbing');
+    S.zoom.tx = drag.tx + dx; S.zoom.ty = drag.ty + dy;
+    applyZoom();
+  }
+  function onDragUp() {
+    if (drag) { drag = null; }
+    mapSvg.classList.remove('grabbing');
+    setTimeout(() => { S.moved = false; }, 0);
+    window.removeEventListener('pointermove', onDragMove);
+    window.removeEventListener('pointerup', onDragUp);
+    window.removeEventListener('pointercancel', onDragUp);
+  }
+  mapSvg.addEventListener('pointerdown', e => {
+    if (e.button != null && e.button !== 0) return;
+    drag = { x: e.clientX, y: e.clientY, tx: S.zoom.tx, ty: S.zoom.ty, moved: false };
+    S.moved = false;
+    window.addEventListener('pointermove', onDragMove);
+    window.addEventListener('pointerup', onDragUp);
+    window.addEventListener('pointercancel', onDragUp);
+  });
 
   function onHoverCity(id, fromMap) {
     S.hover = id;
@@ -151,8 +260,9 @@
   function showTip(id) {
     const k = S.k, g = growthOf(id, k), c = byId.get(id);
     if (!c) return;
+    const span = S.win > 1 ? YEARS[Math.max(0, k - S.win + 1)] + '–' + YEARS[k] + ' 复合' : YEARS[k] + ' 年';
     tip.innerHTML = '<b>' + c.n + '</b><div class="tv">' + (g == null ? '无数据' : pct(g)) + '</div>' +
-      '<div class="tm">' + YEARS[k] + ' 年 · GDP ' + gdpText(c.v[k]) + '</div>';
+      '<div class="tm">' + span + ' · GDP ' + gdpText(c.v[k]) + '</div>';
     tip.hidden = false;
   }
   function hideTip() { tip.hidden = true; }
@@ -173,7 +283,9 @@
     for (const id of S.pinned) {
       const geo = G.cities[id], c = byId.get(id);
       if (!geo) continue;
-      const t = svgEl('text', { x: geo.cx, y: geo.cy, class: 'label' });
+      const t = svgEl('text', { x: 0, y: 0, class: 'label' });
+      t.dataset.cx = geo.cx; t.dataset.cy = geo.cy;
+      t.setAttribute('transform', 'translate(' + geo.cx + ',' + geo.cy + ') scale(' + (1 / S.zoom.s).toFixed(3) + ')');
       t.textContent = c.n;
       gLbl.appendChild(t);
     }
@@ -183,60 +295,57 @@
   let stats = null;
   function render() {
     stats = yearStats(S.k);
-    const center = S.zero ? 0 : (stats.med == null ? 0 : stats.med);
-    // 跨度自适应：以当年 90 分位到中位数的距离为半幅，这样每一帧都能用满色阶，
-    // 不会出现 1995 年（普遍 +25%）整图发白、2024 年（普遍 +5%）整图发红的情况。
-    const spread = S.zero ? null : Math.max(0.02, Math.min(0.25, (stats.q90 == null ? 0.1 : stats.q90) - center));
+    resolveScale(stats);
 
-    // 地图填色
-    for (const [id, p] of pathOf) {
-      const g = growthOf(id, S.k);
-      if (g == null) { p.setAttribute('fill', '#e9e9e6'); continue; }
-      let t;
-      if (S.zero) t = g >= 0 ? g / 0.15 : g / 0.10;
-      else t = (g - center) / spread;
-      p.setAttribute('fill', colorFor(clamp(t, -1, 1)));
-    }
+    for (const [id, p] of pathOf) p.setAttribute('fill', colorAt(growthOf(id, S.k)));
     highlightMap();
 
-    // 年份 UI
+    // 年份 / 窗口 UI
+    const w0 = Math.max(0, S.k - S.win + 1);
     document.getElementById('yearbig').textContent = YEARS[S.k];
-    document.getElementById('yearhint').textContent = stats.n + ' 个城市有数据' + (S.smooth ? '（3 年复合）' : '');
+    document.getElementById('yearhint').textContent = stats.n + ' 个城市有数据' +
+      (S.win > 1 ? '（' + YEARS[w0] + '–' + YEARS[S.k] + ' 复合）' : '');
     document.getElementById('slider').value = S.k;
+    document.getElementById('winN').textContent = S.win;
+    document.getElementById('winrange').textContent = S.win > 1
+      ? YEARS[w0] + '–' + YEARS[S.k] + ' · 复合'
+      : '逐年';
 
     renderKPI();
-    renderLegend(center, spread);
+    renderLegend();
     renderRank();
     renderCard(S.card);
     renderChart();
     renderPicked();
+    syncCfgUI();
   }
 
   function renderKPI() {
     const el = document.getElementById('kpis');
-    const med = stats.med, mx = stats.max, mn = stats.min;
-    const covAll = CITIES.length;
+    const med = stats.med, mx = stats.max;
+    const w0 = Math.max(0, S.k - S.win + 1);
     el.innerHTML = [
       ['年份', YEARS[S.k], S.k === END ? '2025 为初核值，仅 263 城' : '口径：名义增速'],
-      ['覆盖', stats.n + ' / ' + covAll, '样本合计 GDP ' + gdpText(stats.sum)],
-      ['中位数增速', med == null ? '—' : pct(med), S.smooth ? '3 年复合，已平滑修订冲击' : '296 城中位数'],
+      ['覆盖', stats.n + ' / ' + CITIES.length, '样本合计 GDP ' + gdpText(stats.sum)],
+      ['中位增速', med == null ? '—' : pct(med), S.win > 1 ? S.win + ' 年复合 · ' + YEARS[w0] + '–' + YEARS[S.k] : '当年中位数'],
       ['最快', mx ? pct(mx.g) : '—', mx ? mx.c.n + ' · ' + mx.c.p : ''],
     ].map(([k, v, s]) => '<div class="kpi"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="s">' + s + '</div></div>').join('');
   }
 
-  function renderLegend(center, spread) {
+  function renderLegend() {
     const bar = document.getElementById('lgbar');
     bar.innerHTML = '';
-    const N = 48, w = 240 / N;
+    const N = 48, w = 240 / N, L = SCALE;
     for (let i = 0; i < N; i++) {
-      const t = (i / (N - 1)) * 2 - 1;
-      bar.appendChild(svgEl('rect', { x: (i * w).toFixed(2), y: 0, width: (w + .4).toFixed(2), height: 12, fill: colorFor(t) }));
+      const v = L.lo + (L.hi - L.lo) * (i / (N - 1));
+      bar.appendChild(svgEl('rect', { x: (i * w).toFixed(2), y: 0, width: (w + .4).toFixed(2), height: 12, fill: colorAt(v) }));
     }
-    document.getElementById('lgtitle').textContent = YEARS[S.k] + ' 年' + (S.zero ? '名义增速' : '增速 · 相对全国');
-    document.getElementById('lgnote').textContent = S.zero
-      ? '色阶以 0% 为中点：−10% 到 +15%'
-      : '中点 ' + pct0(center == null ? 0 : center) + ' = 当年 ' + stats.n + ' 城增速中位数；两端 ≈ ' +
-        pct0((center || 0) - (spread || 0)) + ' / ' + pct0((center || 0) + (spread || 0));
+    document.getElementById('lgtitle').textContent = YEARS[S.k] + ' 年' +
+      (S.win > 1 ? ' ' + S.win + ' 年复合增速' : '名义增速');
+    document.getElementById('lgleft').textContent = pct0(L.lo);
+    document.getElementById('lgright').textContent = pct0(L.hi);
+    document.getElementById('lgnote').textContent = '中点 ' + pct0(L.mid) +
+      (S.cfg.on ? '（自定义）' : '（= 当年 ' + stats.n + ' 城中位数，半幅自适应）');
   }
 
   /* ---------- 排行 ---------- */
@@ -304,7 +413,7 @@
   const SERIES_COLORS = ['#00847e', '#e8871e', '#8d5a97', '#c0392b', '#2c7fb8', '#6b6b6b'];
 
   function nationalGrowth(k) {
-    const lag = S.smooth ? 3 : 1;
+    const lag = S.win;
     if (k - lag < 0) return null;
     let a = 0, b = 0;
     for (const c of CITIES) {
@@ -312,7 +421,7 @@
       if (v0 != null && v1 != null && v0 > 0) { a += v0; b += v1; }
     }
     if (!(a > 0)) return null;
-    return lag === 3 ? Math.pow(b / a, 1 / 3) - 1 : b / a - 1;
+    return Math.pow(b / a, 1 / lag) - 1;
   }
 
   function renderChart() {
@@ -393,16 +502,17 @@
       const g = id2series(S.hover);
       if (g) drawn.push({ id: S.hover, g, color: '#b9b9b9', dashed: true });
     }
-    const endLabels = [];
+    const endLabels = [], lineEls = new Map(), labelEls = [];
     for (const s of drawn) {
       const d = pathFromSeries(s.g, xs, ys, START, END);
       if (!d) continue;
       const p = svgEl('path', { d, class: 'cityline', stroke: s.color });
       if (s.dashed) p.setAttribute('stroke-dasharray', '4 4');
       gLines.appendChild(p);
+      lineEls.set(s.id, p);
       const c = byId.get(s.id);
       const last = lastValid(s.g);
-      if (last) endLabels.push({ y: ys(last.v), t: c.n, color: s.color });
+      if (last) endLabels.push({ y: ys(last.v), t: c.n, color: s.color, id: s.id });
     }
 
     // 全国线
@@ -410,9 +520,11 @@
     for (let k = START; k <= END; k++) nat.push(nationalGrowth(k));
     const natD = pathFromSeries(nat, xs, ys, START, END);
     if (natD) {
-      gLines.appendChild(svgEl('path', { d: natD, class: 'natline' }));
+      const np = svgEl('path', { d: natD, class: 'natline' });
+      gLines.appendChild(np);
+      lineEls.set('nat', np);
       const nv = nat[nat.length - 1];
-      if (nv != null) endLabels.push({ y: ys(nv), t: '全国样本', color: '#1a1a1a', bold: true });
+      if (nv != null) endLabels.push({ y: ys(nv), t: '全国样本', color: '#1a1a1a', bold: true, id: 'nat' });
     }
 
     // 右端标签：按 y 排序后推开，避免重叠
@@ -423,10 +535,11 @@
     const over = prevY - y1;
     if (over > 0) for (const L of endLabels) L.y2 -= over;
     for (const L of endLabels) {
-      const t = svgEl('text', { x: x1 + 7, y: L.y2 + 4, 'text-anchor': 'start' });
+      const t = svgEl('text', { x: x1 + 7, y: L.y2 + 4, 'text-anchor': 'start', class: 'endlabel' });
       t.setAttribute('style', 'font:' + (L.bold ? '600' : '500') + ' 10.5px var(--sans);fill:' + L.color);
       t.textContent = L.t;
       chart.appendChild(t);
+      labelEls.push({ id: L.id, el: t });
     }
 
     // 悬停命中层
@@ -434,14 +547,42 @@
     chart.appendChild(hit);
     const hov = svgEl('g', { id: 'chartov', style: 'pointer-events:none' });
     chart.appendChild(hov);
-    hit.addEventListener('mousemove', ev => {
+    // 轻触/悬停某条线时：该线保持原色加粗，其余线与标签变灰
+    let emph = null;
+    function setEmph(id) {
+      if (id === emph) return;
+      emph = id;
+      for (const [sid, el] of lineEls) el.classList.toggle('dim', id != null && sid !== id);
+      for (const L of labelEls) L.el.classList.toggle('dim', id != null && L.id !== id);
+      if (id != null && lineEls.has(id)) gLines.appendChild(lineEls.get(id));  // 抬高到最上层
+    }
+    const pick = ev => {
       const r = chart.getBoundingClientRect();
       const px = (ev.clientX - r.left) / r.width * CW;
+      const py = (ev.clientY - r.top) / r.height * CH;
       let k = Math.round(START + (px - x0) / (x1 - x0) * (END - START));
       k = clamp(k, START, END);
-      drawHover(hov, k, xs, ys, drawn, nat);
+      let best = null, bd = 16;
+      const probe = (id, arr) => {
+        const v = arr[k - START];
+        if (v == null) return;
+        const d = Math.abs(py - ys(v));
+        if (d < bd) { bd = d; best = id; }
+      };
+      probe('nat', nat);
+      for (const s of drawn) probe(s.id, s.g);
+      return { best, k };
+    };
+    hit.addEventListener('pointermove', ev => {
+      const r = pick(ev);
+      setEmph(r.best);
+      drawHover(hov, r.k, xs, ys, drawn, nat);
     });
-    hit.addEventListener('mouseleave', () => { hov.innerHTML = ''; });
+    hit.addEventListener('pointerleave', () => { hov.innerHTML = ''; setEmph(null); });
+    hit.addEventListener('pointercancel', () => { hov.innerHTML = ''; setEmph(null); });
+    hit.addEventListener('pointerup', ev => {
+      if (ev.pointerType !== 'mouse') setTimeout(() => { hov.innerHTML = ''; setEmph(null); }, 900);
+    });
     if (S.k >= START) drawHover(hov, S.k, xs, ys, drawn, nat, true);
   }
 
@@ -574,8 +715,56 @@
   document.getElementById('clear').addEventListener('click', () => {
     S.pinned = []; S.card = null; highlightMap(); renderCard(null); renderChart(); renderPicked();
   });
-  document.getElementById('smooth').addEventListener('change', e => { S.smooth = e.target.checked; render(); });
-  document.getElementById('zero').addEventListener('change', e => { S.zero = e.target.checked; render(); });
+  // 滑动窗口
+  const winSlider = document.getElementById('win');
+  winSlider.min = 1; winSlider.max = MAX_WIN; winSlider.value = S.win;
+  winSlider.addEventListener('input', () => { pause(); S.win = +winSlider.value; render(); });
+  document.getElementById('zero').addEventListener('change', e => {
+    S.zero = e.target.checked; S.cfg.mid = null; render();
+  });
+
+  /* ---------- 配色面板 ---------- */
+  const CFGF = [['cfgLo', 'lo'], ['cfgMid', 'mid'], ['cfgHi', 'hi']];
+  function syncCfgUI() {
+    for (const [id, key] of CFGF) {
+      const el = document.getElementById(id);
+      if (document.activeElement === el) continue;
+      el.value = S.cfg[key] == null ? '' : (S.cfg[key] * 100).toFixed(1);
+      const invalid = key === 'lo' ? !(S.cfg[key] == null || S.cfg[key] < SCALE.mid)
+        : key === 'hi' ? !(S.cfg[key] == null || S.cfg[key] > SCALE.mid) : false;
+      el.classList.toggle('bad', invalid);
+    }
+    document.getElementById('cfgClo').value = S.cfg.cLo;
+    document.getElementById('cfgChi').value = S.cfg.cHi;
+    document.getElementById('cfgState').textContent = S.cfg.on ? '自定义' : '自适应';
+  }
+  for (const [id, key] of CFGF) {
+    document.getElementById(id).addEventListener('input', e => {
+      const v = e.target.value.trim();
+      if (v === '') { S.cfg[key] = null; render(); return; }
+      const num = parseFloat(v);
+      if (!isFinite(num)) return;
+      S.cfg[key] = num / 100;
+      render();
+    });
+  }
+  document.getElementById('cfgClo').addEventListener('input', e => { S.cfg.cLo = e.target.value; render(); });
+  document.getElementById('cfgChi').addEventListener('input', e => { S.cfg.cHi = e.target.value; render(); });
+  document.getElementById('cfgReset').addEventListener('click', () => {
+    S.cfg = { lo: null, mid: null, hi: null, cLo: '#08306b', cHi: '#cb181d', on: false };
+    S.zero = false; document.getElementById('zero').checked = false;
+    render();
+  });
+  document.getElementById('cfgbtn').addEventListener('click', () => {
+    const p = document.getElementById('cfgpanel');
+    p.hidden = !p.hidden;
+  });
+  document.getElementById('cfgClose').addEventListener('click', () => { document.getElementById('cfgpanel').hidden = true; });
+
+  /* ---------- 缩放按钮 ---------- */
+  document.getElementById('zin').addEventListener('click', () => zoomCenter(1.6));
+  document.getElementById('zout').addEventListener('click', () => zoomCenter(1 / 1.6));
+  document.getElementById('zreset').addEventListener('click', zoomReset);
 
   document.addEventListener('keydown', e => {
     if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
