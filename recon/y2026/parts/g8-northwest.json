@@ -1,0 +1,649 @@
+{
+ "group": "g8-northwest",
+ "provs": [
+  "陕西",
+  "甘肃",
+  "青海",
+  "宁夏",
+  "新疆"
+ ],
+ "cities": {
+  "西安": {
+   "adcode": "610100",
+   "prov": "陕西",
+   "dv": "西安市",
+   "q3": {
+    "gdp_yi": 9946.15,
+    "growth_pct": 2.1,
+    "src": "http://tjj.xa.gov.cn/tjsj/tjxx/2122984219269439490.html",
+    "published": "2026-11-02",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "铜川": {
+   "adcode": "610200",
+   "prov": "陕西",
+   "dv": "铜川市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "统计局站(tjj.tongchuan.gov.cn)域名不存在；市政府门户仅有2026上半年及“数说铜川”栏目，未见前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "宝鸡": {
+   "adcode": "610300",
+   "prov": "陕西",
+   "dv": "宝鸡市",
+   "q3": {
+    "gdp_yi": 1781.85,
+    "growth_pct": 5,
+    "src": "http://tjj.baoji.gov.cn/col1927/col2157/202610/t20261027_1312705.html",
+    "published": "2026-10-27",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "咸阳": {
+   "adcode": "610400",
+   "prov": "陕西",
+   "dv": "咸阳市",
+   "q3": {
+    "gdp_yi": 2185.82,
+    "growth_pct": 6.1,
+    "src": "http://tjj.xianyang.gov.cn/tjgz/tjxx/202611/t20261116_2139119.html",
+    "published": "2026-10-26",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "渭南": {
+   "adcode": "610500",
+   "prov": "陕西",
+   "dv": "渭南市",
+   "q3": {
+    "gdp_yi": 1667.48,
+    "growth_pct": 5.5,
+    "src": "http://www.weinan.gov.cn/zfxxgk/fdzdgknr/tjsj/tjsj/2115245661406339073.html",
+    "published": "2026-10-28",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "延安": {
+   "adcode": "610600",
+   "prov": "陕西",
+   "dv": "延安市",
+   "q3": {
+    "gdp_yi": 1809.66,
+    "growth_pct": 5,
+    "src": "http://tjj.yanan.gov.cn/tjxx/tjfx/2114992493482221569.html",
+    "published": "2026-10-27",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "汉中": {
+   "adcode": "610700",
+   "prov": "陕西",
+   "dv": "汉中市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "统计局(tjj.hanzhong.gov.cn)栏目为 secondLevelChannel.shtml 需JS加载，未见前三季度正文"
+   },
+   "status": "not_found"
+  },
+  "榆林": {
+   "adcode": "610800",
+   "prov": "陕西",
+   "dv": "榆林市",
+   "q3": {
+    "gdp_yi": 6134.01,
+    "growth_pct": 5.8,
+    "src": "http://www.yl.gov.cn/zwgk/fdzdgknr/tjxx/tjxx/202612/t20261203_2146701.html",
+    "published": "2026-12-03",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "商洛": {
+   "adcode": "611000",
+   "prov": "陕西",
+   "dv": "商洛市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj.shangluo.gov.cn 连续超时；市政府门户未见前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "兰州": {
+   "adcode": "620100",
+   "prov": "甘肃",
+   "dv": "兰州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj.lanzhou.gov.cn 与 www.lanzhou.gov.cn 均返回 412(WAF挑战)，无cookie无法通过"
+   },
+   "status": "not_found"
+  },
+  "嘉峪关": {
+   "adcode": "620200",
+   "prov": "甘肃",
+   "dv": "嘉峪关市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "统计局域名不存在；门户仅见上半年数据栏目"
+   },
+   "status": "not_found"
+  },
+  "金昌": {
+   "adcode": "620300",
+   "prov": "甘肃",
+   "dv": "金昌市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "无 tjj.jc.gansu.gov.cn / www.jc.gansu.gov.cn 解析"
+   },
+   "status": "not_found"
+  },
+  "白银": {
+   "adcode": "620400",
+   "prov": "甘肃",
+   "dv": "白银市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj 域名不存在；门户数据栏目未检索到前三季度GDP通稿"
+   },
+   "status": "not_found"
+  },
+  "天水": {
+   "adcode": "620500",
+   "prov": "甘肃",
+   "dv": "天水市",
+   "q3": {
+    "gdp_yi": 775.5,
+    "growth_pct": 5.1,
+    "src": "http://www.tianshui.gov.cn/info/2521/1281432.htm",
+    "published": "2026-11-02",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "武威": {
+   "adcode": "620600",
+   "prov": "甘肃",
+   "dv": "武威市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "统计域名不存在(www.wuwei.gov.cn 亦无解析)"
+   },
+   "status": "not_found"
+  },
+  "张掖": {
+   "adcode": "620700",
+   "prov": "甘肃",
+   "dv": "张掖市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj 域名不存在；门户统计栏目未见前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "平凉": {
+   "adcode": "620800",
+   "prov": "甘肃",
+   "dv": "平凉市",
+   "q3": {
+    "gdp_yi": 579.79,
+    "growth_pct": 6.2,
+    "src": "http://tjj.pingliang.gov.cn/zfxxgk/fdzdgknr/tjsj/yjdsj/art/2026/art_95b4fd3cf09743e99c4ed95d57e24e5f.html",
+    "published": "2026-10-28",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "酒泉": {
+   "adcode": "620900",
+   "prov": "甘肃",
+   "dv": "酒泉市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj 域名不存在；门户未见前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "庆阳": {
+   "adcode": "621000",
+   "prov": "甘肃",
+   "dv": "庆阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj/门户域名均无解析"
+   },
+   "status": "not_found"
+  },
+  "定西": {
+   "adcode": "621100",
+   "prov": "甘肃",
+   "dv": "定西市",
+   "q3": {
+    "gdp_yi": 611,
+    "growth_pct": 3.3,
+    "src": "http://tjj.dingxi.gov.cn/art/2026/10/28/art_8705_1919273.html",
+    "published": "2026-10-28",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "陇南": {
+   "adcode": "621200",
+   "prov": "甘肃",
+   "dv": "陇南市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj 域名不存在；门户未见前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "临夏州": {
+   "adcode": "622900",
+   "prov": "甘肃",
+   "dv": "临夏回族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj 域名不存在；州门户统计公报类仅有增速"
+   },
+   "status": "not_found"
+  },
+  "甘南州": {
+   "adcode": "623000",
+   "prov": "甘肃",
+   "dv": "甘南藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "统计域名不存在；州门户数据栏目未检索到"
+   },
+   "status": "not_found"
+  },
+  "西宁": {
+   "adcode": "630100",
+   "prov": "青海",
+   "dv": "西宁市",
+   "q3": {
+    "gdp_yi": 1491.57,
+    "growth_pct": 3.4,
+    "src": "http://tjj.xining.gov.cn/tjsj/ydsj/202610/t20261028_265346.html",
+    "published": "2026-10-28",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "海北州": {
+   "adcode": "632200",
+   "prov": "青海",
+   "dv": "海北藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户仅有2026一季度经济运行，前三季度未发布/未检索到"
+   },
+   "status": "not_found"
+  },
+  "黄南州": {
+   "adcode": "632300",
+   "prov": "青海",
+   "dv": "黄南藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户返回 412(WAF)"
+   },
+   "status": "not_found"
+  },
+  "海南州": {
+   "adcode": "632500",
+   "prov": "青海",
+   "dv": "海南藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "域名无解析；未检索到"
+   },
+   "status": "not_found"
+  },
+  "果洛州": {
+   "adcode": "632600",
+   "prov": "青海",
+   "dv": "果洛藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户返回 412(WAF)"
+   },
+   "status": "not_found"
+  },
+  "玉树州": {
+   "adcode": "632700",
+   "prov": "青海",
+   "dv": "玉树藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj 域名不存在；门户未检索到"
+   },
+   "status": "not_found"
+  },
+  "海西州": {
+   "adcode": "632800",
+   "prov": "青海",
+   "dv": "海西蒙古族藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj 域名不存在；门户未检索到"
+   },
+   "status": "not_found"
+  },
+  "银川": {
+   "adcode": "640100",
+   "prov": "宁夏",
+   "dv": "银川市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "找到《2026年1-9月份银川市国民经济主要指标数据》，但正文为图片/JS表格，文本中无“生产总值 X 亿元”，按红线不采"
+   },
+   "status": "not_found"
+  },
+  "石嘴山": {
+   "adcode": "640200",
+   "prov": "宁夏",
+   "dv": "石嘴山市",
+   "q3": {
+    "gdp_yi": 492.51,
+    "growth_pct": 5.6,
+    "src": "https://www.shizuishan.gov.cn/zwgk/zfxxgkml/tjsj/siwncwomnnk9/202610/t20261023_5379941.html",
+    "published": "2026-10-23",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "吴忠": {
+   "adcode": "640300",
+   "prov": "宁夏",
+   "dv": "吴忠市",
+   "q3": {
+    "gdp_yi": 714.87,
+    "growth_pct": 4.2,
+    "src": "https://www.wuzhong.gov.cn/tjsj/jdsj/202610/t20261023_5380896.html",
+    "published": "2026-10-23",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "固原": {
+   "adcode": "640400",
+   "prov": "宁夏",
+   "dv": "固原市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "域名均无解析"
+   },
+   "status": "not_found"
+  },
+  "中卫": {
+   "adcode": "640500",
+   "prov": "宁夏",
+   "dv": "中卫市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "域名均无解析"
+   },
+   "status": "not_found"
+  },
+  "乌鲁木齐": {
+   "adcode": "650100",
+   "prov": "新疆",
+   "dv": "乌鲁木齐市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户 www.wlmq.gov.cn 无统计局子站，栏目遍历未命中前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "克拉玛依": {
+   "adcode": "650200",
+   "prov": "新疆",
+   "dv": "克拉玛依市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户栏目遍历未命中2026前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "吐鲁番": {
+   "adcode": "650400",
+   "prov": "新疆",
+   "dv": "吐鲁番市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户栏目遍历未命中2026前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "哈密": {
+   "adcode": "650500",
+   "prov": "新疆",
+   "dv": "哈密市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户首页无可识别统计栏目链接，未命中"
+   },
+   "status": "not_found"
+  },
+  "昌吉州": {
+   "adcode": "652300",
+   "prov": "新疆",
+   "dv": "昌吉回族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "仅找到昌吉市(县级市)583.79亿元，非全州口径，按红线不采"
+   },
+   "status": "not_found"
+  },
+  "博尔塔拉州": {
+   "adcode": "652700",
+   "prov": "新疆",
+   "dv": "博尔塔拉蒙古自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户栏目遍历未命中2026前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "巴音郭楞州": {
+   "adcode": "652800",
+   "prov": "新疆",
+   "dv": "巴音郭楞蒙古自治州",
+   "q3": {
+    "gdp_yi": 1263.68,
+    "growth_pct": 3.4,
+    "src": "http://www.xjbz.gov.cn/xjbz/c101602/202610/b7cbddfb2824485da0678ee97b61a499.shtml",
+    "published": "2026-10-28",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "阿克苏地区": {
+   "adcode": "652900",
+   "prov": "新疆",
+   "dv": "阿克苏地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户栏目遍历未命中2026前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "克孜勒苏州": {
+   "adcode": "653000",
+   "prov": "新疆",
+   "dv": "克孜勒苏柯尔克孜自治州",
+   "q3": {
+    "gdp_yi": 199.21,
+    "growth_pct": 3.1,
+    "src": "https://www.xjkz.gov.cn/xjkz/c101981/202611/001ef2d5fb2745b9ac2ba357c0f41689.shtml",
+    "published": "2026-11-04",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "喀什地区": {
+   "adcode": "653100",
+   "prov": "新疆",
+   "dv": "喀什地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户栏目遍历未命中2026前三季度通稿(行署站无统计子栏目)"
+   },
+   "status": "not_found"
+  },
+  "和田地区": {
+   "adcode": "653200",
+   "prov": "新疆",
+   "dv": "和田地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户栏目遍历未命中2026前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "伊犁州": {
+   "adcode": "654000",
+   "prov": "新疆",
+   "dv": "伊犁哈萨克自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "仅有“伊犁州直”口径(不含塔城/阿勒泰)的分析文章，且为2025年，无全州2026前三季度"
+   },
+   "status": "not_found"
+  },
+  "塔城地区": {
+   "adcode": "654200",
+   "prov": "新疆",
+   "dv": "塔城地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户栏目遍历未命中2026前三季度通稿"
+   },
+   "status": "not_found"
+  },
+  "阿勒泰地区": {
+   "adcode": "654300",
+   "prov": "新疆",
+   "dv": "阿勒泰地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户栏目遍历未命中2026前三季度通稿"
+   },
+   "status": "not_found"
+  }
+ }
+}
