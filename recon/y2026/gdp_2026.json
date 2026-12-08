@@ -2,7 +2,7 @@
  "meta": {
   "asof": "2026-12-08",
   "note": "累计口径：q1=1-3月, h1=1-6月, q3=1-9月。gdp_yi 为现价地区生产总值（亿元），growth_pct 为不变价同比增速（%），两者不可互相推算。",
-  "built": "2026-12-08T09:10:26.338Z",
+  "built": "2026-12-08T09:18:08.554Z",
   "schema_version": 1
  },
  "provinces": {
@@ -234,11 +234,11 @@
   "江苏": {
    "adcode": "320000",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 108631.3,
+    "growth_pct": 5.2,
+    "src": "http://tj.jiangsu.gov.cn/art/2026/10/25/art_85275_11847557.html",
+    "published": "2026-10-25",
+    "note": "全省（区、市）1-9月累计，初步核算"
    },
    "h1": {
     "gdp_yi": null,
@@ -254,7 +254,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "浙江": {
    "adcode": "330000",
@@ -559,11 +559,11 @@
   "四川": {
    "adcode": "510000",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 52121.45,
+    "growth_pct": 4.9,
+    "src": "http://tjj.sc.gov.cn/scstjj/c112117/2026/10/20/c85670838b834d26949ed3e57b2f7831.shtml",
+    "published": "2026-10-20",
+    "note": "全省（区、市）1-9月累计，初步核算"
    },
    "h1": {
     "gdp_yi": null,
@@ -579,7 +579,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "贵州": {
    "adcode": "520000",
@@ -734,11 +734,11 @@
   "宁夏": {
    "adcode": "640000",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 4320.72,
+    "growth_pct": 5,
+    "src": "https://tj.nx.gov.cn/tjxx/202610/t20261021_5378482.html",
+    "published": "2026-10-21",
+    "note": "全省（区、市）1-9月累计，初步核算"
    },
    "h1": {
     "gdp_yi": null,
@@ -754,7 +754,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "新疆": {
    "adcode": "650000",
@@ -867,11 +867,11 @@
    "prov": "河北",
    "dv": "石家庄市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 6565.3,
+    "growth_pct": 4.5,
+    "src": "https://tjj.sjz.gov.cn/columns/4c5c649f-848b-4f58-9c2c-27e2ec5771b3/202611/13/a76ca1a6-fb4c-4a6d-8fc9-f3ae9b8b9c29.html",
+    "published": "2026-11-13",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -887,7 +887,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "唐山": {
    "adcode": "130200",
@@ -1083,11 +1083,11 @@
    "prov": "河北",
    "dv": "沧州市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 3930.9,
+    "growth_pct": 4.6,
+    "src": "https://tj.cangzhou.gov.cn/tj/c102387/202611/69cfce95324a4593be6ccad0f636fbd1.shtml",
+    "published": "2026-11-16",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -1103,7 +1103,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "廊坊": {
    "adcode": "131000",
@@ -1461,11 +1461,11 @@
    "prov": "内蒙古",
    "dv": "呼和浩特市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 3325.7,
+    "growth_pct": 4.6,
+    "src": "http://tjj.huhhot.gov.cn/tjyw/tjxx/202610/t20261028_2045989.html",
+    "published": "2026-10-28",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -1481,7 +1481,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "包头": {
    "adcode": "150200",
@@ -1542,11 +1542,11 @@
    "prov": "内蒙古",
    "dv": "赤峰市",
    "q3": {
-    "gdp_yi": null,
+    "gdp_yi": 1650.6,
     "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "src": "http://tjj.chifeng.gov.cn/tjdt/fbyjd/202610/t20261027_2839344.html",
+    "published": "2026-10-27",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -1562,7 +1562,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "通辽": {
    "adcode": "150500",
@@ -1623,11 +1623,11 @@
    "prov": "内蒙古",
    "dv": "呼伦贝尔市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 1124.2,
+    "growth_pct": 2.2,
+    "src": "http://tjj.hlbe.gov.cn/News/show/1462085.html",
+    "published": "2026-10-27",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -1643,7 +1643,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "巴彦淖尔": {
    "adcode": "150800",
@@ -1839,11 +1839,11 @@
    "prov": "辽宁",
    "dv": "鞍山市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 1684.2,
+    "growth_pct": 2.5,
+    "src": "http://tjj.anshan.gov.cn/html/TJJ/202611/0179418681087565.html",
+    "published": "2026-11-05",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -1859,7 +1859,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "抚顺": {
    "adcode": "210400",
@@ -2865,11 +2865,11 @@
    "prov": "江苏",
    "dv": "常州市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 8449,
+    "growth_pct": 5.4,
+    "src": "http://tjj.changzhou.gov.cn/html/tjj/2026/OPOEMFCL_1028/29223.html",
+    "published": "2026-10-28",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -2885,18 +2885,18 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "苏州": {
    "adcode": "320500",
    "prov": "江苏",
    "dv": "苏州市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 21190.9,
+    "growth_pct": 5.6,
+    "src": "http://tjj.suzhou.gov.cn/sztjj/sjfbyjd/202610/97a2efe153df47c8b8f4754ec6b8b230.shtml",
+    "published": "2026-10-27",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -2912,7 +2912,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "南通": {
    "adcode": "320600",
@@ -3972,11 +3972,11 @@
    "prov": "福建",
    "dv": "泉州市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 10445.8,
+    "growth_pct": 4,
+    "src": "https://tjj.quanzhou.gov.cn/tjzl/sjjd/202610/t20261027_3338962.htm",
+    "published": "2026-10-27",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -3992,7 +3992,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "漳州": {
    "adcode": "350600",
@@ -5619,11 +5619,11 @@
    "prov": "湖北",
    "dv": "恩施土家族苗族自治州",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 1278.24,
+    "growth_pct": 3.3,
+    "src": "http://tjj.enshi.gov.cn/xxgk/gkml/tjxx/tjfx/202610/t20261030_1846714.shtml",
+    "published": "2026-10-30",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -5639,7 +5639,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "长沙": {
    "adcode": "430100",
@@ -7158,11 +7158,11 @@
    "prov": "四川",
    "dv": "泸州市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 2318.21,
+    "growth_pct": 5.5,
+    "src": "https://tjj.luzhou.gov.cn/tjsj/tjxxfb/content_1160234",
+    "published": "2026-10-21",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -7178,7 +7178,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "德阳": {
    "adcode": "510600",
@@ -7212,11 +7212,11 @@
    "prov": "四川",
    "dv": "绵阳市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 3403.8,
+    "growth_pct": 5.6,
+    "src": "http://tjj.my.gov.cn/mystjj/c101711/202610/8f97578ef76f4b628947ce82b21c944a.shtml",
+    "published": "2026-10-23",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -7232,7 +7232,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "广元": {
    "adcode": "510800",
@@ -7671,11 +7671,11 @@
    "prov": "贵州",
    "dv": "六盘水市",
    "q3": {
-    "gdp_yi": null,
+    "gdp_yi": 1410.12,
     "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "src": "http://tjj.gzlps.gov.cn/bmxxgk/zfxxgk/fdzdgknr/zdly/tjjb_5712554/202610/t20261031_91059583.html",
+    "published": "2026-10-31",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -7691,18 +7691,18 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "遵义": {
    "adcode": "520300",
    "prov": "贵州",
    "dv": "遵义市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 4109.92,
+    "growth_pct": 5,
+    "src": "http://tjj.zunyi.gov.cn/zfxxgk/fdzdgknr/tjxx_5711466/sjfx_5711468/202610/t20261029_91052936.html",
+    "published": "2026-10-29",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -7718,7 +7718,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "安顺": {
    "adcode": "520400",
@@ -7833,11 +7833,11 @@
    "prov": "贵州",
    "dv": "黔东南苗族侗族自治州",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 1144.7,
+    "growth_pct": 3.8,
+    "src": "http://tjj.qdn.gov.cn/tjsj/zxsjfbyjd_57096/202610/t20261029_91051848.html",
+    "published": "2026-10-29",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -7853,7 +7853,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "黔南州": {
    "adcode": "522700",
@@ -8670,11 +8670,11 @@
    "prov": "陕西",
    "dv": "安康市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 894.31,
+    "growth_pct": 2.1,
+    "src": "https://tjj.ankang.gov.cn/Content-2956765.html",
+    "published": "2026-10-30",
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -8690,7 +8690,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "商洛": {
    "adcode": "611000",
@@ -9129,11 +9129,11 @@
    "prov": "青海",
    "dv": "海东市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
+    "gdp_yi": 409.72,
+    "growth_pct": 4.2,
+    "src": "http://www.haidong.gov.cn/html/40/113366.html",
     "published": "",
-    "note": ""
+    "note": "市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价"
    },
    "h1": {
     "gdp_yi": null,
@@ -9149,7 +9149,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "海北州": {
    "adcode": "632200",

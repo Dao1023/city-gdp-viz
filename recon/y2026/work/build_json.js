@@ -62,6 +62,34 @@ const GX = [
   ['崇左', 994.13, 0.4, 'http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283200.shtml', '2026-10-26'],
 ];
 
+
+// Round-2: city Q3 news releases found by crawl_cities.js / probe_paths.js
+const CITY_HITS = [
+  ['黔东南州', 1144.7, 3.8, 'http://tjj.qdn.gov.cn/tjsj/zxsjfbyjd_57096/202610/t20261029_91051848.html', '2026-10-29'],
+  ['恩施州', 1278.24, 3.3, 'http://tjj.enshi.gov.cn/xxgk/gkml/tjxx/tjfx/202610/t20261030_1846714.shtml', '2026-10-30'],
+  ['六盘水', 1410.12, undefined, 'http://tjj.gzlps.gov.cn/bmxxgk/zfxxgk/fdzdgknr/zdly/tjjb_5712554/202610/t20261031_91059583.html', '2026-10-31'],
+  ['常州', 8449, 5.4, 'http://tjj.changzhou.gov.cn/html/tjj/2026/OPOEMFCL_1028/29223.html', '2026-10-28'],
+  ['赤峰', 1650.6, undefined, 'http://tjj.chifeng.gov.cn/tjdt/fbyjd/202610/t20261027_2839344.html', '2026-10-27'],
+  ['鞍山', 1684.2, 2.5, 'http://tjj.anshan.gov.cn/html/TJJ/202611/0179418681087565.html', '2026-11-05'],
+  ['绵阳', 3403.8, 5.6, 'http://tjj.my.gov.cn/mystjj/c101711/202610/8f97578ef76f4b628947ce82b21c944a.shtml', '2026-10-23'],
+  ['泸州', 2318.21, 5.5, 'https://tjj.luzhou.gov.cn/tjsj/tjxxfb/content_1160234', '2026-10-21'],
+  ['呼伦贝尔', 1124.2, 2.2, 'http://tjj.hlbe.gov.cn/News/show/1462085.html', '2026-10-27'],
+  ['呼和浩特', 3325.7, 4.6, 'http://tjj.huhhot.gov.cn/tjyw/tjxx/202610/t20261028_2045989.html', '2026-10-28'],
+  ['石家庄', 6565.3, 4.5, 'https://tjj.sjz.gov.cn/columns/4c5c649f-848b-4f58-9c2c-27e2ec5771b3/202611/13/a76ca1a6-fb4c-4a6d-8fc9-f3ae9b8b9c29.html', '2026-11-13'],
+  ['泉州', 10445.8, 4.0, 'https://tjj.quanzhou.gov.cn/tjzl/sjjd/202610/t20261027_3338962.htm', '2026-10-27'],
+  ['苏州', 21190.9, 5.6, 'http://tjj.suzhou.gov.cn/sztjj/sjfbyjd/202610/97a2efe153df47c8b8f4754ec6b8b230.shtml', '2026-10-27'],
+  ['遵义', 4109.92, 5.0, 'http://tjj.zunyi.gov.cn/zfxxgk/fdzdgknr/tjxx_5711466/sjfx_5711468/202610/t20261029_91052936.html', '2026-10-29'],
+  ['海东', 409.72, 4.2, 'http://www.haidong.gov.cn/html/40/113366.html', ''],
+  ['沧州', 3930.9, 4.6, 'https://tj.cangzhou.gov.cn/tj/c102387/202611/69cfce95324a4593be6ccad0f636fbd1.shtml', '2026-11-16'],
+  ['安康', 894.31, 2.1, 'https://tjj.ankang.gov.cn/Content-2956765.html', '2026-10-30'],
+];
+// province-level Q3 hits from round-2 crawl
+const PROV2 = {
+  江苏: [108631.3, 5.2, 'http://tj.jiangsu.gov.cn/art/2026/10/25/art_85275_11847557.html', '2026-10-25'],
+  四川: [52121.45, 4.9, 'http://tjj.sc.gov.cn/scstjj/c112117/2026/10/20/c85670838b834d26949ed3e57b2f7831.shtml', '2026-10-20'],
+  宁夏: [4320.72, 5.0, 'https://tj.nx.gov.cn/tjxx/202610/t20261021_5378482.html', '2026-10-21'],
+};
+
 // province-level Q3 (news release / xlsx)
 const PROV = {
   浙江: [73224, 5.6, 'https://tjj.zj.gov.cn/col/col1229129213/art/2026/art_536be78011a0456d960cd40a319bcef6.html', '2026-10-26'],
@@ -111,6 +139,11 @@ for (const [n, v, g] of YN) {
   c.q3 = slot(v, g, YN_SRC, YN_PUB, '统计月报"分州市地区生产总值"1-9月累计，现价；增速为不变价同比');
   c.status = 'q3_ok';
 }
+for (const [n, v, g, u, pub] of CITY_HITS) {
+  const c = ensure(n, '');
+  c.q3 = slot(v, g, u, pub, '市级2026年前三季度经济运行新闻稿，1-9月累计现价；增速按不变价');
+  c.status = 'q3_ok';
+}
 for (const [n, v, g] of YN_H1) {
   const c = ensure(n, '云南');
   c.h1 = slot(v, g, YN_H1_SRC, YN_H1_PUB, '统计月报"分州市地区生产总值"1-6月累计，现价；增速为不变价同比');
@@ -125,6 +158,7 @@ for (const [n, v, g, u, p] of GX) {
   c.status = 'q3_ok';
 }
 
+Object.assign(PROV, PROV2);
 const provinces = {};
 for (const [p, code] of Object.entries(PROV_CODE)) {
   const d = PROV[p];

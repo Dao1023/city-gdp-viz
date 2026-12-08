@@ -1,6 +1,6 @@
 # 中国城市 GDP 增速 · 1995–2025
 
-一张 OWID 风格的**逐年地图 + 折线图**：334 个地级单元（333 个地级行政区 + 省直辖县市），
+一张 OWID 风格的**逐年地图 + 折线图**：335 个地级及以上单元，
 1995–2025 年的 GDP 名义增速，可播放、可点选对比、可看当年排名、可拖动时间窗口。
 
 线上：<https://dao1023.github.io/city-gdp-viz/>
@@ -24,9 +24,9 @@
 | 项 | 内容 |
 |---|---|
 | 主数据 A | CEIC 导出、经 [`vegetarianwolf/dachuang`](https://github.com/vegetarianwolf/dachuang) 汇编的《地级市总GDP》，296 城，1991–2025，当年价，单位十亿人民币 |
-| 主数据 B | 38 个自治州 / 地区 / 盟，逐条录入各地《国民经济和社会发展统计公报》正文，2000–2025，单位亿元 |
+| 主数据 B | 39 个自治州 / 地区 / 盟，逐条录入各地《国民经济和社会发展统计公报》正文，2000–2025，单位亿元 |
 | 边界 | 阿里 DataV `geo.datav.aliyun.com/areas_v3/bound/{省adcode}_full.json` |
-| 覆盖 | 334 个地级单元，覆盖率 99.4%；**只有阿里地区、三沙市没有公开年度序列**，图中留白 |
+| 覆盖 | 335 / 337 个地级及以上单元 = 99.4%；**只有阿里地区、三沙市没有任何序列**，图中留白 |
 | 人均 GDP | 同源《地级市人均GDP》，289 城，2005–2024（自治州无人均数据，卡片显示"—"） |
 
 **口径警告**：本图全部是**名义增速**（当年价），含价格因素，**不能**与新闻里的"实际增速 5%"直接比较。
@@ -42,7 +42,7 @@
 index.html          单页（无框架、无 CDN、可 file:// 直接打开）
 assets/style.css    样式
 assets/app.js       地图/折线图/交互，手写 SVG
-data/cities.js      334 城 × 36 年 GDP（亿元）+ 人均 GDP，由构建脚本生成
+data/cities.js      335 城 × 36 年 GDP（亿元）+ 人均 GDP，由构建脚本生成
 data/geo.js         简化后的城市边界（SVG path）与无数据背景层
 build/add_missing.js 公报录入 → 并入 recon/cache/gdp.json、match.json（幂等）
 build/build_data.js 原始面板 → data/cities.js（可复跑）
