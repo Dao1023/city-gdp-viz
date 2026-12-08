@@ -6,5 +6,5 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
-build/shot*.png
+build/*.png
 build/preview.png
