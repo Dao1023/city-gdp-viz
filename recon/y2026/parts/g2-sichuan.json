@@ -1,0 +1,161 @@
+{
+ "group": "g2-sichuan",
+ "cities": {
+  "重庆": {
+   "adcode": "500000",
+   "prov": "重庆",
+   "dv": "重庆市",
+   "q3": {
+    "gdp_yi": 25711.51,
+    "growth_pct": 4.3,
+    "src": "http://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjjd_55469/202610/t20261020_16259454.html",
+    "published": "2026-10-20",
+    "note": "全市口径"
+   },
+   "status": "q3_ok"
+  },
+  "宜宾": {
+   "adcode": "511500",
+   "prov": "四川",
+   "dv": "宜宾市",
+   "q3": {
+    "gdp_yi": 2923.66,
+    "growth_pct": 4.9,
+    "src": "https://tjj.yibin.gov.cn/tjzl/tjxx/202610/t20261022_2279013.html",
+    "published": "2026-10-22",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "凉山": {
+   "adcode": "513400",
+   "prov": "四川",
+   "dv": "凉山彝族自治州",
+   "q3": {
+    "gdp_yi": 1975.71,
+    "growth_pct": 3.6,
+    "src": "https://tjj.lsz.gov.cn/xxfx/xxfx_19274/202610/t20261020_3027595.html",
+    "published": "2026-10-20",
+    "note": "全州"
+   },
+   "status": "q3_ok"
+  },
+  "巴中": {
+   "adcode": "511900",
+   "prov": "四川",
+   "dv": "巴中市",
+   "q3": {
+    "gdp_yi": 792.67,
+    "growth_pct": 5.2,
+    "src": "https://tjj.cnbz.gov.cn/tjsj/yjsj/24025846.html",
+    "published": "2026-10-27",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "甘孜": {
+   "adcode": "513300",
+   "prov": "四川",
+   "dv": "甘孜藏族自治州",
+   "q3": {
+    "gdp_yi": 486.6,
+    "growth_pct": 6.0,
+    "src": "http://tjj.gzz.gov.cn/tjyw/article/745486",
+    "published": "2026-11-30",
+    "note": "全州"
+   },
+   "status": "q3_ok"
+  },
+  "内江": {
+   "adcode": "511000",
+   "prov": "四川",
+   "dv": "内江市",
+   "q3": {
+    "gdp_yi": 1568.57,
+    "growth_pct": 4.7,
+    "src": "http://www.neijiang.gov.cn/njs/tjsj/202610/beb0b2b9fb554ba08bae07528f5b75cd.shtml",
+    "published": "2026-10-23",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "乐山": {
+   "adcode": "511100",
+   "prov": "四川",
+   "dv": "乐山市",
+   "q3": {
+    "gdp_yi": 1946.38,
+    "growth_pct": 4.6,
+    "src": "https://www.leshan.gov.cn/lsswszf/gsgg/92337852/861948110151749.html",
+    "published": "2026-10-21",
+    "note": "正文JS加载，数取自页面meta description"
+   },
+   "status": "q3_ok"
+  },
+  "南充": {
+   "adcode": "511300",
+   "prov": "四川",
+   "dv": "南充市",
+   "q3": {
+    "gdp_yi": 2206.88,
+    "growth_pct": 3.5,
+    "src": "http://www.nanchong.gov.cn/tjj/xwdt/bmxx/202610/t20261023_2368345.html",
+    "published": "2026-10-23",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "眉山": {
+   "adcode": "511400",
+   "prov": "四川",
+   "dv": "眉山市",
+   "q3": {
+    "gdp_yi": 1566.18,
+    "growth_pct": 5.8,
+    "src": "http://www.ms.gov.cn/info/6608/1203509.htm",
+    "published": "2026-10-22",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "遂宁": {
+   "adcode": "510900",
+   "prov": "四川",
+   "dv": "遂宁市",
+   "q3": {
+    "gdp_yi": 1496.75,
+    "growth_pct": 5.4,
+    "src": "https://www.suining.gov.cn/gongkai/show/736b556910550ef3baa7d288ffc301e9.html",
+    "published": "2026-10-23",
+    "note": "门户另有标题1416.71亿元，与本稿冲突，采用统计局口径1496.75"
+   },
+   "status": "q3_ok"
+  },
+  "阿坝州": {
+   "adcode": "513200",
+   "prov": "四川",
+   "dv": "阿坝藏族羌族自治州",
+   "q3": {
+    "gdp_yi": 463.32,
+    "growth_pct": 5.4,
+    "src": "http://www.abazhou.gov.cn/abazhou/sjxz/202611/3b1fc1e11241434d950261d636899ebb/files/5160e9c5dfbf4d17ad67f81f7bb8c42a.xls",
+    "published": "2026-11",
+    "note": "统计月报9月GDP表：4633239万元，前三季度累计"
+   },
+   "status": "q3_ok"
+  },
+  "攀枝花": {
+   "adcode": "510400",
+   "prov": "四川",
+   "dv": "攀枝花市",
+   "q3": {
+    "gdp_yi": 1104.14,
+    "growth_pct": 5.1,
+    "src": "http://tjj.panzhihua.gov.cn/uploadfiles/202612/02/2026120218571490500534.xlsx",
+    "published": "2026-12-02",
+    "note": "统计月报202610的GDP表标注“前三季度”，11041411万元"
+   },
+   "status": "q3_ok"
+  }
+ }
+}

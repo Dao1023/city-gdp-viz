@@ -1,0 +1,594 @@
+{
+ "group": "g5-hunan-hubei-jiangxi-fujian",
+ "generated": "2026-12-08T10:42:51.435Z",
+ "count_ok": 20,
+ "count_total": 45,
+ "partial": false,
+ "cities": {
+  "福州": {
+   "adcode": "350100",
+   "prov": "福建",
+   "dv": "福州市",
+   "q3": {
+    "gdp_yi": 10723.5,
+    "growth_pct": 5.1,
+    "src": "https://tjj.fuzhou.gov.cn/zwgk/tjzl/tjxx/202610/t20261029_5387384.htm",
+    "published": "2026-10-29",
+    "note": "市局《2026年前三季度福州市主要经济指标情况》，“全市实现地区生产总值（GDP）10723.50亿元”"
+   },
+   "status": "q3_ok"
+  },
+  "厦门": {
+   "adcode": "350200",
+   "prov": "福建",
+   "dv": "厦门市",
+   "q3": {
+    "gdp_yi": 6931.51,
+    "growth_pct": 5.1,
+    "src": "http://tjj.xm.gov.cn/tjzl/sjjd/202610/t20261023_3022763.htm",
+    "published": "2026-10-24",
+    "note": "市局通稿《解读：2026年前三季度厦门经济运行稳中向好、发展质...》"
+   },
+   "status": "q3_ok"
+  },
+  "莆田": {
+   "adcode": "350300",
+   "prov": "福建",
+   "dv": "莆田市",
+   "q3": {
+    "gdp_yi": 2610.29,
+    "growth_pct": 3.9,
+    "src": "http://www.putian.gov.cn/zwgk/tjxx/tjfx/202611/t20261102_2242437.htm",
+    "published": "2026-11-02",
+    "note": "市局通稿《2026年前三季度莆田市经济运行情况》"
+   },
+   "status": "q3_ok"
+  },
+  "三明": {
+   "adcode": "350400",
+   "prov": "福建",
+   "dv": "三明市",
+   "q3": {
+    "gdp_yi": 1880.54,
+    "growth_pct": 0.8,
+    "src": "http://www.sm.gov.cn/zw/tjxx/tjjd/202610/t20261030_2330519.htm",
+    "published": "2026-10-30",
+    "note": "市局通稿《解读：2026年前三季度三明市经济运行简况》"
+   },
+   "status": "q3_ok"
+  },
+  "漳州": {
+   "adcode": "350600",
+   "prov": "福建",
+   "dv": "漳州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局 8 篇候选文章无 GDP 数值段落（疑以图表形式发布）"
+   },
+   "status": "not_found"
+  },
+  "南平": {
+   "adcode": "350700",
+   "prov": "福建",
+   "dv": "南平市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局候选文章仅 1 篇且无 GDP 数值段落"
+   },
+   "status": "not_found"
+  },
+  "龙岩": {
+   "adcode": "350800",
+   "prov": "福建",
+   "dv": "龙岩市",
+   "q3": {
+    "gdp_yi": 2730.58,
+    "growth_pct": 3.5,
+    "src": "https://www.longyan.gov.cn/sj/sjjd/202610/t20261030_2321479.htm",
+    "published": "2026-10-30",
+    "note": "市局通稿《2026年1-9月龙岩经济运行情况》"
+   },
+   "status": "q3_ok"
+  },
+  "宁德": {
+   "adcode": "350900",
+   "prov": "福建",
+   "dv": "宁德市",
+   "q3": {
+    "gdp_yi": 3198.76,
+    "growth_pct": 6.2,
+    "src": "http://tjj.ningde.gov.cn/xxgk/zcfg/zcjd/202610/t20261028_2494197.htm",
+    "published": "2026-10-28",
+    "note": "市局通稿《前三季度宁德市经济运行态势稳健》"
+   },
+   "status": "q3_ok"
+  },
+  "南昌": {
+   "adcode": "360100",
+   "prov": "江西",
+   "dv": "南昌市",
+   "q3": {
+    "gdp_yi": 6101.93,
+    "growth_pct": 3,
+    "src": "https://tjj.nc.gov.cn/ncstjj/sjfb/202611/d07ca885baa347bab5199a06f15cefd4.shtml",
+    "published": "2026-11-02",
+    "note": "市局通稿《2026年前三季度全市经济运行情况》"
+   },
+   "status": "q3_ok"
+  },
+  "景德镇": {
+   "adcode": "360200",
+   "prov": "江西",
+   "dv": "景德镇市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未找到可访问的市局统计栏目（候选站点全部不可达）"
+   },
+   "status": "not_found"
+  },
+  "萍乡": {
+   "adcode": "360300",
+   "prov": "江西",
+   "dv": "萍乡市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户 2026 年 1-9 月统计栏目未发布市级 GDP 通稿（候选文章无 GDP 段落）"
+   },
+   "status": "not_found"
+  },
+  "九江": {
+   "adcode": "360400",
+   "prov": "江西",
+   "dv": "九江市",
+   "q3": {
+    "gdp_yi": 3236.57,
+    "growth_pct": 3.1,
+    "src": "https://tjj.jiujiang.gov.cn/zwgk/tjxx/tjyb/202610/P020261029353033805515.pdf",
+    "published": "2026-10-29",
+    "note": "市局《全市主要经济指标（2026年1-9月）》PDF 表格：“生产总值（亿元）3236.57，增速3.1%”"
+   },
+   "status": "q3_ok"
+  },
+  "新余": {
+   "adcode": "360500",
+   "prov": "江西",
+   "dv": "新余市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局统计月报栏目无 1-9 月 GDP 文章；候选页无 GDP 数值段落"
+   },
+   "status": "not_found"
+  },
+  "鹰潭": {
+   "adcode": "360600",
+   "prov": "江西",
+   "dv": "鹰潭市",
+   "q3": {
+    "gdp_yi": 1161.78,
+    "growth_pct": 4.2,
+    "src": "https://www.yingtan.gov.cn/news-show-510345916600012800.html",
+    "published": "2026-10-30",
+    "note": "市局通稿《前三季度全市经济运行保持平稳 2026-10-30》"
+   },
+   "status": "q3_ok"
+  },
+  "赣州": {
+   "adcode": "360700",
+   "prov": "江西",
+   "dv": "赣州市",
+   "q3": {
+    "gdp_yi": 4018.3,
+    "growth_pct": 4.6,
+    "src": "https://www.ganzhou.gov.cn/zfxxgk/tjzdtjfx/202610/d2bc660a46944d018e391e1b6b141930.shtml",
+    "published": "2026-10-30",
+    "note": "市局通稿《2026年前三季度全市经济运行总体平稳》"
+   },
+   "status": "q3_ok"
+  },
+  "吉安": {
+   "adcode": "360800",
+   "prov": "江西",
+   "dv": "吉安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局站点 https 连接重置，栏目列表为 JS 注入，未取到正文"
+   },
+   "status": "not_found"
+  },
+  "宜春": {
+   "adcode": "360900",
+   "prov": "江西",
+   "dv": "宜春市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+   },
+   "status": "not_found"
+  },
+  "抚州": {
+   "adcode": "361000",
+   "prov": "江西",
+   "dv": "抚州市",
+   "q3": {
+    "gdp_yi": 1759.52,
+    "growth_pct": 3.5,
+    "src": "http://tjj.jxfz.gov.cn/art/2026/10/26/art_4350_4487461.html",
+    "published": "2026-10-26",
+    "note": "原文“2026年前三季度抚州市地区生产总值完成1759.52亿元”，未写“全市”，为市级口径"
+   },
+   "status": "q3_ok"
+  },
+  "上饶": {
+   "adcode": "361100",
+   "prov": "江西",
+   "dv": "上饶市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户多篇 1-9 月文章（14 篇候选）均未出现“地区生产总值”数值，疑 GDP 仅在图片/表格附件中"
+   },
+   "status": "not_found"
+  },
+  "武汉": {
+   "adcode": "420100",
+   "prov": "湖北",
+   "dv": "武汉市",
+   "q3": {
+    "gdp_yi": 16714.43,
+    "growth_pct": 5.6,
+    "src": "https://tjj.wuhan.gov.cn/ztzl_49/xwfbh/202610/t20261023_2867422.shtml",
+    "published": "2026-10-26",
+    "note": "市局通稿《2026年前三季度武汉市经济运行情况》"
+   },
+   "status": "q3_ok"
+  },
+  "黄石": {
+   "adcode": "420200",
+   "prov": "湖北",
+   "dv": "黄石市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局站点 0 字节不可达"
+   },
+   "status": "not_found"
+  },
+  "十堰": {
+   "adcode": "420300",
+   "prov": "湖北",
+   "dv": "十堰市",
+   "q3": {
+    "gdp_yi": 2117.9,
+    "growth_pct": 5.4,
+    "src": "http://tjj.shiyan.gov.cn/tjfx_31637/202610/t20261029_5022402.shtml",
+    "published": "2026-10-29",
+    "note": "市局通稿《2026年前三季度十堰经济运行情况》"
+   },
+   "status": "q3_ok"
+  },
+  "宜昌": {
+   "adcode": "420500",
+   "prov": "湖北",
+   "dv": "宜昌市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局/门户统计栏目为 JS 注入（列表页 6.5KB 壳，官方 JSON 接口 404）"
+   },
+   "status": "not_found"
+  },
+  "襄阳": {
+   "adcode": "420600",
+   "prov": "湖北",
+   "dv": "襄阳市",
+   "q3": {
+    "gdp_yi": 4449.51,
+    "growth_pct": 1.8,
+    "src": "http://tjj.xiangyang.gov.cn/tjsj/tjfx/202610/t20261030_4080642.shtml",
+    "published": "2026-10-30",
+    "note": "市局通稿《前三季度襄阳市地区生产总值运行情况》"
+   },
+   "status": "q3_ok"
+  },
+  "鄂州": {
+   "adcode": "420700",
+   "prov": "湖北",
+   "dv": "鄂州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局文章仅 1 篇候选且无 GDP 数值段落"
+   },
+   "status": "not_found"
+  },
+  "荆门": {
+   "adcode": "420800",
+   "prov": "湖北",
+   "dv": "荆门市",
+   "q3": {
+    "gdp_yi": 2024,
+    "growth_pct": 4.7,
+    "src": "http://fgw.jingmen.gov.cn/art/2026/11/4/art_5430_1248563.html",
+    "published": "2026-11-04",
+    "note": "市发改委《全市前三季度经济运行情况》原文“前三季度GDP完成2024亿元，同比增长4.7%”，未直写“全市”，为市级口径"
+   },
+   "status": "q3_ok"
+  },
+  "孝感": {
+   "adcode": "420900",
+   "prov": "湖北",
+   "dv": "孝感市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+   },
+   "status": "not_found"
+  },
+  "荆州": {
+   "adcode": "421000",
+   "prov": "湖北",
+   "dv": "荆州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局站点 0 字节，栏目为 JS 注入壳，无正文"
+   },
+   "status": "not_found"
+  },
+  "黄冈": {
+   "adcode": "421100",
+   "prov": "湖北",
+   "dv": "黄冈市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户候选文章无 GDP 数值段落，统计栏目为 JS 注入"
+   },
+   "status": "not_found"
+  },
+  "咸宁": {
+   "adcode": "421200",
+   "prov": "湖北",
+   "dv": "咸宁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户候选文章无 GDP 数值段落"
+   },
+   "status": "not_found"
+  },
+  "随州": {
+   "adcode": "421300",
+   "prov": "湖北",
+   "dv": "随州市",
+   "q3": {
+    "gdp_yi": 1224.55,
+    "growth_pct": 4.1,
+    "src": "http://tjj.suizhou.gov.cn/fbjd_20/zwgk/xxgkml/tjfx/qstjfx_/202610/t20261030_1462891.shtml",
+    "published": "2026-10-30",
+    "note": "市局通稿《2026年前三季度随州市经济运行情况》"
+   },
+   "status": "q3_ok"
+  },
+  "长沙": {
+   "adcode": "430100",
+   "prov": "湖南",
+   "dv": "长沙市",
+   "q3": {
+    "gdp_yi": 12239.13,
+    "growth_pct": 1.6,
+    "src": "https://tjj.changsha.gov.cn/tjxx/tjsj/sjfb/202610/t20261029_12603030.html",
+    "published": "2026-10-29",
+    "note": "市局通稿《2026年前三季度长沙市经济运行情况》，“根据地区生产总值统一核算结果”"
+   },
+   "status": "q3_ok"
+  },
+  "株洲": {
+   "adcode": "430200",
+   "prov": "湖南",
+   "dv": "株洲市",
+   "q3": {
+    "gdp_yi": 3124.15,
+    "growth_pct": 4,
+    "src": "http://tjj.zhuzhou.gov.cn/c21834/20261109/i2541234.html",
+    "published": "2026-11-09",
+    "note": "市局通稿《2026年株洲市前三季度GDP同比增长4.0%》"
+   },
+   "status": "q3_ok"
+  },
+  "湘潭": {
+   "adcode": "430300",
+   "prov": "湖南",
+   "dv": "湘潭市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局站点 0 字节不可达"
+   },
+   "status": "not_found"
+  },
+  "衡阳": {
+   "adcode": "430400",
+   "prov": "湖南",
+   "dv": "衡阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户 412 反爬拦截（WAF）"
+   },
+   "status": "not_found"
+  },
+  "邵阳": {
+   "adcode": "430500",
+   "prov": "湖南",
+   "dv": "邵阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "仅检到 2025 年前三季度数据（1974.61 亿，2025-12-05 发布），2026 年 1-9 月通稿未检索到"
+   },
+   "status": "not_found"
+  },
+  "岳阳": {
+   "adcode": "430600",
+   "prov": "湖南",
+   "dv": "岳阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局候选文章无 GDP 数值段落"
+   },
+   "status": "not_found"
+  },
+  "常德": {
+   "adcode": "430700",
+   "prov": "湖南",
+   "dv": "常德市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局候选文章无 GDP 数值段落"
+   },
+   "status": "not_found"
+  },
+  "张家界": {
+   "adcode": "430800",
+   "prov": "湖南",
+   "dv": "张家界市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局文章仅 1 篇候选且无 GDP 数值段落"
+   },
+   "status": "not_found"
+  },
+  "益阳": {
+   "adcode": "430900",
+   "prov": "湖南",
+   "dv": "益阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局候选文章无 GDP 数值段落"
+   },
+   "status": "not_found"
+  },
+  "郴州": {
+   "adcode": "431000",
+   "prov": "湖南",
+   "dv": "郴州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户站点 0 字节不可达"
+   },
+   "status": "not_found"
+  },
+  "永州": {
+   "adcode": "431100",
+   "prov": "湖南",
+   "dv": "永州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市局站点 0 字节不可达"
+   },
+   "status": "not_found"
+  },
+  "怀化": {
+   "adcode": "431200",
+   "prov": "湖南",
+   "dv": "怀化市",
+   "q3": {
+    "gdp_yi": 1650.72,
+    "growth_pct": 3.7,
+    "src": "https://www.huaihua.gov.cn/huaihua/c115176/202611/f4a9f902194841fabace92a9540843cb.shtml",
+    "published": "2026-11-16",
+    "note": "市局通稿《怀化市2026年前三季度经济形势分析》"
+   },
+   "status": "q3_ok"
+  },
+  "娄底": {
+   "adcode": "431300",
+   "prov": "湖南",
+   "dv": "娄底市",
+   "q3": {
+    "gdp_yi": 1792.52,
+    "growth_pct": 4.3,
+    "src": "http://tjj.hnloudi.gov.cn/ldtjj/tjgz/tjyw/202610/dd28144ba35246bca10a8299dd6c10f6.shtml",
+    "published": "2026-10-29",
+    "note": "市局通稿《前三季度全市实现地区生产总值同比增长4.3%》"
+   },
+   "status": "q3_ok"
+  },
+  "湘西州": {
+   "adcode": "433100",
+   "prov": "湖南",
+   "dv": "湘西土家族苗族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户 412 反爬拦截（WAF），自治州口径未取到"
+   },
+   "status": "not_found"
+  }
+ }
+}

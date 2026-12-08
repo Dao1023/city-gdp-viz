@@ -1,0 +1,456 @@
+{
+ "group": "g3-henan-anhui",
+ "cities": {
+  "郑州": {
+   "adcode": "410100",
+   "prov": "河南",
+   "dv": "郑州市",
+   "q3": {
+    "gdp_yi": 11862.1,
+    "growth_pct": 4.9,
+    "src": "https://tjj.zhengzhou.gov.cn/tjxx/10313501.jhtml",
+    "published": "2026-10-26",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-26"
+  },
+  "开封": {
+   "adcode": "410200",
+   "prov": "河南",
+   "dv": "开封市",
+   "q3": {
+    "gdp_yi": 2251.84,
+    "growth_pct": 4.8,
+    "src": "https://tjj.kaifeng.gov.cn/kfstjjwz/cqsfx/pc/content/content_2115697468260413440.html",
+    "published": "2026-10-29",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "洛阳": {
+   "adcode": "410300",
+   "prov": "河南",
+   "dv": "洛阳市",
+   "q3": {
+    "gdp_yi": 4735.1,
+    "growth_pct": 5,
+    "src": "http://lytjj.ly.gov.cn/2026/10-25/1092823.html",
+    "published": "2026-10-25",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-25"
+  },
+  "平顶山": {
+   "adcode": "410400",
+   "prov": "河南",
+   "dv": "平顶山市",
+   "q3": {
+    "gdp_yi": 2281.62,
+    "growth_pct": 4.7,
+    "src": "https://tjj.pds.gov.cn/contents/14077/758698.html",
+    "published": "2026-10-26",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-26"
+  },
+  "鹤壁": {
+   "adcode": "410600",
+   "prov": "河南",
+   "dv": "鹤壁市",
+   "q3": {
+    "gdp_yi": 891.02,
+    "growth_pct": 5.4,
+    "src": "https://tjj.hebi.gov.cn/zfxxgk/fdzdgknr/tjxx/tjfx/art/2026/art_f99cd4dd5fee487fb9ef0495ad9a62e2.html",
+    "published": "",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "新乡": {
+   "adcode": "410700",
+   "prov": "河南",
+   "dv": "新乡市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未获得 2026 前三季度市级数据"
+   },
+   "status": "not_found"
+  },
+  "焦作": {
+   "adcode": "410800",
+   "prov": "河南",
+   "dv": "焦作市",
+   "q3": {
+    "gdp_yi": 1966.1,
+    "growth_pct": 5.1,
+    "src": "https://tjj.jiaozuo.gov.cn/2026/10-26/618305.html",
+    "published": "2026-10-26",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-26"
+  },
+  "濮阳": {
+   "adcode": "410900",
+   "prov": "河南",
+   "dv": "濮阳市",
+   "q3": {
+    "gdp_yi": 1640.6,
+    "growth_pct": 4.7,
+    "src": "https://pystj.puyang.gov.cn/content/2026/1350618.html",
+    "published": "",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "许昌": {
+   "adcode": "411000",
+   "prov": "河南",
+   "dv": "许昌市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未获得 2026 前三季度市级数据"
+   },
+   "status": "not_found"
+  },
+  "漯河": {
+   "adcode": "411100",
+   "prov": "河南",
+   "dv": "漯河市",
+   "q3": {
+    "gdp_yi": 1575.7,
+    "growth_pct": 5.6,
+    "src": "https://www.luohe.gov.cn/ztzl1/sjtjyfx/sjfx/content_1067980",
+    "published": "2026-10-28",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-28"
+  },
+  "三门峡": {
+   "adcode": "411200",
+   "prov": "河南",
+   "dv": "三门峡市",
+   "q3": {
+    "gdp_yi": 1283.11,
+    "growth_pct": 5.3,
+    "src": "http://tjj.smx.gov.cn/327/2026/10/2322472.html",
+    "published": "2026-10-23",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-23"
+  },
+  "南阳": {
+   "adcode": "411300",
+   "prov": "河南",
+   "dv": "南阳市",
+   "q3": {
+    "gdp_yi": 4003.71,
+    "growth_pct": 5.5,
+    "src": "https://tj.nanyang.gov.cn/2026/10-27/1450273.html",
+    "published": "2026-10-27",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-27"
+  },
+  "商丘": {
+   "adcode": "411400",
+   "prov": "河南",
+   "dv": "商丘市",
+   "q3": {
+    "gdp_yi": 2699.5,
+    "growth_pct": 5.6,
+    "src": "https://tjj.shangqiu.gov.cn/zwgk/fdzdgknr/zdlygk17sqstjj/tjfx17sqstjj/content_262143",
+    "published": "2026-10-28",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-28"
+  },
+  "信阳": {
+   "adcode": "411500",
+   "prov": "河南",
+   "dv": "信阳市",
+   "q3": {
+    "gdp_yi": 2508.48,
+    "growth_pct": 5.3,
+    "src": "http://tjj.xinyang.gov.cn/2026/10-27/810716.html",
+    "published": "2026-10-27",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-27"
+  },
+  "周口": {
+   "adcode": "411600",
+   "prov": "河南",
+   "dv": "周口市",
+   "q3": {
+    "gdp_yi": 2928.8,
+    "growth_pct": 5.4,
+    "src": "https://tjj.zhoukou.gov.cn/sitesources/tjj/page_pc/tjfw/zxfbyjd/articled56c2dc7696c4da1b403446172cf643e.html",
+    "published": "",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-24"
+  },
+  "驻马店": {
+   "adcode": "411700",
+   "prov": "河南",
+   "dv": "驻马店市",
+   "q3": {
+    "gdp_yi": 2761.95,
+    "growth_pct": 5.5,
+    "src": "https://tjj.zhumadian.gov.cn/zwyw/tjsj1/tjsj2/202610/t20261028_732376.html",
+    "published": "2026-10-28",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-28"
+  },
+  "济源": {
+   "adcode": "419001",
+   "prov": "河南",
+   "dv": "济源市",
+   "q3": {
+    "gdp_yi": 649.9,
+    "growth_pct": 5.7,
+    "src": "http://fgw.jiyuan.gov.cn/14186/17304/20646/t1012276.html",
+    "published": "2026-11-09",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "合肥": {
+   "adcode": "340100",
+   "prov": "安徽",
+   "dv": "合肥市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未获得 2026 前三季度市级数据"
+   },
+   "status": "not_found"
+  },
+  "芜湖": {
+   "adcode": "340200",
+   "prov": "安徽",
+   "dv": "芜湖市",
+   "q3": {
+    "gdp_yi": 4282,
+    "growth_pct": 5.8,
+    "src": "https://tjj.wuhu.gov.cn/tjxx/tjfx/8964754.html",
+    "published": "2026-10-30",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-30"
+  },
+  "蚌埠": {
+   "adcode": "340300",
+   "prov": "安徽",
+   "dv": "蚌埠市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未获得 2026 前三季度市级数据"
+   },
+   "status": "not_found"
+  },
+  "淮南": {
+   "adcode": "340400",
+   "prov": "安徽",
+   "dv": "淮南市",
+   "q3": {
+    "gdp_yi": 1374.4,
+    "growth_pct": 4.1,
+    "src": "https://tjj.huainan.gov.cn/zxfbyjd/551872921.html",
+    "published": "2026-11-02",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-11-02"
+  },
+  "马鞍山": {
+   "adcode": "340500",
+   "prov": "安徽",
+   "dv": "马鞍山市",
+   "q3": {
+    "gdp_yi": 2332.3,
+    "growth_pct": 3,
+    "src": "https://tjj.mas.gov.cn/tjxx/2006593281.html",
+    "published": "2026-11-03",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-11-03"
+  },
+  "淮北": {
+   "adcode": "340600",
+   "prov": "安徽",
+   "dv": "淮北市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未获得 2026 前三季度市级数据"
+   },
+   "status": "not_found"
+  },
+  "铜陵": {
+   "adcode": "340700",
+   "prov": "安徽",
+   "dv": "铜陵市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未获得 2026 前三季度市级数据"
+   },
+   "status": "not_found"
+  },
+  "安庆": {
+   "adcode": "340800",
+   "prov": "安徽",
+   "dv": "安庆市",
+   "q3": {
+    "gdp_yi": 2632.7,
+    "growth_pct": 5.2,
+    "src": "https://tjj.anqing.gov.cn/tjsj/tjfx/2004232821.html",
+    "published": "2026-10-30",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-30"
+  },
+  "黄山": {
+   "adcode": "341000",
+   "prov": "安徽",
+   "dv": "黄山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "未获得 2026 前三季度市级数据"
+   },
+   "status": "not_found"
+  },
+  "滁州": {
+   "adcode": "341100",
+   "prov": "安徽",
+   "dv": "滁州市",
+   "q3": {
+    "gdp_yi": 3469,
+    "growth_pct": 5.2,
+    "src": "https://tjj.chuzhou.gov.cn/qwfb/1104477293.html",
+    "published": "2026-10-29",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-29"
+  },
+  "阜阳": {
+   "adcode": "341200",
+   "prov": "安徽",
+   "dv": "阜阳市",
+   "q3": {
+    "gdp_yi": 3122.5,
+    "growth_pct": 5.7,
+    "src": "https://tjj.fy.gov.cn/Content/show/1347411.html",
+    "published": "2026-10-29",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-29"
+  },
+  "宿州": {
+   "adcode": "341300",
+   "prov": "安徽",
+   "dv": "宿州市",
+   "q3": {
+    "gdp_yi": 2064.1,
+    "growth_pct": 3.8,
+    "src": "https://tjj.ahsz.gov.cn/sjsz/tjxx/196581201.html",
+    "published": "2026-11-02",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-11-02"
+  },
+  "六安": {
+   "adcode": "341500",
+   "prov": "安徽",
+   "dv": "六安市",
+   "q3": {
+    "gdp_yi": 1930.8,
+    "growth_pct": 5.3,
+    "src": "https://tjj.luan.gov.cn/sjla/tjfx/5509161.html",
+    "published": "2026-11-04",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-11-04"
+  },
+  "亳州": {
+   "adcode": "341600",
+   "prov": "安徽",
+   "dv": "亳州市",
+   "q3": {
+    "gdp_yi": 2082.9,
+    "growth_pct": 4.2,
+    "src": "https://tj.bozhou.gov.cn/OpennessContent/show/3024759.html",
+    "published": "2026-10-27",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-27"
+  },
+  "池州": {
+   "adcode": "341700",
+   "prov": "安徽",
+   "dv": "池州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": 5.7,
+    "src": "https://cztjj.chizhou.gov.cn/Content/show/791323.html",
+    "published": "",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "only_growth",
+   "published": "2026-11-02"
+  },
+  "宣城": {
+   "adcode": "341800",
+   "prov": "安徽",
+   "dv": "宣城市",
+   "q3": {
+    "gdp_yi": 1716.7,
+    "growth_pct": 4.3,
+    "src": "https://tjj.xuancheng.gov.cn/Content/show/1735572.html",
+    "published": "2026-10-30",
+    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+   },
+   "status": "q3_ok",
+   "published": "2026-10-30"
+  }
+ }
+}
