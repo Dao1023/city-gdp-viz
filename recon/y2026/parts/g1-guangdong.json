@@ -1,7 +1,7 @@
 {
  "group": "g1-guangdong",
- "generated": "2026-12-08T10:38:21.006Z",
- "count_ok": 12,
+ "generated": "2026-12-08T10:53:40.524Z",
+ "count_ok": 23,
  "count_total": 24,
  "cities": {
   "广州": {
@@ -9,11 +9,11 @@
    "prov": "广东",
    "dv": "广州市",
    "q3": {
-    "gdp_yi": 24851,
+    "gdp_yi": 24850.68,
     "growth_pct": 5.7,
     "src": "http://tjj.gz.gov.cn/stats_newtjyw/sjjd/content/post_11068392.html",
     "published": "2026-10-26",
-    "note": "市局通稿《2026年前三季度广州经济运行情况》，“根据广东省地区生产总值统一核算结果”"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产207.6/二产5763.49/三产18879.6 亿元；市级通稿：市局通稿《2026年前三季度广州经济运行情况》，“根据广东省地区生产总值统一核算结果”"
    },
    "status": "q3_ok"
   },
@@ -22,13 +22,13 @@
    "prov": "广东",
    "dv": "韶关市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 1280.18,
+    "growth_pct": 5.3,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产172.92/二产423.18/三产684.08 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "深圳": {
    "adcode": "440300",
@@ -39,7 +39,7 @@
     "growth_pct": 6,
     "src": "https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjfx/content/post_13036775.html",
     "published": "2026-10-23",
-    "note": "全省统一核算结果"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产20.09/二产11020.06/三产19210.7 亿元；市级通稿：全省统一核算结果"
    },
    "status": "q3_ok"
   },
@@ -48,13 +48,13 @@
    "prov": "广东",
    "dv": "珠海市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 3558.96,
+    "growth_pct": 5.9,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产47.49/二产1494.03/三产2017.45 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "汕头": {
    "adcode": "440500",
@@ -65,7 +65,7 @@
     "growth_pct": 1.5,
     "src": "https://www.shantou.gov.cn/tjj/tjzl/tjkx/content/post_2580757.html",
     "published": "2026-10-29",
-    "note": "《2026年前三季度汕头经济运行简况》"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产86.35/二产828.58/三产1317.28 亿元；市级通稿：《2026年前三季度汕头经济运行简况》"
    },
    "status": "q3_ok"
   },
@@ -74,13 +74,13 @@
    "prov": "广东",
    "dv": "佛山市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 9535.2,
+    "growth_pct": 0.1,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产160.92/二产4590.03/三产4784.26 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "江门": {
    "adcode": "440700",
@@ -91,7 +91,7 @@
     "growth_pct": 4.9,
     "src": "http://www.jiangmen.gov.cn/newzwgk/sjfb/sjkd/content/post_3578554.html",
     "published": "2026-10-30",
-    "note": "《2026年前三季度江门经济运行简况》"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产232.25/二产1394.89/三产1525.51 亿元；市级通稿：《2026年前三季度江门经济运行简况》"
    },
    "status": "q3_ok"
   },
@@ -104,7 +104,7 @@
     "growth_pct": 2.9,
     "src": "https://www.zhanjiang.gov.cn/zwgk/sjfb/tjfx/content/post_2242301.html",
     "published": "2026-10-29",
-    "note": "《2026年前三季度湛江经济运行简况》"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产475.38/二产1017.26/三产1399.89 亿元；市级通稿：《2026年前三季度湛江经济运行简况》"
    },
    "status": "q3_ok"
   },
@@ -113,26 +113,26 @@
    "prov": "广东",
    "dv": "茂名市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 3008.49,
+    "growth_pct": 2.2,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产565.38/二产782.46/三产1660.65 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "肇庆": {
    "adcode": "441200",
    "prov": "广东",
    "dv": "肇庆市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 2134.53,
+    "growth_pct": 0.7,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产322.03/二产802.44/三产1010.06 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "惠州": {
    "adcode": "441300",
@@ -143,7 +143,7 @@
     "growth_pct": 3.7,
     "src": "http://www.huizhou.gov.cn/zwgk/sjjd/tjjc/content/post_5882066.html",
     "published": "2026-10-29",
-    "note": "市政府门户转发市局《2026年前三季度惠州经济运行简况》"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产237.27/二产2535.82/三产1939.46 亿元；市级通稿：市政府门户转发市局《2026年前三季度惠州经济运行简况》"
    },
    "status": "q3_ok"
   },
@@ -156,7 +156,7 @@
     "growth_pct": 6.3,
     "src": "https://www.meizhou.gov.cn/zwgk/sjfb/sjjdfx/content/post_2961099.html",
     "published": "2026-10-28",
-    "note": "《2026年前三季度梅州市经济运行情况简析》"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产179.13/二产382.9/三产632.37 亿元；市级通稿：《2026年前三季度梅州市经济运行情况简析》"
    },
    "status": "q3_ok"
   },
@@ -165,13 +165,13 @@
    "prov": "广东",
    "dv": "汕尾市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 1175.6,
+    "growth_pct": 4.8,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产153.63/二产308.43/三产713.55 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "河源": {
    "adcode": "441600",
@@ -181,8 +181,8 @@
     "gdp_yi": 1037.78,
     "growth_pct": 1,
     "src": "http://www.heyuan.gov.cn/zwgk/tjsj/tjyb/content/post_722829.html",
-    "published": "",
-    "note": "《2026年1-9月河源主要经济指标情况》正文含“2026年前三季度全市地区生产总值1037.78亿元”；页面日期栏解析异常，发布日期待核"
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产125.39/二产343.73/三产568.67 亿元；市级通稿：《2026年1-9月河源主要经济指标情况》正文含“2026年前三季度全市地区生产总值1037.78亿元”；页面日期栏解析异常，发布日期待核"
    },
    "status": "q3_ok"
   },
@@ -191,26 +191,26 @@
    "prov": "广东",
    "dv": "阳江市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 1207.81,
+    "growth_pct": 2.7,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产189.01/二产444.98/三产573.83 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "清远": {
    "adcode": "441800",
    "prov": "广东",
    "dv": "清远市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 1737.02,
+    "growth_pct": 5.6,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产243.61/二产630.48/三产862.93 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "东莞": {
    "adcode": "441900",
@@ -221,7 +221,7 @@
     "growth_pct": 5.5,
     "src": "http://tjj.dg.gov.cn/tjzl/tjfx/content/post_4599501.html",
     "published": "2026-10-27",
-    "note": "全省统一核算结果"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产25.56/二产5697.91/三产4233.49 亿元；市级通稿：全省统一核算结果"
    },
    "status": "q3_ok"
   },
@@ -230,26 +230,26 @@
    "prov": "广东",
    "dv": "中山市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 3203.45,
+    "growth_pct": 5.2,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产61.5/二产1669.66/三产1472.29 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "潮州": {
    "adcode": "445100",
    "prov": "广东",
    "dv": "潮州市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 1093.24,
+    "growth_pct": 4.9,
+    "src": "http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html",
+    "published": "2026-11-06",
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产101.53/二产493.05/三产498.66 亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "揭阳": {
    "adcode": "445200",
@@ -260,7 +260,7 @@
     "growth_pct": 1.1,
     "src": "http://www.jieyang.gov.cn/tjj/tjsj/kx/content/post_1057449.html",
     "published": "2026-10-30",
-    "note": "《前三季度全市经济运行简况》"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产164.42/二产660.91/三产1042.27 亿元；市级通稿：《前三季度全市经济运行简况》"
    },
    "status": "q3_ok"
   },
@@ -273,7 +273,7 @@
     "growth_pct": 5.9,
     "src": "https://www.yunfu.gov.cn/tjj/zdht/sy/tjyb/content/post_2050927.html",
     "published": "2026-10-27",
-    "note": "市局统计月报栏目"
+    "note": "数值取自广东省统计局《2026年前三季度各市地区生产总值初步核算结果》分市表（http://stats.gd.gov.cn/fsjdgnsczz/content/post_4970761.html，发布 2026-11-06）：一产169.17/二产287.53/三产551.36 亿元；市级通稿：市局统计月报栏目"
    },
    "status": "q3_ok"
   },
@@ -295,13 +295,13 @@
    "prov": "海南",
    "dv": "三亚市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "gdp_yi": 745.05,
+    "growth_pct": 3,
+    "src": "https://tjj.sanya.gov.cn/tjjsite/hygq/202610/e6b945dfdc8b45e58756cfa71fc16fca.shtml",
+    "published": "2026-10-28",
+    "note": "市统计局《2026年前三季度三亚市经济运行情况》原文：“根据地区生产总值统一核算结果，前三季度全市地区生产总值745.05亿元，按不变价格计算，同比增长3.0%”；一产75.96/二产87.22/三产581.87亿元"
    },
-   "status": "not_found"
+   "status": "q3_ok"
   },
   "儋州": {
    "adcode": "460400",
@@ -312,7 +312,7 @@
     "growth_pct": null,
     "src": "",
     "published": "",
-    "note": "未检索到 2026 年 1-9 月市级 GDP 通稿"
+    "note": "儋州市政府“数据>统计信息”栏目（https://www.danzhou.gov.cn/danzhou/sj/tjxx/）截至采集日最新一条为 2026-06-25《2026年1-5月份儋州市主要经济指标完成情况》，2026年1-9月生产总值/主要指标尚未发布；统计公报栏仅到 2025 年；省统计局“数据发布与解读”仅有全省口径的《2026年1-10月海南省主要经济指标》，无分市县表。故不存在可引用的 2026 前三季度市级 GDP 官方数值。"
    },
    "status": "not_found"
   }
