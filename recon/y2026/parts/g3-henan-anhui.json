@@ -65,7 +65,7 @@
     "growth_pct": 5.4,
     "src": "https://tjj.hebi.gov.cn/zfxxgk/fdzdgknr/tjxx/tjfx/art/2026/art_f99cd4dd5fee487fb9ef0495ad9a62e2.html",
     "published": "",
-    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+    "note": "统计局文章页无发布日期，published 留空"
    },
    "status": "q3_ok"
   },
@@ -78,7 +78,7 @@
     "growth_pct": null,
     "src": "",
     "published": "",
-    "note": "未获得 2026 前三季度市级数据"
+    "note": "统计局站仅\"工作动态/统计年鉴\"栏目，无2026年前三季度经济运行稿；市政府门户同站群检索未见通稿"
    },
    "status": "not_found"
   },
@@ -105,7 +105,7 @@
     "growth_pct": 4.7,
     "src": "https://pystj.puyang.gov.cn/content/2026/1350618.html",
     "published": "",
-    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+    "note": "文章页无发布日期，published 留空"
    },
    "status": "q3_ok"
   },
@@ -118,7 +118,7 @@
     "growth_pct": null,
     "src": "",
     "published": "",
-    "note": "未获得 2026 前三季度市级数据"
+    "note": "tjj.xuchang.gov.cn / xctjj.xuchang.gov.cn / tjj.xc.gov.cn 均 DNS 解析失败；门户仅有统计公报栏目"
    },
    "status": "not_found"
   },
@@ -201,7 +201,7 @@
     "growth_pct": 5.4,
     "src": "https://tjj.zhoukou.gov.cn/sitesources/tjj/page_pc/tjfw/zxfbyjd/articled56c2dc7696c4da1b403446172cf643e.html",
     "published": "",
-    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+    "note": "统计局\"最新发布与解读\"栏目文章，页面无发布日期"
    },
    "status": "q3_ok",
    "published": "2026-10-24"
@@ -242,7 +242,7 @@
     "growth_pct": null,
     "src": "",
     "published": "",
-    "note": "未获得 2026 前三季度市级数据"
+    "note": "tjj.hefei.gov.cn 首页与 /tjsj/ /tjxx/ 全部返回 521 反爬外壳（与新乡同套 CMS 但更严），www.hefei.gov.cn 同"
    },
    "status": "not_found"
   },
@@ -269,7 +269,7 @@
     "growth_pct": null,
     "src": "",
     "published": "",
-    "note": "未获得 2026 前三季度市级数据"
+    "note": "统计局仅有逐月\"统计月报\"栏目，2026年1-9月页 https://tjj.bengbu.gov.cn/tslm/tjxx/141111517.html 正文为空、无 pdf/xls 附件链接（疑图片或JS渲染）"
    },
    "status": "not_found"
   },
@@ -310,7 +310,7 @@
     "growth_pct": null,
     "src": "",
     "published": "",
-    "note": "未获得 2026 前三季度市级数据"
+    "note": "tjj.huaibei.gov.cn DNS 失败；门户 /sjkf/sjfb/index.html 为 JS 数据查询组件，无静态数值"
    },
    "status": "not_found"
   },
@@ -323,7 +323,7 @@
     "growth_pct": null,
     "src": "",
     "published": "",
-    "note": "未获得 2026 前三季度市级数据"
+    "note": "统计局 /pc/list.html CMS 的\"统计分析\"最新止于2025年，\"数据发布\"页正文为空"
    },
    "status": "not_found"
   },
@@ -350,7 +350,7 @@
     "growth_pct": null,
     "src": "",
     "published": "",
-    "note": "未获得 2026 前三季度市级数据"
+    "note": "tjj.huangshan.gov.cn 与 www.huangshan.gov.cn 均 412 \"Environment Checking\" WAF 拦截"
    },
    "status": "not_found"
   },
@@ -433,7 +433,7 @@
     "growth_pct": 5.7,
     "src": "https://cztjj.chizhou.gov.cn/Content/show/791323.html",
     "published": "",
-    "note": "2026年前三季度（1-9月）累计，现价亿元；增速为不变价同比"
+    "note": "新闻发布会答记者问稿仅\"全市GDP同比增长5.7%\"，未披露绝对值，故只取增速"
    },
    "status": "only_growth",
    "published": "2026-11-02"

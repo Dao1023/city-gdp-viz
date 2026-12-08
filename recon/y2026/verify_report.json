@@ -1,7 +1,7 @@
 [
  {
-  "n": "丽水",
-  "src": "https://tjj.lishui.gov.cn/col/col1229892120/art/2026/art_aad87c0022254219964a94f1f1204685.html",
+  "n": "宁德",
+  "src": "http://tjj.ningde.gov.cn/xxgk/zcfg/zcjd/202610/t20261028_2494197.htm",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -12,8 +12,8 @@
   "note": "总量+增速"
  },
  {
-  "n": "平凉",
-  "src": "http://tjj.pingliang.gov.cn/zfxxgk/fdzdgknr/tjsj/yjdsj/art/2026/art_95b4fd3cf09743e99c4ed95d57e24e5f.html",
+  "n": "丽水",
+  "src": "https://tjj.lishui.gov.cn/col/col1229892120/art/2026/art_aad87c0022254219964a94f1f1204685.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -24,14 +24,8 @@
   "note": "总量+增速"
  },
  {
-  "n": "金华",
-  "src": "https://tjj.jinhua.gov.cn/col/col1229317895/art/2026/art_1912b7557dc64ac49c14759eb8e9fc3f.html",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
-  "n": "咸阳",
-  "src": "http://tjj.xianyang.gov.cn/tjgz/tjxx/202611/t20261116_2139119.html",
+  "n": "平凉",
+  "src": "http://tjj.pingliang.gov.cn/zfxxgk/fdzdgknr/tjsj/yjdsj/art/2026/art_95b4fd3cf09743e99c4ed95d57e24e5f.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -54,14 +48,26 @@
   "note": "总量+增速"
  },
  {
-  "n": "深圳",
-  "src": "https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjfx/content/post_13036775.html",
+  "n": "咸阳",
+  "src": "http://tjj.xianyang.gov.cn/tjgz/tjxx/202611/t20261116_2139119.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "金华",
+  "src": "https://tjj.jinhua.gov.cn/col/col1229317895/art/2026/art_1912b7557dc64ac49c14759eb8e9fc3f.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
   "n": "东营",
   "src": "http://dystjj.dongying.gov.cn/art/2026/11/2/art_203347_10289746.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "深圳",
+  "src": "https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjfx/content/post_13036775.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -84,14 +90,26 @@
   "note": "总量+增速"
  },
  {
-  "n": "柳州",
-  "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28303259.shtml",
+  "n": "甘孜州",
+  "src": "http://tjj.gzz.gov.cn/tjyw/article/745486",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
   "n": "泰安",
   "src": "https://tjj.taian.gov.cn/art/2026/11/24/art_46884_10303409.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "柳州",
+  "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28303259.shtml",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "温州",
+  "src": "http://wztjj.wenzhou.gov.cn/col/col1229429195/art/2026/art_f44b0c1d014b4ee497b9ef7066db631f.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -108,12 +126,6 @@
   "note": "总量+增速"
  },
  {
-  "n": "温州",
-  "src": "http://wztjj.wenzhou.gov.cn/col/col1229429195/art/2026/art_f44b0c1d014b4ee497b9ef7066db631f.html",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
   "n": "苏州",
   "src": "http://tjj.suzhou.gov.cn/sztjj/sjfbyjd/202610/97a2efe153df47c8b8f4754ec6b8b230.shtml",
   "verdict": "ok",
@@ -122,6 +134,18 @@
  {
   "n": "广州",
   "src": "http://tjj.gz.gov.cn/stats_newtjyw/sjjd/content/post_11068392.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "眉山",
+  "src": "http://www.ms.gov.cn/info/6608/1203509.htm",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "烟台",
+  "src": "https://tjj.yantai.gov.cn/col/col117/art/2026/art_1beb28e7742c4e65b49c2c38d8523957.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -138,14 +162,14 @@
   "note": "总量+增速"
  },
  {
-  "n": "烟台",
-  "src": "https://tjj.yantai.gov.cn/col/col117/art/2026/art_1beb28e7742c4e65b49c2c38d8523957.html",
+  "n": "武汉",
+  "src": "https://tjj.wuhan.gov.cn/ztzl_49/xwfbh/202610/t20261023_2867422.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "聊城",
-  "src": "http://tjj.liaocheng.gov.cn/channel_t_178_12966/doc_6ae85441037b3d2a16689dd7.html",
+  "n": "济源",
+  "src": "http://fgw.jiyuan.gov.cn/14186/17304/20646/t1012276.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -156,20 +180,26 @@
   "note": "总量+增速"
  },
  {
-  "n": "上海",
-  "src": "https://tjj.sh.gov.cn/tjxw/20261021/9b4d5e5607ca4d3aac0037f386800320.html",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
   "n": "绵阳",
   "src": "http://tjj.my.gov.cn/mystjj/c101711/202610/8f97578ef76f4b628947ce82b21c944a.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "南阳",
-  "src": "https://tj.nanyang.gov.cn/2026/10-27/1450273.html",
+  "n": "上海",
+  "src": "https://tjj.sh.gov.cn/tjxw/20261021/9b4d5e5607ca4d3aac0037f386800320.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "漯河",
+  "src": "https://www.luohe.gov.cn/ztzl1/sjtjyfx/sjfx/content_1067980",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "石嘴山",
+  "src": "https://www.shizuishan.gov.cn/zwgk/zfxxgkml/tjsj/siwncwomnnk9/202610/t20261023_5379941.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -186,20 +216,14 @@
   "note": "总量+增速"
  },
  {
-  "n": "石嘴山",
-  "src": "https://www.shizuishan.gov.cn/zwgk/zfxxgkml/tjsj/siwncwomnnk9/202610/t20261023_5379941.html",
+  "n": "聊城",
+  "src": "http://tjj.liaocheng.gov.cn/channel_t_178_12966/doc_6ae85441037b3d2a16689dd7.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "漯河",
-  "src": "https://www.luohe.gov.cn/ztzl1/sjtjyfx/sjfx/content_1067980",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
-  "n": "泸州",
-  "src": "https://tjj.luzhou.gov.cn/tjsj/tjxxfb/content_1160234",
+  "n": "南阳",
+  "src": "https://tj.nanyang.gov.cn/2026/10-27/1450273.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -216,6 +240,12 @@
   "note": "总量+增速"
  },
  {
+  "n": "泸州",
+  "src": "https://tjj.luzhou.gov.cn/tjsj/tjxxfb/content_1160234",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
   "n": "东莞",
   "src": "http://tjj.dg.gov.cn/tjzl/tjfx/content/post_4599501.html",
   "verdict": "ok",
@@ -228,10 +258,16 @@
   "note": "总量+增速"
  },
  {
-  "n": "镇江",
-  "src": "https://tjj.zhenjiang.gov.cn/tjj/tjsj1/202610/f7e06759803c47b18be1aaad35b55274.shtml",
+  "n": "十堰",
+  "src": "http://tjj.shiyan.gov.cn/tjfx_31637/202610/t20261029_5022402.shtml",
   "verdict": "ok",
   "note": "总量+增速"
+ },
+ {
+  "n": "阿坝州",
+  "src": "http://www.abazhou.gov.cn/abazhou/sjxz/202611/3b1fc1e11241434d950261d636899ebb/files/5160e9c5dfbf4d17ad67f81f7bb8c42a.xls",
+  "verdict": "file",
+  "note": "附件形式，未做文本核对"
  },
  {
   "n": "台州",
@@ -240,20 +276,26 @@
   "note": "总量+增速"
  },
  {
-  "n": "济源",
-  "src": "http://fgw.jiyuan.gov.cn/14186/17304/20646/t1012276.html",
+  "n": "鹤壁",
+  "src": "https://tjj.hebi.gov.cn/zfxxgk/fdzdgknr/tjxx/tjfx/art/2026/art_f99cd4dd5fee487fb9ef0495ad9a62e2.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "宁波",
-  "src": "https://tjj.ningbo.gov.cn/col/col1229042910/art/2026/art_d4e69eb6ae724fd09c4d6cb183f25b39.html",
+  "n": "镇江",
+  "src": "https://tjj.zhenjiang.gov.cn/tjj/tjsj1/202610/f7e06759803c47b18be1aaad35b55274.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "驻马店",
-  "src": "https://tjj.zhumadian.gov.cn/zwyw/tjsj1/tjsj2/202610/t20261028_732376.html",
+  "n": "南京",
+  "src": "https://tjj.nanjing.gov.cn/tjxx/202610/t20261026_6025341.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "遂宁",
+  "src": "https://www.suining.gov.cn/gongkai/show/736b556910550ef3baa7d288ffc301e9.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -264,14 +306,26 @@
   "note": "总量+增速"
  },
  {
-  "n": "三门峡",
-  "src": "http://tjj.smx.gov.cn/327/2026/10/2322472.html",
+  "n": "宁波",
+  "src": "https://tjj.ningbo.gov.cn/col/col1229042910/art/2026/art_d4e69eb6ae724fd09c4d6cb183f25b39.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
   "n": "盐城",
   "src": "https://tjj.yancheng.gov.cn/art/2026/10/29/art_1773_4463783.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "信阳",
+  "src": "http://tjj.xinyang.gov.cn/2026/10-27/810716.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "南通",
+  "src": "https://tjj.nantong.gov.cn/ntstj/xwfbh/content/e39e9611-205c-43f8-b7ec-59224721d8f1.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -294,20 +348,38 @@
   "note": "总量+增速"
  },
  {
-  "n": "南通",
-  "src": "https://tjj.nantong.gov.cn/ntstj/xwfbh/content/e39e9611-205c-43f8-b7ec-59224721d8f1.html",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
   "n": "徐州",
   "src": "http://tj.xz.gov.cn/xwzx/001003/20261029/a7c5f2d8-a8fe-4a10-a0fc-f7ab485c410f.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "信阳",
-  "src": "http://tjj.xinyang.gov.cn/2026/10-27/810716.html",
+  "n": "驻马店",
+  "src": "https://tjj.zhumadian.gov.cn/zwyw/tjsj1/tjsj2/202610/t20261028_732376.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "三门峡",
+  "src": "http://tjj.smx.gov.cn/327/2026/10/2322472.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "攀枝花",
+  "src": "http://tjj.panzhihua.gov.cn/uploadfiles/202612/02/2026120218571490500534.xlsx",
+  "verdict": "file",
+  "note": "附件形式，未做文本核对"
+ },
+ {
+  "n": "焦作",
+  "src": "https://tjj.jiaozuo.gov.cn/2026/10-26/618305.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "厦门",
+  "src": "http://tjj.xm.gov.cn/tjzl/sjjd/202610/t20261023_3022763.htm",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -318,32 +390,14 @@
   "note": "总量+增速"
  },
  {
-  "n": "南京",
-  "src": "https://tjj.nanjing.gov.cn/tjxx/202610/t20261026_6025341.html",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
   "n": "遵义",
   "src": "http://tjj.zunyi.gov.cn/zfxxgk/fdzdgknr/tjxx_5711466/sjfx_5711468/202610/t20261029_91052936.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "焦作",
-  "src": "https://tjj.jiaozuo.gov.cn/2026/10-26/618305.html",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
   "n": "洛阳",
   "src": "http://lytjj.ly.gov.cn/2026/10-25/1092823.html",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
-  "n": "江门",
-  "src": "http://www.jiangmen.gov.cn/newzwgk/sjfb/sjkd/content/post_3578554.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -360,8 +414,26 @@
   "note": "总量+增速"
  },
  {
+  "n": "福州",
+  "src": "https://tjj.fuzhou.gov.cn/zwgk/tjzl/tjxx/202610/t20261029_5387384.htm",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "巴中",
+  "src": "https://tjj.cnbz.gov.cn/tjsj/yjsj/24025846.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
   "n": "郑州",
   "src": "https://tjj.zhengzhou.gov.cn/tjxx/10313501.jhtml",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "宜宾",
+  "src": "https://tjj.yibin.gov.cn/tjzl/tjxx/202610/t20261022_2279013.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -372,14 +444,8 @@
   "note": "总量+增速"
  },
  {
-  "n": "天津",
-  "src": "https://stats.tj.gov.cn/sy_51953/jjxx/202610/t20261022_7639308.html",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
-  "n": "平顶山",
-  "src": "https://tjj.pds.gov.cn/contents/14077/758698.html",
+  "n": "江门",
+  "src": "http://www.jiangmen.gov.cn/newzwgk/sjfb/sjkd/content/post_3578554.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -390,8 +456,8 @@
   "note": "总量+增速"
  },
  {
-  "n": "呼和浩特",
-  "src": "http://tjj.huhhot.gov.cn/tjyw/tjxx/202610/t20261028_2045989.html",
+  "n": "天津",
+  "src": "https://stats.tj.gov.cn/sy_51953/jjxx/202610/t20261022_7639308.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -402,10 +468,28 @@
   "note": "总量+增速"
  },
  {
-  "n": "泰州",
-  "src": "http://tjj.taizhou.gov.cn/tjzl/tjfx/art/2026/art_06f8a6889fd347c484abfc41b2710ede.html",
+  "n": "呼和浩特",
+  "src": "http://tjj.huhhot.gov.cn/tjyw/tjxx/202610/t20261028_2045989.html",
   "verdict": "ok",
   "note": "总量+增速"
+ },
+ {
+  "n": "赣州",
+  "src": "https://www.ganzhou.gov.cn/zfxxgk/tjzdtjfx/202610/d2bc660a46944d018e391e1b6b141930.shtml",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "内江",
+  "src": "http://www.neijiang.gov.cn/njs/tjsj/202610/beb0b2b9fb554ba08bae07528f5b75cd.shtml",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "石家庄",
+  "src": "https://tjj.sjz.gov.cn/columns/4c5c649f-848b-4f58-9c2c-27e2ec5771b3/202611/13/a76ca1a6-fb4c-4a6d-8fc9-f3ae9b8b9c29.html",
+  "verdict": "blocked",
+  "note": "空页面"
  },
  {
   "n": "连云港",
@@ -414,22 +498,46 @@
   "note": "总量+增速"
  },
  {
+  "n": "泰州",
+  "src": "http://tjj.taizhou.gov.cn/tjzl/tjfx/art/2026/art_06f8a6889fd347c484abfc41b2710ede.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "乐山",
+  "src": "https://www.leshan.gov.cn/lsswszf/gsgg/92337852/861948110151749.html",
+  "verdict": "mismatch",
+  "note": "正文里没有该数字"
+ },
+ {
   "n": "宣城",
   "src": "https://tjj.xuancheng.gov.cn/Content/show/1735572.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "石家庄",
-  "src": "https://tjj.sjz.gov.cn/columns/4c5c649f-848b-4f58-9c2c-27e2ec5771b3/202611/13/a76ca1a6-fb4c-4a6d-8fc9-f3ae9b8b9c29.html",
+  "n": "平顶山",
+  "src": "https://tjj.pds.gov.cn/contents/14077/758698.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "普洱",
-  "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
-  "verdict": "file",
-  "note": "附件形式，未做文本核对"
+  "n": "荆门",
+  "src": "http://fgw.jingmen.gov.cn/art/2026/11/4/art_5430_1248563.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "亳州",
+  "src": "https://tj.bozhou.gov.cn/OpennessContent/show/3024759.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "鹰潭",
+  "src": "https://www.yingtan.gov.cn/news-show-510345916600012800.html",
+  "verdict": "ok",
+  "note": "总量+增速"
  },
  {
   "n": "海东",
@@ -444,8 +552,32 @@
   "note": "总量+增速"
  },
  {
-  "n": "宿州",
-  "src": "https://tjj.ahsz.gov.cn/sjsz/tjxx/196581201.html",
+  "n": "吴忠",
+  "src": "https://www.wuzhong.gov.cn/tjsj/jdsj/202610/t20261023_5380896.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "普洱",
+  "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+  "verdict": "file",
+  "note": "附件形式，未做文本核对"
+ },
+ {
+  "n": "娄底",
+  "src": "http://tjj.hnloudi.gov.cn/ldtjj/tjgz/tjyw/202610/dd28144ba35246bca10a8299dd6c10f6.shtml",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "株洲",
+  "src": "http://tjj.zhuzhou.gov.cn/c21834/20261109/i2541234.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "莆田",
+  "src": "http://www.putian.gov.cn/zwgk/tjxx/tjfx/202611/t20261102_2242437.htm",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -456,8 +588,20 @@
   "note": "总量+增速"
  },
  {
-  "n": "吴忠",
-  "src": "https://www.wuzhong.gov.cn/tjsj/jdsj/202610/t20261023_5380896.html",
+  "n": "沧州",
+  "src": "https://tj.cangzhou.gov.cn/tj/c102387/202611/69cfce95324a4593be6ccad0f636fbd1.shtml",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "重庆",
+  "src": "http://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjjd_55469/202610/t20261020_16259454.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "宿州",
+  "src": "https://tjj.ahsz.gov.cn/sjsz/tjxx/196581201.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -468,14 +612,44 @@
   "note": "总量+增速"
  },
  {
+  "n": "怀化",
+  "src": "https://www.huaihua.gov.cn/huaihua/c115176/202611/f4a9f902194841fabace92a9540843cb.shtml",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
   "n": "惠州",
   "src": "http://www.huizhou.gov.cn/zwgk/sjjd/tjjc/content/post_5882066.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "恩施州",
-  "src": "http://tjj.enshi.gov.cn/xxgk/gkml/tjxx/tjfx/202610/t20261030_1846714.shtml",
+  "n": "凉山州",
+  "src": "https://tjj.lsz.gov.cn/xxfx/xxfx_19274/202610/t20261020_3027595.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "抚州",
+  "src": "http://tjj.jxfz.gov.cn/art/2026/10/26/art_4350_4487461.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "龙岩",
+  "src": "https://www.longyan.gov.cn/sj/sjjd/202610/t20261030_2321479.htm",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "西宁",
+  "src": "http://tjj.xining.gov.cn/tjsj/ydsj/202610/t20261028_265346.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "随州",
+  "src": "http://tjj.suizhou.gov.cn/fbjd_20/zwgk/xxgkml/tjfx/qstjfx_/202610/t20261030_1462891.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -486,8 +660,8 @@
   "note": "附件形式，未做文本核对"
  },
  {
-  "n": "西宁",
-  "src": "http://tjj.xining.gov.cn/tjsj/ydsj/202610/t20261028_265346.html",
+  "n": "南充",
+  "src": "http://www.nanchong.gov.cn/tjj/xwdt/bmxx/202610/t20261023_2368345.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -498,8 +672,14 @@
   "note": "附件形式，未做文本核对"
  },
  {
-  "n": "玉林",
-  "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28321356.shtml",
+  "n": "九江",
+  "src": "https://tjj.jiujiang.gov.cn/zwgk/tjxx/tjyb/202610/P020261029353033805515.pdf",
+  "verdict": "file",
+  "note": "附件形式，未做文本核对"
+ },
+ {
+  "n": "恩施州",
+  "src": "http://tjj.enshi.gov.cn/xxgk/gkml/tjxx/tjfx/202610/t20261030_1846714.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -518,6 +698,12 @@
  {
   "n": "马鞍山",
   "src": "https://tjj.mas.gov.cn/tjxx/2006593281.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "玉林",
+  "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28321356.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -558,8 +744,8 @@
   "note": "附件形式，未做文本核对"
  },
  {
-  "n": "湛江",
-  "src": "https://www.zhanjiang.gov.cn/zwgk/sjfb/tjfx/content/post_2242301.html",
+  "n": "南昌",
+  "src": "https://tjj.nc.gov.cn/ncstjj/sjfb/202611/d07ca885baa347bab5199a06f15cefd4.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -570,14 +756,14 @@
   "note": "附件形式，未做文本核对"
  },
  {
-  "n": "西安",
-  "src": "http://tjj.xa.gov.cn/tjsj/tjxx/2122984219269439490.html",
+  "n": "湛江",
+  "src": "https://www.zhanjiang.gov.cn/zwgk/sjfb/tjfx/content/post_2242301.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "克孜勒苏州",
-  "src": "https://www.xjkz.gov.cn/xjkz/c101981/202611/001ef2d5fb2745b9ac2ba357c0f41689.shtml",
+  "n": "鞍山",
+  "src": "http://tjj.anshan.gov.cn/html/TJJ/202611/0179418681087565.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -588,14 +774,26 @@
   "note": "附件形式，未做文本核对"
  },
  {
-  "n": "呼伦贝尔",
-  "src": "http://tjj.hlbe.gov.cn/News/show/1462085.html",
+  "n": "襄阳",
+  "src": "http://tjj.xiangyang.gov.cn/tjsj/tjfx/202610/t20261030_4080642.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "鹤壁",
-  "src": "https://tjj.hebi.gov.cn/zfxxgk/fdzdgknr/tjxx/tjfx/art/2026/art_f99cd4dd5fee487fb9ef0495ad9a62e2.html",
+  "n": "长沙",
+  "src": "https://tjj.changsha.gov.cn/tjxx/tjsj/sjfb/202610/t20261029_12603030.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "西安",
+  "src": "http://tjj.xa.gov.cn/tjsj/tjxx/2122984219269439490.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "贵港",
+  "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283257.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -618,8 +816,8 @@
   "note": "附件形式，未做文本核对"
  },
  {
-  "n": "贵港",
-  "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283257.shtml",
+  "n": "克孜勒苏州",
+  "src": "https://www.xjkz.gov.cn/xjkz/c101981/202611/001ef2d5fb2745b9ac2ba357c0f41689.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -630,14 +828,20 @@
   "note": "总量+增速"
  },
  {
+  "n": "海口",
+  "src": "http://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
   "n": "迪庆州",
   "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
   "verdict": "file",
   "note": "附件形式，未做文本核对"
  },
  {
-  "n": "崇左",
-  "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283200.shtml",
+  "n": "河源",
+  "src": "http://www.heyuan.gov.cn/zwgk/tjsj/tjyb/content/post_722829.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -654,26 +858,20 @@
   "note": "附件形式，未做文本核对"
  },
  {
-  "n": "河源",
-  "src": "http://www.heyuan.gov.cn/zwgk/tjsj/tjyb/content/post_722829.html",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
-  "n": "海口",
-  "src": "http://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
-  "verdict": "ok",
-  "note": "总量+增速"
- },
- {
   "n": "汕头",
   "src": "https://www.shantou.gov.cn/tjj/tjzl/tjkx/content/post_2580757.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
  {
-  "n": "六盘水",
-  "src": "http://tjj.gzlps.gov.cn/bmxxgk/zfxxgk/fdzdgknr/zdly/tjjb_5712554/202610/t20261031_91059583.html",
+  "n": "三明",
+  "src": "http://www.sm.gov.cn/zw/tjxx/tjjd/202610/t20261030_2330519.htm",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "崇左",
+  "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283200.shtml",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -684,8 +882,8 @@
   "note": "总量+增速"
  },
  {
-  "n": "鞍山",
-  "src": "http://tjj.anshan.gov.cn/html/TJJ/202611/0179418681087565.html",
+  "n": "六盘水",
+  "src": "http://tjj.gzlps.gov.cn/bmxxgk/zfxxgk/fdzdgknr/zdly/tjjb_5712554/202610/t20261031_91059583.html",
   "verdict": "ok",
   "note": "总量+增速"
  },
@@ -696,8 +894,14 @@
   "note": "总量+增速"
  },
  {
-  "n": "沧州",
-  "src": "https://tj.cangzhou.gov.cn/tj/c102387/202611/69cfce95324a4593be6ccad0f636fbd1.shtml",
+  "n": "周口",
+  "src": "https://tjj.zhoukou.gov.cn/sitesources/tjj/page_pc/tjfw/zxfbyjd/articled56c2dc7696c4da1b403446172cf643e.html",
+  "verdict": "ok",
+  "note": "总量+增速"
+ },
+ {
+  "n": "呼伦贝尔",
+  "src": "http://tjj.hlbe.gov.cn/News/show/1462085.html",
   "verdict": "ok",
   "note": "总量+增速"
  }
