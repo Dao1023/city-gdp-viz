@@ -1,0 +1,16 @@
+{
+ "n": "海西州",
+ "prov": "青海省",
+ "tried": [
+  "http://www.haixi.gov.cn/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.haixi.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

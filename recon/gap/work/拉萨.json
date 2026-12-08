@@ -1,0 +1,22 @@
+{
+ "n": "拉萨",
+ "prov": "西藏自治区",
+ "tried": [
+  "http://www.lasa.gov.cn/",
+  "http://www.lasa.gov.cn/lasa/zfgb/newzfgb.shtml",
+  "https://www.lasa.gov.cn/lasa/gbxx/202611/f3a9e7ca065648f79c5d902dd2c2266f/files/9d447fae60084b06834946d8bfb1df7c.pdf",
+  "https://www.lasa.gov.cn/lasa/gbxx/202610/353aca8804e74070941b926e3137cb25/files/2d23215508444c3eb41cd8f18d1602b6.pdf",
+  "https://www.lasa.gov.cn/lasa/gbxx/202609/3f54570db27649ffaccca27fdbc8de1f/files/ee50523d28ac472d99e26813fb21b738.pdf",
+  "https://www.lasa.gov.cn/lasa/gbxx/202607/5b411bd227764eaead19a3ff3e0a6a1d/files/2b2af5d9f3724c01b23e6626554ebfba.pdf",
+  "https://www.lasa.gov.cn/lasa/gbxx/202606/8985faf93ae540e0bed1065d44730b0c/files/c8529d7c874b4685949e0c711fe3e5b5.pdf"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.lasa.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

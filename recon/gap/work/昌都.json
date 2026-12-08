@@ -1,0 +1,16 @@
+{
+ "n": "昌都",
+ "prov": "西藏自治区",
+ "tried": [
+  "http://www.changdu.gov.cn/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.changdu.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

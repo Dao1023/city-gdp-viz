@@ -1,0 +1,28 @@
+{
+ "n": "黄石",
+ "prov": "湖北省",
+ "tried": [
+  "http://www.huangshi.gov.cn/",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202611/t20261102_1370643.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202609/t20260910_1358247.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202609/t20260920_1360926.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202606/t20260610_1334432.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202604/t20260407_1319129.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202603/t20260317_1314733.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202601/t20260126_1302930.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202512/t20251209_1287413.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202509/t20250929_1266191.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202508/t20250825_1253653.html",
+  "http://www.huangshi.gov.cn/xxxgk/fdzdgknr/qtzdgk/zfgb/202508/t20250807_1247942.html"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.huangshi.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

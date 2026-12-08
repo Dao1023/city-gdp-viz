@@ -1,0 +1,18 @@
+{
+ "n": "铜川",
+ "prov": "陕西省",
+ "tried": [
+  "http://www.tongchuan.gov.cn/",
+  "http://www.tongchuan.gov.cn/resources/site/104/html/tjjxxgk/zdgknr/tjgb/index.html",
+  "http://www.tongchuan.gov.cn/resources/site/1/html/xxgk/zcwj/zfgb/index.html"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.tongchuan.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

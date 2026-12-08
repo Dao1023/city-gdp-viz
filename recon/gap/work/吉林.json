@@ -1,0 +1,23 @@
+{
+ "n": "吉林",
+ "prov": "吉林省",
+ "tried": [
+  "http://www.jlcity.gov.cn/",
+  "http://xxgk.jlcity.gov.cn/szf/gknr/qifdxx/gb/",
+  "http://xxgk.jlcity.gov.cn/szf/gknr/qifdxx/gb/202608/P020260811606978937939.pdf",
+  "http://xxgk.jlcity.gov.cn/szf/gknr/qifdxx/gb/202608/P020260811606677728402.pdf",
+  "http://xxgk.jlcity.gov.cn/szf/gknr/qifdxx/gb/202606/P020260608537832306295.pdf",
+  "http://xxgk.jlcity.gov.cn/szf/gknr/qifdxx/gb/202603/P020260327590894382891.pdf",
+  "http://xxgk.jlcity.gov.cn/szf/gknr/qifdxx/gb/202601/P020260106330449912059.pdf",
+  "http://xxgk.jlcity.gov.cn/szf/gknr/qifdxx/gb/202601/P020260106329997996518.pdf"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.jlcity.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

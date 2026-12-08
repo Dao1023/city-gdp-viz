@@ -1,0 +1,37 @@
+{
+ "n": "秦皇岛",
+ "prov": "河北省",
+ "tried": [
+  "http://www.qinhuangdao.gov.cn/",
+  "http://www.qinhuangdao.gov.cn/index/zwgk/sjtj_sjfb",
+  "http://www.qinhuangdao.gov.cn/index/news/index.html?tid=7AC4A773EA4126D360304D0EA1EF3DC8",
+  "http://www.qinhuangdao.gov.cn/index/zwgk/sjtj_sjfb.html",
+  "http://www.qinhuangdao.gov.cn/index/zwgk/sjtj_tjgb.html",
+  "http://www.qinhuangdao.gov.cn/index/news/details.html?id=651364",
+  "http://www.qinhuangdao.gov.cn/index/news/details.html?id=650971",
+  "http://www.qinhuangdao.gov.cn/index/news/details.html?id=624652",
+  "http://www.qinhuangdao.gov.cn/index/news/details.html?id=622112",
+  "http://www.qinhuangdao.gov.cn/index/news/details.html?id=619296",
+  "http://www.qinhuangdao.gov.cn/index/news/details.html?id=614472",
+  "http://www.qinhuangdao.gov.cn/index/news/details.html?id=610446",
+  "http://www.qinhuangdao.gov.cn/index/news/details.html?id=605746"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.qinhuangdao.gov.cn/",
+ "status": "host-ok",
+ "availableYears": [
+  2024,
+  2023,
+  2022,
+  2021,
+  2020,
+  2019,
+  2018,
+  2017
+ ]
+}

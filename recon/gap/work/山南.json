@@ -1,0 +1,17 @@
+{
+ "n": "山南",
+ "prov": "西藏自治区",
+ "tried": [
+  "http://www.shannan.gov.cn/",
+  "http://www.shannan.gov.cn/zwgk/zfgb/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.shannan.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

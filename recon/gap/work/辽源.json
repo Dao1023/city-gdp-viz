@@ -1,0 +1,17 @@
+{
+ "n": "辽源",
+ "prov": "吉林省",
+ "tried": [
+  "http://www.liaoyuan.gov.cn/",
+  "http://www.liaoyuan.gov.cn/zwgk/zfgb/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.liaoyuan.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

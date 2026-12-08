@@ -1,0 +1,16 @@
+{
+ "n": "喀什地区",
+ "prov": "新疆维吾尔自治区",
+ "tried": [
+  "http://www.kashi.gov.cn/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.kashi.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

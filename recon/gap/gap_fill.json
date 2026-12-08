@@ -1,0 +1,170 @@
+{
+ "石家庄": {
+  "name": "石家庄市",
+  "province": "河北省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元；注意公报注释：GDP 总量含辛集市（省直管县），其余分项指标不含",
+  "src": "https://tjj.sjz.gov.cn/columns/940d701f-5e56-4f5d-9ece-7968f6354993/202605/26/f062dca8-ce95-46f8-b1c9-33f507db5a29.html",
+  "src_kind": "市统计局官网《2025年国民经济和社会发展统计公报》",
+  "note": "2025 公报：\"地区生产总值8651.7亿元，按不变价格计算，比上年增长6.0%\"。同公报 2024 数 8203.4 亿元（与 CEIC 面板可对账）",
+  "reason": "ceic-lag",
+  "series": {
+   "2025": 8651.7
+  },
+  "sourceByYear": {
+   "2025": "https://tjj.sjz.gov.cn/columns/940d701f-5e56-4f5d-9ece-7968f6354993/202605/26/f062dca8-ce95-46f8-b1c9-33f507db5a29.html"
+  }
+ },
+ "邢台": {
+  "name": "邢台市",
+  "province": "河北省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元",
+  "src": "http://www.xingtai.gov.cn/zwgk/zftjgb/202610/t20261008_736235.html",
+  "src_kind": "市政府网《2025年国民经济和社会发展统计公报》",
+  "note": "\"地区生产总值2800.8亿元，比上年增长5.0%\"",
+  "reason": "ceic-lag",
+  "series": {
+   "2025": 2800.8
+  },
+  "sourceByYear": {
+   "2025": "http://www.xingtai.gov.cn/zwgk/zftjgb/202610/t20261008_736235.html"
+  }
+ },
+ "衡水": {
+  "name": "衡水市",
+  "province": "河北省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元",
+  "src": "http://www.hengshui.gov.cn/art/2026/4/21/art_53_623377.html",
+  "src_kind": "市政府网《2025年国民经济和社会发展统计公报》",
+  "note": "\"地区生产总值2011.8亿元，比上年增长5.5%\"",
+  "reason": "ceic-lag",
+  "series": {
+   "2025": 2011.8
+  },
+  "sourceByYear": {
+   "2025": "http://www.hengshui.gov.cn/art/2026/4/21/art_53_623377.html"
+  }
+ },
+ "长春": {
+  "name": "长春市",
+  "province": "吉林省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元",
+  "src": "http://tjj.changchun.gov.cn/tjgb/202605/t20260509_3486019.html",
+  "src_kind": "市统计局《2025年国民经济和社会发展统计公报》",
+  "note": "\"地区生产总值8005.59亿元，按可比价格计算，比上年增长4.9%\"",
+  "reason": "ceic-lag",
+  "series": {
+   "2025": 8005.59
+  },
+  "sourceByYear": {
+   "2025": "http://tjj.changchun.gov.cn/tjgb/202605/t20260509_3486019.html"
+  }
+ },
+ "四平": {
+  "name": "四平市",
+  "province": "吉林省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元；公报原文带脚注[2]，指\"按可比价格计算\"",
+  "src": "https://tjj.jl.gov.cn/tjsj/tjgb/ndgb/202609/t20260908_3668990.html",
+  "src_kind": "吉林省统计局转载《四平市2025年国民经济和社会发展统计公报》",
+  "note": "\"地区生产总值601.6亿元，按可比价格计算，比上年增长4.6%\"",
+  "reason": "ceic-lag",
+  "series": {
+   "2025": 601.6
+  },
+  "sourceByYear": {
+   "2025": "https://tjj.jl.gov.cn/tjsj/tjgb/ndgb/202609/t20260908_3668990.html"
+  }
+ },
+ "通化": {
+  "name": "通化市",
+  "province": "吉林省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元",
+  "src": "http://www.tonghua.gov.cn/zwgk/tjgb/202610/t20261009_784664.html",
+  "src_kind": "市政府网《2025年国民经济和社会发展统计公报》",
+  "note": "\"地区生产总值（GDP）592.14亿元，比上年增长4.5%\"",
+  "reason": "ceic-lag",
+  "series": {
+   "2025": 592.14
+  },
+  "sourceByYear": {
+   "2025": "http://www.tonghua.gov.cn/zwgk/tjgb/202610/t20261009_784664.html"
+  }
+ },
+ "白城": {
+  "name": "白城市",
+  "province": "吉林省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元",
+  "src": "http://www.jlbc.gov.cn/sjfx_3333/tjgb_218/202608/t20260804_1040227.html",
+  "src_kind": "市政府网《2025年国民经济和社会发展统计公报》",
+  "note": "\"地区生产总值626.52亿元，按可比价格计算，同比增长4.4%\"",
+  "reason": "ceic-lag",
+  "series": {
+   "2025": 626.52
+  },
+  "sourceByYear": {
+   "2025": "http://www.jlbc.gov.cn/sjfx_3333/tjgb_218/202608/t20260804_1040227.html"
+  }
+ },
+ "安康": {
+  "name": "安康市",
+  "province": "陕西省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元",
+  "src": "https://tjj.ankang.gov.cn/Content-2919483.html",
+  "src_kind": "市统计局《2025年国民经济和社会发展统计公报》",
+  "note": "\"地区生产总值1190.03亿元，按不变价格计算，同比增长5.6%\"（2025 公报由市统计局发布，正文为 HTML；2024 公报页正文也抓到了但 GDP 句用了别的表述，本轮未取）",
+  "reason": "ceic-lag",
+  "series": {
+   "2025": 1190.03
+  },
+  "sourceByYear": {
+   "2025": "https://tjj.ankang.gov.cn/Content-2919483.html"
+  }
+ },
+ "海东": {
+  "name": "海东市",
+  "province": "青海省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元；经省统计局统一核算",
+  "src": "http://www.haidong.gov.cn/Detailed-document/files/202605120954509531.pdf",
+  "src_kind": "市政府网《海东市2025年国民经济和社会发展统计公报》PDF",
+  "note": "\"经省统计局统一核算，2025年地区生产总值615.8亿元，按不变价格计算，比上年增长1.5%\"（PDF 直链，pdftotext 可解析）",
+  "reason": "ceic-lag",
+  "series": {
+   "2025": 615.8
+  },
+  "sourceByYear": {
+   "2025": "http://www.haidong.gov.cn/Detailed-document/files/202605120954509531.pdf"
+  }
+ },
+ "楚雄州": {
+  "name": "楚雄彝族自治州",
+  "province": "云南省",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP），单位亿元。2024 取自《云南统计年鉴2025》表 2-6「各州市生产总值（2024年）」快报数；其余取州公报。2023 数为五经普后修订值（年鉴 2024 年表口径），与旧口径不可直接比增速",
+  "src": "https://tjgb.hongheiku.com/?p=14088 ; https://tjgb.hongheiku.com/?p=36726 ; https://tjgb.hongheiku.com/?p=50703 ; recon/cache/yn/2025云南统计年鉴/2.国民经济核算/二、国民经济核算(1-8).xlsx#2-6 ; https://tjgb.hongheiku.com/?p=69267",
+  "src_kind": "州统计公报（红黑统计公报库转载）+《云南统计年鉴2025》分州市表（本地 xlsx 缓存）",
+  "note": "整个单元此前完全缺失（CEIC 无列、上轮 29 州清单漏列）。已补 2020=1372.16、2022=1763.42、2023=1827.04、2024=2018.95、2025=2040.17。**2021 与 2000–2019 仍未取得**：红黑库楚雄条目只回溯到 2020，且 2021/2024 两条 2020 年后的检索结果实际是\"楚雄市\"（县级，5634271 万元 / 7082036 万元），已剔除；云南统计年鉴 2025 表 2-6 仅单列 2024 年，历年分州市表未找到可机读版本。",
+  "reason": "new-source",
+  "series": {
+   "2020": 1372.16,
+   "2022": 1763.42,
+   "2023": 1827.04,
+   "2024": 2018.95,
+   "2025": 2040.17
+  },
+  "sourceByYear": {
+   "2020": "https://tjgb.hongheiku.com/?p=14088",
+   "2022": "https://tjgb.hongheiku.com/?p=36726",
+   "2023": "https://tjgb.hongheiku.com/?p=50703",
+   "2024": "recon/cache/yn/2025云南统计年鉴/2.国民经济核算/二、国民经济核算(1-8).xlsx#2-6",
+   "2025": "https://tjgb.hongheiku.com/?p=69267"
+  }
+ }
+}

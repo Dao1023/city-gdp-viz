@@ -1,0 +1,16 @@
+{
+ "n": "张家界",
+ "prov": "湖南省",
+ "tried": [
+  "http://tjj.zjj.gov.cn/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://tjj.zjj.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

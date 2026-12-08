@@ -1,0 +1,16 @@
+{
+ "n": "德州",
+ "prov": "山东省",
+ "tried": [
+  "http://dztj.dezhou.gov.cn/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://dztj.dezhou.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

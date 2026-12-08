@@ -1,0 +1,19 @@
+{
+ "n": "甘孜州",
+ "prov": "四川省",
+ "tried": [
+  "http://www.gzz.gov.cn/",
+  "http://www.gzz.gov.cn/zzzgb",
+  "http://www.gzz.gov.cn/tjxxtjgb",
+  "http://www.gzz.gov.cn/tjxxtjsj"
+ ],
+ "bulletins": {
+  "2024": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.gzz.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

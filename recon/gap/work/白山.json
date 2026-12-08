@@ -1,0 +1,16 @@
+{
+ "n": "白山",
+ "prov": "吉林省",
+ "tried": [
+  "http://www.cbs.gov.cn/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.cbs.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

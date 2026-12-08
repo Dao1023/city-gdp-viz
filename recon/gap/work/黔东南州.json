@@ -1,0 +1,17 @@
+{
+ "n": "黔东南州",
+ "prov": "贵州省",
+ "tried": [
+  "http://www.qdn.gov.cn/",
+  "http://www.qdn.gov.cn/zwgk_5871642/zfgb_5871708/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.qdn.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

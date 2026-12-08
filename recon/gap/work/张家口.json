@@ -1,0 +1,47 @@
+{
+ "n": "张家口",
+ "prov": "河北省",
+ "tried": [
+  "http://tjj.zjk.gov.cn/",
+  "http://tjj.zjk.gov.cn/list.thtml?classId=120",
+  "http://tjj.zjk.gov.cn/content.thtml?contentId=237998",
+  "http://tjj.zjk.gov.cn/content.thtml?contentId=130641",
+  "http://tjj.zjk.gov.cn/content/clientDf.do?id=139558",
+  "http://tjj.zjk.gov.cn/content/clientDf.do?id=139559",
+  "http://tjj.zjk.gov.cn/content/clientDf.do?id=140243",
+  "http://tjj.zjk.gov.cn/content/clientDf.do?id=140120",
+  "http://tjj.zjk.gov.cn/content/clientDf.do?id=139561",
+  "http://tjj.zjk.gov.cn/content/clientDf.do?id=139562"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": true,
+   "url": "http://tjj.zjk.gov.cn/content.thtml?contentId=252637",
+   "title": "张家口市2025年国民经济和社会发展统计公报2026-06-18",
+   "len": 645,
+   "text": "\r\n 张家口市2025年国民经济和社会发展统计公报-张家口市统计局\r\n · 中国政府网   · 河北省政府   · 张家口市政府网站集约化平台\r\n 简\r\n   |  \r\n 繁\r\n 无障碍\r\n 换肤\r\n 蓝色高远\n 墨蓝\n 冰蓝\n 青草绿\n 橘色\n 中国红\n 金色\n 首页\r\n 单位概况\r\n 信息公开\r\n 互动交流\r\n 政务服务\r\n 返回张家口市政府网站\r\n 首页 > \r\n 专题专栏\r\n  >  \r\n 统计信息\r\n  >  \r\n 统计公报\r\n 张家口市2025年国民经济和社会发展统计公报\n 发布日期： 2026-06-18  来源：统计局\r\n 字体：大 \r\n 中 \r\n 小\r\n 打印\r\n 分享：\r\n QQ空间\n 微信好友\n 新浪微博\n 张家口市2025年国民经济和社会发展统计公报.doc\n 扫一扫分享到手机端\n 网站地图  \r\n 版权所有：张家口市统计局  主办单位：张家口市统计局  联系方式：0313-2024774\r\n 冀ICP备2021002200号-1    冀公网安备13070902000269号      网站标识码1307000041      \r\n 温馨提示 \n 欢迎您使用张家口市政府网站互动功能！本网站互动用户已实现与河北政务服务网统一登录，如上图所示，新用户请点击[注册]打开河北政务服务网完成注册。如果您已完成注册，请点击[登录],从河北政务服务网登录后可自动返回到本网站互动版块，然后您就可以写信提交了。\n 我是新用户，我先注册\r\n 我已注册，我要登录\r\n"
+  }
+ },
+ "host": "http://tjj.zjk.gov.cn/",
+ "status": "host-ok",
+ "availableYears": [
+  2025,
+  2024,
+  2023,
+  2022,
+  2021,
+  2020,
+  2019,
+  2018,
+  2017,
+  2016,
+  2015,
+  2014,
+  2013,
+  2012,
+  2011,
+  2010,
+  2009,
+  2006
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "n": "保定",
+ "prov": "河北省",
+ "tried": [
+  "http://www.baoding.gov.cn/",
+  "https://www.baoding.gov.cn/index.do?view=tjsjzl&amp;ccid=2021"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.baoding.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

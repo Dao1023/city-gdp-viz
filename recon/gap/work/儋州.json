@@ -1,0 +1,18 @@
+{
+ "n": "儋州",
+ "prov": "海南省",
+ "tried": [
+  "http://www.danzhou.gov.cn/",
+  "http://www.danzhou.gov.cn/sj/tjxx/",
+  "http://www.danzhou.gov.cn/sj/tjgb/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.danzhou.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

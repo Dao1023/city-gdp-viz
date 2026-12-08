@@ -1,0 +1,16 @@
+{
+ "n": "林芝",
+ "prov": "西藏自治区",
+ "tried": [
+  "http://www.linzhi.gov.cn/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.linzhi.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

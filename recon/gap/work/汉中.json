@@ -1,0 +1,22 @@
+{
+ "n": "汉中",
+ "prov": "陕西省",
+ "tried": [
+  "http://tjj.hanzhong.gov.cn/",
+  "http://tjj.hanzhong.gov.cn/hztjj/tjfx/secondLevelChannel.shtml",
+  "http://tjj.hanzhong.gov.cn/hztjj/tjgb/secondLevelChannel.shtml"
+ ],
+ "bulletins": {
+  "2024": {
+   "ok": false,
+   "reason": "no-list-link"
+  },
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://tjj.hanzhong.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

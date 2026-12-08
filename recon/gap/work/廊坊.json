@@ -1,0 +1,28 @@
+{
+ "n": "廊坊",
+ "prov": "河北省",
+ "tried": [
+  "http://www.lf.gov.cn/",
+  "http://www.lf.gov.cn/Category_29/Index.aspx",
+  "http://www.lf.gov.cn/Item/157840.aspx",
+  "http://www.lf.gov.cn/Item/156531.aspx",
+  "http://www.lf.gov.cn/Item/154949.aspx",
+  "http://www.lf.gov.cn/Item/153158.aspx",
+  "http://www.lf.gov.cn/Item/151793.aspx",
+  "http://www.lf.gov.cn/Item/148918.aspx",
+  "http://www.lf.gov.cn/Item/147055.aspx",
+  "http://www.lf.gov.cn/Item/144902.aspx",
+  "http://www.lf.gov.cn/Item/142901.aspx",
+  "http://www.lf.gov.cn/Item/142902.aspx",
+  "http://www.lf.gov.cn/Item/138728.aspx"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.lf.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

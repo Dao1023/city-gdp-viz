@@ -1,0 +1,16 @@
+{
+ "n": "那曲",
+ "prov": "西藏自治区",
+ "tried": [
+  "http://www.naqu.gov.cn/"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.naqu.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

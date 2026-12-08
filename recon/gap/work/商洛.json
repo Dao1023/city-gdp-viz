@@ -1,0 +1,21 @@
+{
+ "n": "商洛",
+ "prov": "陕西省",
+ "tried": [
+  "http://www.shangluo.gov.cn/",
+  "http://www.shangluo.gov.cn/info/3581/238482.htm"
+ ],
+ "bulletins": {
+  "2024": {
+   "ok": false,
+   "reason": "no-list-link"
+  },
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.shangluo.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}

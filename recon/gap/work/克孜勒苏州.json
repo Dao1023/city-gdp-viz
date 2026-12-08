@@ -1,0 +1,22 @@
+{
+ "n": "克孜勒苏州",
+ "prov": "新疆维吾尔自治区",
+ "tried": [
+  "http://www.xjkz.gov.cn/",
+  "http://www.xjkz.gov.cn/xjkz/c103220/zfgb.shtml",
+  "https://www.xjkz.gov.cn/xjkz/c101979/xxgk_gksx_gb.shtml",
+  "http://www.xjkz.gov.cn/xjkz/c116583/zfgb.shtml",
+  "http://www.gov.cn/gongbao/currentissue.htm",
+  "http://www.xinjiang.gov.cn/xinjiang/zfgb/zfgb.shtml",
+  "https://www.xjkz.gov.cn/xjkz/c115715/zfgb.shtml"
+ ],
+ "bulletins": {
+  "2025": {
+   "ok": false,
+   "reason": "no-list-link"
+  }
+ },
+ "host": "http://www.xjkz.gov.cn/",
+ "status": "host-ok",
+ "availableYears": []
+}
