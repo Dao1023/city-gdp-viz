@@ -147,7 +147,7 @@
    "2020": 304.8,
    "2021": 363.6,
    "2022": 407.3,
-   "2023": 219.8,
+   "2023": 404.9,
    "2024": 413.6,
    "2025": 418.8
   },
@@ -484,7 +484,7 @@
   "caliber": "当年价地区生产总值（GDP），非不变价；亦非三次产业增加值合计",
   "src": "http://www.tjcn.org/tjgb/08hlj/1010.html",
   "src_kind": "统计公报转载（红黑统计公报库 + 中国统计信息网）",
-  "note": "林业地区，GDP含林业系统增加值；2020年起按四经普修订口径。",
+  "note": "林业地区，GDP含林业系统增加值；2013→2015下降与天然林停伐相关；2023年151.8亿元取自地区公报（\"全区GDP总量实现151.8亿元，比上年下降0.4%\"），2018年缺。",
   "series": {
    "2001": 45.6,
    "2002": 48.9,
@@ -505,6 +505,7 @@
    "2020": 141.9,
    "2021": 153.1,
    "2022": 168,
+   "2023": 151.8,
    "2024": 173.1,
    "2025": 177.5
   },
@@ -528,6 +529,7 @@
    "2020": "https://tjgb.hongheiku.com/14260.html",
    "2021": "https://tjgb.hongheiku.com/djs/30173.html",
    "2022": "https://tjgb.hongheiku.com/djs/38550.html",
+   "2023": "http://www.tjcn.org/tjgb/08hlj/37968.html",
    "2024": "https://tjgb.hongheiku.com/djs/65543.html",
    "2025": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73491.html"
   }
@@ -765,7 +767,7 @@
   "caliber": "当年价地区生产总值（GDP），非不变价；亦非三次产业增加值合计",
   "src": "http://www.tjcn.org/tjgb/23sc/2849.html",
   "src_kind": "统计公报转载（红黑统计公报库 + 中国统计信息网）",
-  "note": "2022–2024年检索到的为县级公报，已剔除。",
+  "note": "2022年471.94亿元取自州本级公报（\"经省统计局初步核算，2022年全州地区生产总值（GDP）达到471.94亿元\"）；2023、2024年只检索到县级公报，已剔除留空。",
   "series": {
    "2002": 31.32,
    "2003": 35.23,
@@ -773,11 +775,10 @@
    "2005": 50.06,
    "2006": 60.02,
    "2007": 78.87,
-   "2008": 19.7,
    "2009": 103.16,
    "2010": 122.83,
    "2011": 152.22,
-   "2012": 106.62,
+   "2012": 175.02,
    "2013": 201.22,
    "2014": 206.81,
    "2015": 213.04,
@@ -787,6 +788,7 @@
    "2019": 388.46,
    "2020": 410.61,
    "2021": 447.04,
+   "2022": 471.94,
    "2025": 613.11
   },
   "sourceByYear": {
@@ -796,7 +798,6 @@
    "2005": "http://www.tjcn.org/tjgb/23sc/2852.html",
    "2006": "http://www.tjcn.org/tjgb/23sc/2853.html",
    "2007": "http://www.tjcn.org/tjgb/23sc/2854.html",
-   "2008": "http://www.tjcn.org/tjgb/23sc/2855.html",
    "2009": "http://www.tjcn.org/tjgb/23sc/11242.html",
    "2010": "http://www.tjcn.org/tjgb/23sc/19984.html",
    "2011": "http://www.tjcn.org/tjgb/23sc/25918.html",
@@ -810,6 +811,7 @@
    "2019": "http://www.tjcn.org/tjgb/23sc/36326.html",
    "2020": "https://tjgb.hongheiku.com/582.html",
    "2021": "https://tjgb.hongheiku.com/djs/30659.html",
+   "2022": "http://www.tjcn.org/tjgb/23sc/37578.html",
    "2025": "https://tjgb.hongheiku.com/djs/70226.html"
   }
  },
@@ -1102,7 +1104,6 @@
    "2008": 514.7,
    "2009": 560.88,
    "2010": 650.42,
-   "2011": 780.64,
    "2012": 905.43,
    "2013": 1012,
    "2015": 1222.28,
@@ -1126,7 +1127,6 @@
    "2008": "http://www.tjcn.org/tjgb/25yn/3016.html",
    "2009": "http://www.tjcn.org/tjgb/25yn/5195.html",
    "2010": "http://www.tjcn.org/tjgb/25yn/19152.html",
-   "2011": "http://www.tjcn.org/tjgb/25yn/23548.html",
    "2012": "http://www.tjcn.org/tjgb/25yn/26233.html",
    "2013": "http://www.tjcn.org/tjgb/25yn/27746.html",
    "2015": "http://www.tjcn.org/tjgb/25yn/32878.html",
@@ -1597,7 +1597,7 @@
    "2012": 462.3,
    "2013": 558.91,
    "2014": 670.96,
-   "2015": 98.9,
+   "2015": 801.65,
    "2016": 929.14,
    "2017": 1067.6,
    "2018": 1163.77,
@@ -2114,5 +2114,27 @@
    "2023": "https://tjgb.hongheiku.com/djs/55597.html",
    "2025": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72711.html"
   }
+ },
+ "阿里地区": {
+  "name": "阿里地区",
+  "province": "西藏自治区",
+  "unit": "亿元",
+  "caliber": "当年价地区生产总值（GDP）",
+  "src": "",
+  "src_kind": "未找到可机读源",
+  "note": "已试：data.stats.gov.cn(403)、tjj.xizang.gov.cn(只到自治区级)、tjj.xz.gov.cn、ali.gov.cn(fetch failed)、xizang.gov.cn(fetch failed)、tjcn.org西藏索引(72条无阿里)、hongheiku(无词条)。不做OCR、不反推。",
+  "series": {},
+  "sourceByYear": {}
+ },
+ "三沙市": {
+  "name": "三沙市",
+  "province": "海南省",
+  "unit": "亿元",
+  "caliber": "—",
+  "src": "",
+  "src_kind": "无年度GDP公报表",
+  "note": "三沙市不发布年度GDP公报（仅有零星海洋生产总值表述），按用户指示放弃。",
+  "series": {},
+  "sourceByYear": {}
  }
 }
