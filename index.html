@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国城市 GDP 增速 · 1995–2025</title>
+<meta name="description" content="296 个地级市 1995–2025 年 GDP 增速的逐年地图与折线图，数据整理自 CEIC 汇编的各地统计口径。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hd">
+  <div class="hd-in">
+    <p class="kicker">数据可视化 · 1995–2025</p>
+    <h1>中国城市 GDP 增速</h1>
+    <p class="dek">296 个地级及以上城市，逐年看谁在跑、谁在停。<strong>口径为名义增速（当年价）</strong>，
+      地图颜色按当年全国中位数分色，越红越高于典型城市。</p>
+    <div class="hd-meta">
+      <span>数据：各地统计局 / CEIC 汇编，经 <code>dachuang</code> 整理</span>
+      <span>边界：阿里 DataV</span>
+      <span>仅供研究，不得商用</span>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="ctl-in">
+    <button id="play" class="play" aria-label="播放 / 暂停">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path id="playicon" d="M8 5v14l11-7z"/></svg>
+    </button>
+    <div class="yearbox">
+      <div id="yearbig" class="yearbig">2000</div>
+      <div class="yearhint" id="yearhint">219 个城市有数据</div>
+    </div>
+    <div class="sliderwrap">
+      <input id="slider" type="range" min="0" max="30" step="1" value="5" aria-label="年份">
+      <div class="ticks" id="ticks"></div>
+    </div>
+    <label class="switch"><input type="checkbox" id="smooth"><span>3 年复合</span></label>
+    <label class="switch"><input type="checkbox" id="zero"><span>以 0 为中点</span></label>
+  </div>
+</div>
+
+<div class="kpis" id="kpis"></div>
+
+<main class="grid">
+  <section class="mapwrap">
+    <svg id="map" viewBox="0 0 1000 780" role="img" aria-label="中国地级市 GDP 增速地图"></svg>
+    <div class="legend" id="legend">
+      <div class="lg-title" id="lgtitle">2024 年名义增速</div>
+      <svg id="lgbar" viewBox="0 0 260 44" preserveAspectRatio="none"></svg>
+      <div class="lg-note" id="lgnote">中点 = 当年 293 城增速中位数 5.2%</div>
+      <div class="lg-nodata"><i></i>自治州 / 地区 / 盟：无公开年度序列</div>
+    </div>
+    <div class="tip" id="tip" hidden></div>
+  </section>
+
+  <aside class="side">
+    <div class="card" id="card"></div>
+    <div class="rank">
+      <div class="rank-hd"><span>当年增速</span><span class="rank-sub">点击可锁定到折线图</span></div>
+      <div id="ranklist"></div>
+    </div>
+  </aside>
+</main>
+
+<section class="chartwrap">
+  <div class="chart-hd">
+    <h2>增速轨迹</h2>
+    <div class="chart-hint" id="charthint">悬停任意城市即可加入对比；点击锁定，最多 6 条。</div>
+  </div>
+  <svg id="chart" viewBox="0 0 1000 300" role="img" aria-label="城市 GDP 增速折线图"></svg>
+  <div class="chart-foot">
+    <span class="picked" id="picked"></span>
+    <button id="clear" class="clear">清空对比</button>
+  </div>
+</section>
+
+<footer class="ft">
+  <h3>怎么读这张图</h3>
+  <ul>
+    <li><strong>名义增速</strong>：当年价 GDP 相对上一年的变化率，包含价格因素。官方发布的“实际增速”为不变价，
+      地级市层面没有全国统一的可机读面板，故本图一律使用名义增速，<em>不要</em>与新闻里的 5% 直接对比。</li>
+    <li><strong>普查修订年</strong>：2004（第一次经济普查）、2015–2016（辽宁挤水分）、2019（第四次经济普查）
+      的基数被系统性上调或下调，地图上会出现成片的深红或深蓝，<strong>那不是真实增速</strong>。折线图中的竖带即为此标出。</li>
+    <li><strong>未覆盖</strong>：30 个自治州、7 个地区、3 个盟、三沙市（共 41 个地级单元）没有公开的连续年度序列，图中留白。
+      覆盖率为 296/337 = 87.8%。</li>
+    <li><strong>1991–1994</strong>：原表覆盖在此处断裂（1991 有 248 城、1992 骤降至 65 城），动画自 1995 年起播。</li>
+    <li><strong>2025</strong>：仅 263 城有数且多为初核，仅作参考。</li>
+  </ul>
+</footer>
+
+<script src="data/cities.js"></script>
+<script src="data/geo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

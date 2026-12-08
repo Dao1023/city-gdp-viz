@@ -1,0 +1,166 @@
+/* 中国城市 GDP 增速 · 样式
+   参考 OWID 的克制排版：白底、衬线标题、细线、只有数据处有颜色 */
+:root{
+  --ink:#1a1a1a; --ink2:#3d3d3d; --muted:#6a6a6a; --faint:#9b9b9b;
+  --line:#e2e2e2; --line2:#f0f0f0;
+  --accent:#00847e; --accent-soft:#e6f2f1;
+  --bg:#ffffff; --panel:#fafafa;
+  --serif: Georgia,"Times New Roman","Songti SC","SimSun",serif;
+  --sans: -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:16px/1.6 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+code{font:13px/1 var(--mono); background:var(--line2); padding:2px 5px; border-radius:3px}
+
+/* ---------- header ---------- */
+.hd{padding:48px 0 8px}
+.hd-in{max-width:1240px; margin:0 auto; padding:0 28px}
+.kicker{margin:0 0 10px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:600}
+h1{margin:0; font:700 44px/1.15 var(--serif); letter-spacing:-.01em}
+.dek{margin:16px 0 0; max-width:74ch; font-size:18px; line-height:1.55; color:var(--ink2)}
+.dek strong{font-weight:600; color:var(--ink)}
+.hd-meta{margin-top:18px; display:flex; flex-wrap:wrap; gap:6px 22px; font-size:12.5px; color:var(--faint)}
+
+/* ---------- controls ---------- */
+.controls{position:sticky; top:0; z-index:30; margin-top:26px;
+  background:rgba(255,255,255,.94); backdrop-filter:saturate(180%) blur(8px);
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.ctl-in{max-width:1240px; margin:0 auto; padding:10px 28px; display:flex; align-items:center; gap:22px}
+.play{width:42px;height:42px;flex:0 0 42px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  display:grid;place-items:center;cursor:pointer;transition:.15s}
+.play:hover{border-color:var(--accent); background:var(--accent-soft)}
+.play svg{fill:var(--accent)}
+.yearbox{flex:0 0 auto; min-width:132px}
+.yearbig{font:700 30px/1 var(--serif); letter-spacing:-.02em}
+.yearhint{font-size:12px; color:var(--muted); margin-top:3px}
+.sliderwrap{flex:1 1 auto; position:relative; padding-bottom:14px}
+input[type=range]{-webkit-appearance:none; appearance:none; width:100%; height:22px; background:transparent; cursor:pointer; margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:3px; background:var(--line); border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none; width:16px;height:16px;border-radius:50%;
+  background:var(--accent); border:3px solid #fff; box-shadow:0 0 0 1px var(--accent); margin-top:-7px}
+input[type=range]::-moz-range-track{height:3px; background:var(--line); border-radius:2px}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border:3px solid #fff; border-radius:50%; background:var(--accent)}
+.ticks{position:absolute; left:0; right:0; bottom:0; height:12px; pointer-events:none}
+.ticks span{position:absolute; transform:translateX(-50%); font-size:10.5px; color:var(--faint)}
+.switch{display:inline-flex; align-items:center; gap:7px; font-size:13px; color:var(--ink2); cursor:pointer; white-space:nowrap; user-select:none}
+.switch input{appearance:none; width:32px; height:18px; border-radius:9px; background:#dcdcdc; position:relative; cursor:pointer; transition:.18s}
+.switch input:checked{background:var(--accent)}
+.switch input::after{content:""; position:absolute; top:2px; left:2px; width:14px; height:14px; border-radius:50%; background:#fff; transition:.18s}
+.switch input:checked::after{transform:translateX(14px)}
+
+/* ---------- kpis ---------- */
+.kpis{max-width:1240px; margin:26px auto 0; padding:0 28px; display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line)}
+.kpi{background:#fff; padding:16px 18px}
+.kpi .k{font-size:11.5px; letter-spacing:.06em; color:var(--muted); text-transform:uppercase}
+.kpi .v{font:700 26px/1.15 var(--serif); margin-top:6px}
+.kpi .s{font-size:12.5px; color:var(--muted); margin-top:2px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+
+/* ---------- grid ---------- */
+.grid{max-width:1240px; margin:18px auto 0; padding:0 28px; display:grid; grid-template-columns:minmax(0,1fr) 306px; gap:28px; align-items:start}
+.mapwrap{position:relative; min-width:0}
+#map{width:100%; height:auto; display:block; touch-action:none}
+#map .city{stroke:#fff; stroke-width:.5; cursor:pointer; transition:filter .12s}
+#map .city:hover{filter:brightness(.88)}
+#map .city.sel{stroke:#111; stroke-width:1.6}
+#map .bg{fill:#f4f4f2; stroke:#fff; stroke-width:.4}
+#map .graticule{fill:none; stroke:#eaeae8; stroke-width:.5}
+#map .label{font:11px var(--sans); fill:#4a4a4a; text-anchor:middle; pointer-events:none; paint-order:stroke; stroke:#fff; stroke-width:2.4px; stroke-linejoin:round}
+
+/* legend */
+.legend{position:absolute; left:2px; bottom:6px; background:rgba(255,255,255,.93); padding:8px 10px 9px; border-radius:4px}
+.lg-title{font-size:11.5px; font-weight:600; color:var(--ink2); margin-bottom:5px}
+#lgbar{width:240px; height:12px; display:block}
+.lg-note{font-size:11px; color:var(--muted); margin-top:5px}
+.lg-nodata{font-size:11px; color:var(--muted); margin-top:4px; display:flex; align-items:center; gap:5px}
+.lg-nodata i{width:11px;height:11px;background:#f4f4f2;border:1px solid #dfdfdd; display:inline-block; border-radius:2px}
+
+.tip{position:absolute; pointer-events:none; background:#fff; border:1px solid var(--line);
+  box-shadow:0 6px 22px rgba(0,0,0,.10); border-radius:5px; padding:8px 10px; font-size:12.5px;
+  line-height:1.45; z-index:20; min-width:118px; transform:translate(-50%,-118%)}
+.tip b{font-size:13px}
+.tip .tv{font:700 17px/1 var(--serif); margin-top:3px}
+.tip .tm{color:var(--muted); font-size:11.5px; margin-top:2px}
+
+/* ---------- sidebar ---------- */
+.side{display:flex; flex-direction:column; gap:22px; min-width:0}
+.card{border-top:2px solid var(--ink); padding-top:12px; min-height:186px}
+.card .cn{font:700 21px/1.2 var(--serif)}
+.card .cp{font-size:12.5px; color:var(--muted); margin-top:3px}
+.card .cbig{margin-top:14px}
+.card .cbig .lab{font-size:11px; letter-spacing:.05em; color:var(--muted); text-transform:uppercase}
+.card .cbig .num{font:700 40px/1.05 var(--serif); letter-spacing:-.02em}
+.card .cbig .num small{font-size:16px; font-weight:400; color:var(--muted); margin-left:3px}
+.card .rows{margin-top:14px; border-top:1px solid var(--line)}
+.card .row{display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--line2); font-size:13px}
+.card .row span:first-child{color:var(--muted)}
+.card .empty{color:var(--muted); font-size:13.5px; line-height:1.7; padding-top:8px}
+
+.rank-hd{display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--line); padding-bottom:7px}
+.rank-hd span{font:600 13px var(--sans)}
+.rank-sub{font-size:11px; color:var(--faint); font-weight:400}
+.rk{display:flex; align-items:center; gap:8px; padding:5px 2px; font-size:13px; cursor:pointer; border-bottom:1px solid var(--line2)}
+.rk:hover{background:var(--panel)}
+.rk .nm{flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.rk .bar{width:42px; height:6px; border-radius:3px; background:var(--line2); overflow:hidden; flex:0 0 42px}
+.rk .bar i{display:block; height:100%}
+.rk .val{width:52px; text-align:right; font-variant-numeric:tabular-nums; font-weight:600; font-size:12.5px}
+.rk.neg .val{color:#2166ac}
+.rk.pin{background:var(--accent-soft)}
+
+/* ---------- chart ---------- */
+.chartwrap{max-width:1240px; margin:44px auto 0; padding:0 28px}
+.chart-hd{display:flex; align-items:baseline; gap:16px; flex-wrap:wrap}
+.chart-hd h2{font:700 24px/1.2 var(--serif); margin:0}
+.chart-hint{font-size:12.5px; color:var(--muted)}
+#chart{width:100%; height:auto; display:block; margin-top:10px}
+#chart .axis text{font:11px var(--sans); fill:var(--muted)}
+#chart .grid line{stroke:var(--line2); stroke-width:1}
+#chart .axis line{stroke:#cfcfcf}
+#chart .revband{fill:#000; opacity:.045}
+#chart .revlabel{font:10px var(--sans); fill:var(--faint)}
+#chart .natline{fill:none; stroke:var(--ink); stroke-width:2.2}
+#chart .natlabel{font:600 11px var(--sans); fill:var(--ink)}
+#chart .cityline{fill:none; stroke-width:1.8; stroke-linejoin:round; stroke-linecap:round}
+#chart .hoverline{stroke:var(--faint); stroke-width:1; stroke-dasharray:3 3}
+#chart .dot{stroke:#fff; stroke-width:1.5}
+#chart .hit{fill:transparent; cursor:crosshair}
+#chart .tipbg{fill:#fff; stroke:var(--line)}
+.chart-foot{display:flex; align-items:center; gap:14px; margin-top:8px; min-height:26px; flex-wrap:wrap}
+.picked{display:flex; gap:8px; flex-wrap:wrap; font-size:12.5px}
+.pick{display:inline-flex; align-items:center; gap:6px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:2px 9px; cursor:pointer}
+.pick i{width:8px;height:8px;border-radius:50%; display:inline-block}
+.pick:hover{border-color:var(--faint)}
+.clear{margin-left:auto; appearance:none; background:none; border:1px solid var(--line); border-radius:4px;
+  padding:4px 11px; font-size:12px; color:var(--ink2); cursor:pointer}
+.clear:hover{border-color:var(--accent); color:var(--accent)}
+
+/* ---------- footer ---------- */
+.ft{max-width:1240px; margin:56px auto 60px; padding:26px 28px 0; border-top:1px solid var(--line); font-size:13.5px; color:var(--ink2)}
+.ft h3{font:700 15px var(--sans); margin:0 0 10px}
+.ft ul{margin:0; padding-left:18px}
+.ft li{margin:7px 0; line-height:1.65}
+.ft em{font-style:normal; background:#fff3cd; padding:0 2px}
+
+@media (max-width:1000px){
+  .grid{grid-template-columns:1fr; gap:20px}
+  .side{flex-direction:row; gap:18px}
+  .card,.rank{flex:1 1 0; min-width:0}
+  h1{font-size:34px}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .ctl-in{gap:14px; flex-wrap:wrap; padding:10px 18px}
+  .sliderwrap{order:5; flex-basis:100%}
+  .hd-in,.kpis,.grid,.chartwrap,.ft{padding-left:18px; padding-right:18px}
+}
+@media (max-width:640px){
+  .side{flex-direction:column}
+  .kpi .v{font-size:21px}
+  h1{font-size:28px}
+  .dek{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important; animation:none !important}}

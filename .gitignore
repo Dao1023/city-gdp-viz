@@ -1,0 +1,8 @@
+# 构建缓存（原始下载件，体积大，不入库）
+build/cache/
+recon/cache/
+recon/cache/yn/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
