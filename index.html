@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>中国城市 GDP 增速 · 1995–2025</title>
 <meta name="description" content="296 个地级市 1995–2025 年 GDP 增速的逐年地图与折线图，数据整理自 CEIC 汇编的各地统计口径。">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=10">
 </head>
 <body>
 
@@ -48,7 +48,8 @@
     <svg id="map" viewBox="0 0 1000 780" role="img" aria-label="中国地级市 GDP 增速地图"></svg>
     <div class="legend" id="legend">
       <div class="lg-title" id="lgtitle">2024 年名义增速</div>
-      <svg id="lgbar" viewBox="0 0 260 44" preserveAspectRatio="none"></svg>
+      <svg id="lgbar" viewBox="0 0 240 12" preserveAspectRatio="none"></svg>
+      <div class="lg-scale"><span>低于中位</span><span>高于中位</span></div>
       <div class="lg-note" id="lgnote">中点 = 当年 293 城增速中位数 5.2%</div>
       <div class="lg-nodata"><i></i>自治州 / 地区 / 盟：无公开年度序列</div>
     </div>
@@ -86,12 +87,15 @@
     <li><strong>未覆盖</strong>：30 个自治州、7 个地区、3 个盟、三沙市（共 41 个地级单元）没有公开的连续年度序列，图中留白。
       覆盖率为 296/337 = 87.8%。</li>
     <li><strong>1991–1994</strong>：原表覆盖在此处断裂（1991 有 248 城、1992 骤降至 65 城），动画自 1995 年起播。</li>
+    <li><strong>异常值</strong>：两类观测按缺失处理——名义增速绝对值超过 60% 的跳变（21 个，如保定 1995 +315%、
+      拉萨 1999 +320%）；以及与前后两年都衔接不上的单年数值（如宝鸡 2024 只有相邻年份的一半，会同时造出
+      −53% 和 +114% 两个假信号）。地图留白、折线断开，绝不为了好看去补数。</li>
     <li><strong>2025</strong>：仅 263 城有数且多为初核，仅作参考。</li>
   </ul>
 </footer>
 
-<script src="data/cities.js"></script>
-<script src="data/geo.js"></script>
-<script src="assets/app.js"></script>
+<script src="data/cities.js?v=10"></script>
+<script src="data/geo.js?v=10"></script>
+<script src="assets/app.js?v=10"></script>
 </body>
 </html>

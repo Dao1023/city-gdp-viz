@@ -10,22 +10,39 @@
   const CITIES = D.cities;
   const START = 5;                       // 1995
   const END = YEARS.length - 1;          // 2025
+  const BROKEN = 0.6;                    // |名义增速| 超过 60% 视为口径断裂
   const byId = new Map(CITIES.map(c => [c.i, c]));
-  const REVISION = { 2004: '一经普', 2015: '黑吉·挤水分', 2016: '辽宁·挤水分', 2019: '四经普' };
 
   /* ---------- 派生：增速 ---------- */
   const gRaw = new Map(), gSmo = new Map(), pgArr = new Map();
+  let LEVEL_FIX = 0;                      // 被判定为"单年数值不衔接"而剔除的观测数
   for (const c of CITIES) {
     const raw = new Array(YEARS.length).fill(null);
     const smo = new Array(YEARS.length).fill(null);
-    for (let k = 0; k < YEARS.length; k++) {
-      const a = c.v[k - 1], b = c.v[k];
-      if (k > 0 && a != null && a > 0 && b != null) raw[k] = b / a - 1;
+    const bad = new Array(YEARS.length).fill(false);
+    // 单年数值与前后两年都hooked不上（如宝鸡 2024 = 1234.7，而 2023/2025 都在 2640 上下），
+    // 不是增速事件而是录入/口径错误，直接判为缺失，否则会同时伪造出 -53% 和 +114% 两个假信号。
+    const v = c.v;
+    for (let k = 1; k < YEARS.length - 1; k++) {
+      const p = v[k - 1], q = v[k], n = v[k + 1];
+      if (p == null || q == null || n == null || p <= 0 || n <= 0) continue;
+      const lo = Math.min(p, n), hi = Math.max(p, n);
+      if (q < 0.62 * lo || q > 1.6 * hi) { bad[k] = true; LEVEL_FIX++; }
     }
     for (let k = 0; k < YEARS.length; k++) {
-      const base = c.v[k - 3], now = c.v[k];
-      if (k >= 3 && base != null && base > 0 && now != null) smo[k] = Math.pow(now / base, 1 / 3) - 1;
-      else smo[k] = null;
+      const a = v[k - 1], b = v[k];
+      if (k > 0 && !bad[k] && !bad[k - 1] && a != null && a > 0 && b != null) {
+        const g = b / a - 1;
+        // |增速| > 60% 的极端跳变基本是统计口径断裂（区划调整、普查基数改写、个别年份录入错误），
+        // 全样本仅 21 个观测（0.24%），一律按缺失处理，避免 315%/-53% 这类数字污染地图和排行。
+        raw[k] = Math.abs(g) > BROKEN ? null : g;
+      }
+    }
+    for (let k = 0; k < YEARS.length; k++) {
+      const a = raw[k - 2], b = raw[k - 1], d = raw[k];
+      // 三年复合要求这三个年增速都有效，断裂会自动传导成空值
+      smo[k] = (k >= 3 && a != null && b != null && d != null)
+        ? Math.pow((1 + a) * (1 + b) * (1 + d), 1 / 3) - 1 : null;
     }
     gRaw.set(c.i, raw); gSmo.set(c.i, smo);
     pgArr.set(c.i, c.pg || []);
@@ -33,7 +50,7 @@
 
   /* ---------- 状态 ---------- */
   const S = {
-    k: 24,                 // 2024
+    k: 34,                 // 2024
     smooth: false,
     zero: false,
     pinned: [],            // adcode 数组，按加入顺序
@@ -84,9 +101,12 @@
     rows.sort((a, b) => b.g - a.g);
     const gs = rows.map(r => r.g);
     const med = gs.length ? gs[Math.floor(gs.length / 2)] : null;
+    // gs 是降序的：10 分位在尾部、90 分位在头部，用来给每年的色阶定自适应跨度
+    const q10 = gs.length ? gs[Math.floor(0.90 * (gs.length - 1))] : null;
+    const q90 = gs.length ? gs[Math.floor(0.10 * (gs.length - 1))] : null;
     let sum = 0, n = 0;
     for (const c of CITIES) { const v = c.v[k]; if (v != null) { sum += v; n++; } }
-    return { rows, med, n, sum, min: rows[rows.length - 1], max: rows[0] };
+    return { rows, med, q10, q90, n, sum, min: rows[rows.length - 1], max: rows[0] };
   }
 
   /* ---------- 地图 ---------- */
@@ -109,6 +129,14 @@
     }
     const gLbl = svgEl('g', { id: 'maplabels' });
     mapSvg.appendChild(gLbl);
+    // 收紧视窗：只框住城市层实际图形，避免 1000×780 里大量留白
+    try {
+      const bb = gCities.getBBox();
+      if (bb.width > 1 && bb.height > 1) {
+        mapSvg.setAttribute('viewBox', (bb.x - 8).toFixed(1) + ' ' + (bb.y - 8).toFixed(1) + ' ' +
+          (bb.width + 16).toFixed(1) + ' ' + (bb.height + 16).toFixed(1));
+      }
+    } catch (e) { /* getBBox 需要布局，失败就用原 viewBox */ }
   }
 
   function onHoverCity(id, fromMap) {
@@ -156,12 +184,14 @@
   function render() {
     stats = yearStats(S.k);
     const center = S.zero ? 0 : (stats.med == null ? 0 : stats.med);
-    const spread = S.zero ? null : 0.11;
+    // 跨度自适应：以当年 90 分位到中位数的距离为半幅，这样每一帧都能用满色阶，
+    // 不会出现 1995 年（普遍 +25%）整图发白、2024 年（普遍 +5%）整图发红的情况。
+    const spread = S.zero ? null : Math.max(0.02, Math.min(0.25, (stats.q90 == null ? 0.1 : stats.q90) - center));
 
     // 地图填色
     for (const [id, p] of pathOf) {
       const g = growthOf(id, S.k);
-      if (g == null) { p.setAttribute('fill', '#f9f9f7'); continue; }
+      if (g == null) { p.setAttribute('fill', '#e9e9e6'); continue; }
       let t;
       if (S.zero) t = g >= 0 ? g / 0.15 : g / 0.10;
       else t = (g - center) / spread;
@@ -175,7 +205,7 @@
     document.getElementById('slider').value = S.k;
 
     renderKPI();
-    renderLegend(center);
+    renderLegend(center, spread);
     renderRank();
     renderCard(S.card);
     renderChart();
@@ -194,31 +224,19 @@
     ].map(([k, v, s]) => '<div class="kpi"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="s">' + s + '</div></div>').join('');
   }
 
-  function renderLegend(center) {
+  function renderLegend(center, spread) {
     const bar = document.getElementById('lgbar');
     bar.innerHTML = '';
-    const grad = svgEl('defs', {});
-    bar.appendChild(grad);
-    // 用 40 个细条画渐变，避免浏览器对 linearGradient 插值的色差
-    const N = 44, w = 260 / N;
+    const N = 48, w = 240 / N;
     for (let i = 0; i < N; i++) {
       const t = (i / (N - 1)) * 2 - 1;
-      bar.appendChild(svgEl('rect', { x: i * w, y: 0, width: w + .4, height: 12, fill: colorFor(t) }));
+      bar.appendChild(svgEl('rect', { x: (i * w).toFixed(2), y: 0, width: (w + .4).toFixed(2), height: 12, fill: colorFor(t) }));
     }
-    const lab = svgEl('text', { x: 0, y: 26, class: 'axis', style: 'font:10.5px var(--sans);fill:#8a8a8a' });
-    lab.textContent = S.zero ? '−10%' : '低于中位';
-    bar.appendChild(lab);
-    const lab2 = svgEl('text', { x: 130, y: 40, 'text-anchor': 'middle', style: 'font:10.5px var(--sans);fill:#8a8a8a' });
-    lab2.textContent = S.zero ? '0' : (center == null ? '' : '中位 ' + pct0(center));
-    bar.appendChild(lab2);
-    const lab3 = svgEl('text', { x: 260, y: 26, 'text-anchor': 'end', style: 'font:10.5px var(--sans);fill:#8a8a8a' });
-    lab3.textContent = S.zero ? '+15%' : '高于中位';
-    bar.appendChild(lab3);
-
-    document.getElementById('lgtitle').textContent = YEARS[S.k] + ' 年名义增速';
+    document.getElementById('lgtitle').textContent = YEARS[S.k] + ' 年' + (S.zero ? '名义增速' : '增速 · 相对全国');
     document.getElementById('lgnote').textContent = S.zero
       ? '色阶以 0% 为中点：−10% 到 +15%'
-      : '中点 = 当年 ' + stats.n + ' 城增速中位数 ' + (center == null ? '—' : pct(center));
+      : '中点 ' + pct0(center == null ? 0 : center) + ' = 当年 ' + stats.n + ' 城增速中位数；两端 ≈ ' +
+        pct0((center || 0) - (spread || 0)) + ' / ' + pct0((center || 0) + (spread || 0));
   }
 
   /* ---------- 排行 ---------- */
@@ -286,12 +304,15 @@
   const SERIES_COLORS = ['#00847e', '#e8871e', '#8d5a97', '#c0392b', '#2c7fb8', '#6b6b6b'];
 
   function nationalGrowth(k) {
+    const lag = S.smooth ? 3 : 1;
+    if (k - lag < 0) return null;
     let a = 0, b = 0;
     for (const c of CITIES) {
-      const v0 = c.v[k - 1], v1 = c.v[k];
-      if (v0 != null && v1 != null) { a += v0; b += v1; }
+      const v0 = c.v[k - lag], v1 = c.v[k];
+      if (v0 != null && v1 != null && v0 > 0) { a += v0; b += v1; }
     }
-    return a > 0 ? b / a - 1 : null;
+    if (!(a > 0)) return null;
+    return lag === 3 ? Math.pow(b / a, 1 / 3) - 1 : b / a - 1;
   }
 
   function renderChart() {
@@ -301,23 +322,36 @@
     for (let k = START; k <= END; k++) yrs.push(k);
     const xs = k => x0 + (k - START) / (END - START) * (x1 - x0);
 
-    // y 域
+    // y 域：用 2%–98% 分位裁掉普查年极端值（如保定 1995 +315%），否则整张图会被压平
     const vals = [];
     for (const c of CITIES) for (let k = START; k <= END; k++) { const g = growthOf(c.i, k); if (g != null) vals.push(g); }
-    let vmax = Math.max(0.12, ...vals), vmin = Math.min(0, ...vals);
+    vals.sort((a, b) => a - b);
+    const q = p => vals.length ? vals[Math.min(vals.length - 1, Math.max(0, Math.floor(p * (vals.length - 1))))] : 0;
+    let vmax = Math.max(0.12, q(0.98)), vmin = Math.min(0, q(0.02));
     vmax = Math.ceil(vmax * 20) / 20; vmin = Math.floor(vmin * 20) / 20;
+
+    // 裁剪：超出画布的折线不要画到标题里
+    const defs = svgEl('defs', {});
+    const cp = svgEl('clipPath', { id: 'plotclip' });
+    cp.appendChild(svgEl('rect', { x: x0, y: y0 - 1, width: x1 - x0, height: y1 - y0 + 2 }));
+    defs.appendChild(cp);
+    chart.appendChild(defs);
+    const gLines = svgEl('g', { 'clip-path': 'url(#plotclip)' });
+    chart.appendChild(gLines);
     const ys = v => y1 - (v - vmin) / (vmax - vmin) * (y1 - y0);
 
-    // 修订年竖带
+    // 修订年竖带（2015/2016 相邻，只画一条带、一个标签）
     const gRev = svgEl('g', {});
     chart.appendChild(gRev);
-    for (const y of Object.keys(REVISION)) {
-      const k = YEARS.indexOf(+y);
-      if (k < START || k > END) continue;
-      const cx = xs(k);
-      gRev.appendChild(svgEl('rect', { x: cx - 7, y: y0, width: 14, height: y1 - y0, class: 'revband' }));
+    const BANDS = [[2004, '2004 一经普'], [2015.5, '2015–16 挤水分'], [2019, '2019 四经普']];
+    for (const [yy, label] of BANDS) {
+      const kk = YEARS.indexOf(Math.round(yy));   // 索引，不是年份
+      if (kk < START || kk > END) continue;
+      const cx = xs(kk);
+      const bw = yy === 2015.5 ? 22 : 14;
+      gRev.appendChild(svgEl('rect', { x: cx - bw / 2, y: y0, width: bw, height: y1 - y0, class: 'revband' }));
       const t = svgEl('text', { x: cx, y: y0 + 9, class: 'revlabel', 'text-anchor': 'middle' });
-      t.textContent = REVISION[y];
+      t.textContent = label;
       gRev.appendChild(t);
     }
 
@@ -359,20 +393,16 @@
       const g = id2series(S.hover);
       if (g) drawn.push({ id: S.hover, g, color: '#b9b9b9', dashed: true });
     }
+    const endLabels = [];
     for (const s of drawn) {
       const d = pathFromSeries(s.g, xs, ys, START, END);
       if (!d) continue;
       const p = svgEl('path', { d, class: 'cityline', stroke: s.color });
       if (s.dashed) p.setAttribute('stroke-dasharray', '4 4');
-      chart.appendChild(p);
+      gLines.appendChild(p);
       const c = byId.get(s.id);
       const last = lastValid(s.g);
-      if (last) {
-        const t = svgEl('text', { x: xs(last.k) + 6, y: ys(last.v) + 4, 'text-anchor': 'start' });
-        t.setAttribute('style', 'font:600 11px var(--sans);fill:' + s.color);
-        t.textContent = c.n;
-        chart.appendChild(t);
-      }
+      if (last) endLabels.push({ y: ys(last.v), t: c.n, color: s.color });
     }
 
     // 全国线
@@ -380,9 +410,22 @@
     for (let k = START; k <= END; k++) nat.push(nationalGrowth(k));
     const natD = pathFromSeries(nat, xs, ys, START, END);
     if (natD) {
-      chart.appendChild(svgEl('path', { d: natD, class: 'natline' }));
-      const t = svgEl('text', { x: x1 + 6, y: ys(nat[nat.length - 1] || 0) + 4, class: 'natlabel' });
-      t.textContent = '全国样本';
+      gLines.appendChild(svgEl('path', { d: natD, class: 'natline' }));
+      const nv = nat[nat.length - 1];
+      if (nv != null) endLabels.push({ y: ys(nv), t: '全国样本', color: '#1a1a1a', bold: true });
+    }
+
+    // 右端标签：按 y 排序后推开，避免重叠
+    endLabels.sort((a, b) => a.y - b.y);
+    const GAP = 16;
+    let prevY = -1e9;
+    for (const L of endLabels) { L.y2 = Math.max(L.y, prevY + GAP); prevY = L.y2; }
+    const over = prevY - y1;
+    if (over > 0) for (const L of endLabels) L.y2 -= over;
+    for (const L of endLabels) {
+      const t = svgEl('text', { x: x1 + 7, y: L.y2 + 4, 'text-anchor': 'start' });
+      t.setAttribute('style', 'font:' + (L.bold ? '600' : '500') + ' 10.5px var(--sans);fill:' + L.color);
+      t.textContent = L.t;
       chart.appendChild(t);
     }
 
@@ -421,7 +464,7 @@
     }
     return d || null;
   }
-  function drawHover(g, k, xs, ys, drawn, nat) {
+  function drawHover(g, k, xs, ys, drawn, nat, quiet) {
     g.innerHTML = '';
     const x = xs(k);
     g.appendChild(svgEl('line', { x1: x, x2: x, y1: M.t, y2: CH - M.b, class: 'hoverline' }));
@@ -437,12 +480,15 @@
       const v = s.g[k - START];
       if (v != null) g.appendChild(svgEl('circle', { cx: x, cy: ys(v), r: 3.5, class: 'dot', fill: s.color }));
     }
-    // 年份小标签
-    const yl = svgEl('text', { x: x, y: CH - M.b + 18, 'text-anchor': 'middle' });
-    yl.setAttribute('style', 'font:600 11px var(--sans);fill:#1a1a1a');
-    yl.textContent = YEARS[k];
-    g.appendChild(yl);
-    // 数据框
+    // 年份小标签（首帧不画，避免与 x 轴刻度重叠）
+    if (!quiet) {
+      const yl = svgEl('text', { x: x, y: CH - M.b + 18, 'text-anchor': 'middle' });
+      yl.setAttribute('style', 'font:600 11px var(--sans);fill:#1a1a1a');
+      yl.textContent = YEARS[k];
+      g.appendChild(yl);
+    }
+    // 数据框（仅鼠标悬停时显示，首帧只留一条定位线）
+    if (quiet) return;
     const w = 132, h = 20 + rows.length * 17;
     const bx = clamp(x + 10, M.l, CW - M.r - w);
     g.appendChild(svgEl('rect', { x: bx, y: M.t + 2, width: w, height: h, rx: 4, class: 'tipbg' }));
