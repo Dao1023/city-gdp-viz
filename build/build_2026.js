@@ -26,13 +26,14 @@ const num = v => (v == null || v === '' || !isFinite(Number(v))) ? null : Number
 
 const cities = [];
 let dropped = 0;
-for (const [ad, v] of Object.entries(j.cities || {})) {
+for (const [key, v] of Object.entries(j.cities || {})) {
   const q3 = v.q3 || {};
   const gdp = num(q3.gdp_yi), gr = num(q3.growth_pct);
   if (gdp == null && gr == null) { dropped++; continue; }
-  const n = nameByAd.get(String(ad)) || v.dv || ad;
+  const ad = String(v.adcode || key).trim();
+  const n = nameByAd.get(ad) || key;
   cities.push({
-    n, ad: String(ad), p: v.prov || '',
+    n, ad, p: v.prov || '',
     gdp, g: gr,
     y1: num((v.q1 || {}).gdp_yi), gr1: num((v.q1 || {}).growth_pct),
     h1: num((v.h1 || {}).gdp_yi), grh1: num((v.h1 || {}).growth_pct),
