@@ -813,11 +813,11 @@
    "prov": "北京",
    "dv": "北京市",
    "q3": {
-    "gdp_yi": null,
-    "growth_pct": null,
-    "src": "",
-    "published": "",
-    "note": ""
+    "gdp_yi": 40468.4,
+    "growth_pct": 5.2,
+    "src": "https://tjj.beijing.gov.cn/tjsj_31433/yjdsj_31440/gdp_31750/2026/202610/t20261021_4912523.html",
+    "published": "2026-10-21",
+    "note": "数据为页面附件 PNG「2026年1-3季度地区生产总值」，人工读图核录；全市口径"
    },
    "h1": {
     "gdp_yi": null,
@@ -833,7 +833,7 @@
     "published": "",
     "note": ""
    },
-   "status": "not_collected"
+   "status": "q3_ok"
   },
   "天津": {
    "adcode": "120000",

@@ -14,55 +14,81 @@
    },
    "status": "q3_ok"
   },
-  "宜宾": {
-   "adcode": "511500",
+  "成都": {
+   "adcode": "510100",
    "prov": "四川",
-   "dv": "宜宾市",
+   "dv": "成都市",
    "q3": {
-    "gdp_yi": 2923.66,
-    "growth_pct": 4.9,
-    "src": "https://tjj.yibin.gov.cn/tjzl/tjxx/202610/t20261022_2279013.html",
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "成都市统计局站点(tjj/cdstats.chengdu.gov.cn)均返回412反爬JS挑战；www.chengdu.gov.cn同为JS壳，站内列表取不到2026前三季度稿"
+   },
+   "status": "not_found"
+  },
+  "自贡": {
+   "adcode": "510300",
+   "prov": "四川",
+   "dv": "自贡市",
+   "q3": {
+    "gdp_yi": 1563.03,
+    "growth_pct": 5.7,
+    "src": "https://www.zg.gov.cn/zgsrmzf/zgzx/pc/content/content_2113153810744426496.html",
     "published": "2026-10-22",
-    "note": ""
+    "note": "转自自贡市统计局"
    },
    "status": "q3_ok"
   },
-  "凉山": {
-   "adcode": "513400",
+  "攀枝花": {
+   "adcode": "510400",
    "prov": "四川",
-   "dv": "凉山彝族自治州",
+   "dv": "攀枝花市",
    "q3": {
-    "gdp_yi": 1975.71,
-    "growth_pct": 3.6,
-    "src": "https://tjj.lsz.gov.cn/xxfx/xxfx_19274/202610/t20261020_3027595.html",
-    "published": "2026-10-20",
-    "note": "全州"
+    "gdp_yi": 1104.14,
+    "growth_pct": 5.1,
+    "src": "http://tjj.panzhihua.gov.cn/uploadfiles/202612/02/2026120218571490500534.xlsx",
+    "published": "2026-12-02",
+    "note": "统计月报202610的GDP表标注“前三季度”，11041411万元"
    },
    "status": "q3_ok"
   },
-  "巴中": {
-   "adcode": "511900",
+  "德阳": {
+   "adcode": "510600",
    "prov": "四川",
-   "dv": "巴中市",
+   "dv": "德阳市",
    "q3": {
-    "gdp_yi": 792.67,
-    "growth_pct": 5.2,
-    "src": "https://tjj.cnbz.gov.cn/tjsj/yjsj/24025846.html",
-    "published": "2026-10-27",
-    "note": ""
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "www.deyang.gov.cn / tjj.deyang.gov.cn 全部DNS失败(NXDOMAIN)"
    },
-   "status": "q3_ok"
+   "status": "not_found"
   },
-  "甘孜": {
-   "adcode": "513300",
+  "广元": {
+   "adcode": "510800",
    "prov": "四川",
-   "dv": "甘孜藏族自治州",
+   "dv": "广元市",
    "q3": {
-    "gdp_yi": 486.6,
-    "growth_pct": 6.0,
-    "src": "http://tjj.gzz.gov.cn/tjyw/article/745486",
-    "published": "2026-11-30",
-    "note": "全州"
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "www.cngy.gov.cn 412(JS防护)，tjj.cngy.gov.cn 不存在；门户为SPA，无法枚举栏目"
+   },
+   "status": "not_found"
+  },
+  "遂宁": {
+   "adcode": "510900",
+   "prov": "四川",
+   "dv": "遂宁市",
+   "q3": {
+    "gdp_yi": 1496.75,
+    "growth_pct": 5.4,
+    "src": "https://www.suining.gov.cn/gongkai/show/736b556910550ef3baa7d288ffc301e9.html",
+    "published": "2026-10-23",
+    "note": "门户另有“达1416.71亿元”标题，与本稿冲突，采用统计局口径1496.75"
    },
    "status": "q3_ok"
   },
@@ -88,7 +114,7 @@
     "growth_pct": 4.6,
     "src": "https://www.leshan.gov.cn/lsswszf/gsgg/92337852/861948110151749.html",
     "published": "2026-10-21",
-    "note": "正文JS加载，数取自页面meta description"
+    "note": "正文为JS加载，数取自页面meta description（原文逐字）"
    },
    "status": "q3_ok"
   },
@@ -118,18 +144,83 @@
    },
    "status": "q3_ok"
   },
-  "遂宁": {
-   "adcode": "510900",
+  "宜宾": {
+   "adcode": "511500",
    "prov": "四川",
-   "dv": "遂宁市",
+   "dv": "宜宾市",
    "q3": {
-    "gdp_yi": 1496.75,
-    "growth_pct": 5.4,
-    "src": "https://www.suining.gov.cn/gongkai/show/736b556910550ef3baa7d288ffc301e9.html",
-    "published": "2026-10-23",
-    "note": "门户另有标题1416.71亿元，与本稿冲突，采用统计局口径1496.75"
+    "gdp_yi": 2923.66,
+    "growth_pct": 4.9,
+    "src": "https://tjj.yibin.gov.cn/tjzl/tjxx/202610/t20261022_2279013.html",
+    "published": "2026-10-22",
+    "note": ""
    },
    "status": "q3_ok"
+  },
+  "广安": {
+   "adcode": "511600",
+   "prov": "四川",
+   "dv": "广安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "仅门户SPA，“数据发布”页为年度仪表盘，无前三季度通稿；tjj.guang-an.gov.cn不存在"
+   },
+   "status": "not_found"
+  },
+  "达州": {
+   "adcode": "511700",
+   "prov": "四川",
+   "dv": "达州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户SPA，/queryList 返回403“请联系运维添加路由白名单”；tjj.dazhou.gov.cn不存在"
+   },
+   "status": "not_found"
+  },
+  "雅安": {
+   "adcode": "511800",
+   "prov": "四川",
+   "dv": "雅安市",
+   "q3": {
+    "gdp_yi": 843.42,
+    "growth_pct": 5.0,
+    "src": "https://tjj.yaan.gov.cn/yastjj/dqsczz/pc/content/2120878457927057408/content_2120878457927057408.html",
+    "published": "2026-11-12",
+    "note": "数据查询栏目“地区生产总值2026年前三季度数据”"
+   },
+   "status": "q3_ok"
+  },
+  "巴中": {
+   "adcode": "511900",
+   "prov": "四川",
+   "dv": "巴中市",
+   "q3": {
+    "gdp_yi": 792.67,
+    "growth_pct": 5.2,
+    "src": "https://tjj.cnbz.gov.cn/tjsj/yjsj/24025846.html",
+    "published": "2026-10-27",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "资阳": {
+   "adcode": "512000",
+   "prov": "四川",
+   "dv": "资阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "门户SPA，“数据发布”页为年度仪表盘，无前三季度通稿；tjj.ziyang.gov.cn不存在"
+   },
+   "status": "not_found"
   },
   "阿坝州": {
    "adcode": "513200",
@@ -140,22 +231,113 @@
     "growth_pct": 5.4,
     "src": "http://www.abazhou.gov.cn/abazhou/sjxz/202611/3b1fc1e11241434d950261d636899ebb/files/5160e9c5dfbf4d17ad67f81f7bb8c42a.xls",
     "published": "2026-11",
-    "note": "统计月报9月GDP表：4633239万元，前三季度累计"
+    "note": "统计月报9月GDP表：4633239万元，本季止累计(前三季度)"
    },
    "status": "q3_ok"
   },
-  "攀枝花": {
-   "adcode": "510400",
+  "甘孜州": {
+   "adcode": "513300",
    "prov": "四川",
-   "dv": "攀枝花市",
+   "dv": "甘孜藏族自治州",
    "q3": {
-    "gdp_yi": 1104.14,
-    "growth_pct": 5.1,
-    "src": "http://tjj.panzhihua.gov.cn/uploadfiles/202612/02/2026120218571490500534.xlsx",
-    "published": "2026-12-02",
-    "note": "统计月报202610的GDP表标注“前三季度”，11041411万元"
+    "gdp_yi": 486.6,
+    "growth_pct": 6.0,
+    "src": "http://tjj.gzz.gov.cn/tjyw/article/745486",
+    "published": "2026-11-30",
+    "note": "全州；页面日期字段异常(2023-04-04)，列表页标注11-30"
    },
    "status": "q3_ok"
+  },
+  "凉山州": {
+   "adcode": "513400",
+   "prov": "四川",
+   "dv": "凉山彝族自治州",
+   "q3": {
+    "gdp_yi": 1975.71,
+    "growth_pct": 3.6,
+    "src": "https://tjj.lsz.gov.cn/xxfx/xxfx_19274/202610/t20261020_3027595.html",
+    "published": "2026-10-20",
+    "note": "全州"
+   },
+   "status": "q3_ok"
+  },
+  "拉萨": {
+   "adcode": "540100",
+   "prov": "西藏",
+   "dv": "拉萨市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj.lasa.gov.cn 仅有分行业1-9月分析(房地产/投资/工业/建筑业)，无全市GDP通稿；统计数据栏目404"
+   },
+   "status": "not_found"
+  },
+  "日喀则": {
+   "adcode": "540200",
+   "prov": "西藏",
+   "dv": "日喀则市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "无市级统计局站点，仅桑珠孜区新闻网；自治区统计局只发布全区口径"
+   },
+   "status": "not_found"
+  },
+  "昌都": {
+   "adcode": "540300",
+   "prov": "西藏",
+   "dv": "昌都市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj.changdu.gov.cn 可访问但无经济运行动态栏目内容；门户SPA"
+   },
+   "status": "not_found"
+  },
+  "林芝": {
+   "adcode": "540400",
+   "prov": "西藏",
+   "dv": "林芝市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj.linzhi.gov.cn 仅转载全区及全国稿，无林芝市GDP；门户SPA"
+   },
+   "status": "not_found"
+  },
+  "山南": {
+   "adcode": "540500",
+   "prov": "西藏",
+   "dv": "山南市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj.shannan.gov.cn “统计信息”栏目为空；门户SPA"
+   },
+   "status": "not_found"
+  },
+  "那曲": {
+   "adcode": "540600",
+   "prov": "西藏",
+   "dv": "那曲市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "无市级政府/统计局站点，仅色尼区新闻网"
+   },
+   "status": "not_found"
   }
  }
 }

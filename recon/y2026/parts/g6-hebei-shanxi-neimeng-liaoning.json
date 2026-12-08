@@ -1,0 +1,554 @@
+{
+ "group": "g6-hebei-shanxi-neimeng-liaoning",
+ "generated": "2026-12-08T10:51:12.692Z",
+ "count_ok": 21,
+ "count_total": 42,
+ "cities": {
+  "唐山": {
+   "adcode": "130200",
+   "dv": "唐山市",
+   "prov": "河北",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "唐山市政府门户全站返回 412 “Environment Checking” WAF 拦截，tjj.tangshan.gov.cn 域名不存在；省统计局“分市”表为 JS 查询门户，无法取得 2026 年前三季度市级 GDP。"
+   },
+   "status": "not_found"
+  },
+  "秦皇岛": {
+   "adcode": "130300",
+   "dv": "秦皇岛市",
+   "prov": "河北",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市政府“统计数据”栏目有《2026年1-9月秦皇岛市主要经济指标》条目（v_id=650895），但正文页 42KB 内 0 个“亿”字，指标表由脚本/图片渲染，取不到数值。"
+   },
+   "status": "not_found"
+  },
+  "邯郸": {
+   "adcode": "130400",
+   "dv": "邯郸市",
+   "prov": "河北",
+   "q3": {
+    "gdp_yi": 3927.1,
+    "growth_pct": 5.5,
+    "src": "https://www.hd.gov.cn/hdzfxxgk/gszbm/auto23694/202610/t20261030_2223361.html",
+    "published": "2026-10-30",
+    "note": "《2026年1-9月份主要经济指标》附件PDF第1页“地区生产总值”表：3927.1亿元、增长5.5%（第一产业292.9、第二产业1532.8、第三产业2101.4，合计吻合）"
+   },
+   "status": "q3_ok"
+  },
+  "邢台": {
+   "adcode": "130500",
+   "dv": "邢台市",
+   "prov": "河北",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市统计局仅有“统计公报”栏目，最新为年度公报；2026 年 1-9 月主要经济指标未上网。"
+   },
+   "status": "not_found"
+  },
+  "保定": {
+   "adcode": "130600",
+   "dv": "保定市",
+   "prov": "河北",
+   "q3": {
+    "gdp_yi": 3612.6,
+    "growth_pct": 4.2,
+    "src": "https://www.baoding.gov.cn/content-2022-540835.html",
+    "published": "2026-10-30",
+    "note": "《2026年1-9月份全市主要经济指标》附件PDF第1页：生产总值（含定州）3612.6亿元、同比增长4.2%；不含定州3295.7亿元、4.2%"
+   },
+   "status": "q3_ok"
+  },
+  "张家口": {
+   "adcode": "130700",
+   "dv": "张家口市",
+   "prov": "河北",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市统计局 list.thtml?classId=120 返回空列表；首页与栏目内均未检索到 2026 年前三季度 GDP 稿件。"
+   },
+   "status": "not_found"
+  },
+  "承德": {
+   "adcode": "130800",
+   "dv": "承德市",
+   "prov": "河北",
+   "q3": {
+    "gdp_yi": 1479.2,
+    "growth_pct": 4.5,
+    "src": "http://tjj.chengde.gov.cn/art/2026/11/24/art_1414_1131898.html",
+    "published": "2026-11-24",
+    "note": "全市地区生产总值1479.2亿元，同比增长4.5%"
+   },
+   "status": "q3_ok"
+  },
+  "廊坊": {
+   "adcode": "131000",
+   "dv": "廊坊市",
+   "prov": "河北",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市政府门户未见统计局数据发布栏目，站内检索仅返回无关新闻；未检索到 2026 年 1-9 月 GDP。"
+   },
+   "status": "not_found"
+  },
+  "衡水": {
+   "adcode": "131100",
+   "dv": "衡水市",
+   "prov": "河北",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市统计局“月度数据”栏目（col52）最新为《2025年1-9月份衡水市国民经济主要指标完成情况》，2026 年 1-9 月尚未发布。"
+   },
+   "status": "not_found"
+  },
+  "太原": {
+   "adcode": "140100",
+   "dv": "太原市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj.taiyuan.gov.cn 多次抓取返回 0 字节（连接被重置），市政府门户亦未检索到 2026 年前三季度 GDP 通稿。"
+   },
+   "status": "not_found"
+  },
+  "大同": {
+   "adcode": "140200",
+   "dv": "大同市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": 1289.5,
+    "growth_pct": -0.7,
+    "src": "http://www.dt.gov.cn/dtszf/tjfx/202610/d45f7bb591ef4208b07e3903d5d94bc6.shtml",
+    "published": "2026-10-29",
+    "note": "1-3季度全市地区生产总值1289.5亿元，同比下降0.7%"
+   },
+   "status": "q3_ok"
+  },
+  "阳泉": {
+   "adcode": "140300",
+   "dv": "阳泉市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市统计局“统计数据”栏目最新为《2026年1-8月份全市主要经济指标完成情况》，2026 年 1-9 月/前三季度指标尚未发布。"
+   },
+   "status": "not_found"
+  },
+  "长治": {
+   "adcode": "140400",
+   "dv": "长治市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj.changzhi.gov.cn/tjsj/ 仅 365 字节空壳，/tjsj/tjfx/ 返回 404；未检索到 2026 年前三季度 GDP。"
+   },
+   "status": "not_found"
+  },
+  "晋城": {
+   "adcode": "140500",
+   "dv": "晋城市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": 1765.4,
+    "growth_pct": 1.3,
+    "src": "http://tjj.jcgov.gov.cn/zxfbyjd/202610/t20261028_2406604.html",
+    "published": "2026-10-28",
+    "note": "市局《2026年前三季度晋城市经济运行情况》，全市地区生产总值1765.4亿元，同比增长1.3%"
+   },
+   "status": "q3_ok"
+  },
+  "朔州": {
+   "adcode": "140600",
+   "dv": "朔州市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市政府“公共数据”栏目页 90KB 但数据条目标题由 JS 注入，抓不到链接；未取得 2026 年前三季度市级 GDP。"
+   },
+   "status": "not_found"
+  },
+  "晋中": {
+   "adcode": "140700",
+   "dv": "晋中市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": 1767.9,
+    "growth_pct": 1.2,
+    "src": "https://www.sxjz.gov.cn/zwgk/fdzdgknr/tjxx/ydsj43zfbgs/content_211165",
+    "published": "2026-10-29",
+    "note": "《2026年前三季度全市主要经济指标完成情况》表格图：地区生产总值 1767.9 亿元、同比 1.2%"
+   },
+   "status": "q3_ok"
+  },
+  "运城": {
+   "adcode": "140800",
+   "dv": "运城市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": 1642.3,
+    "growth_pct": 4.6,
+    "src": "https://www.yuncheng.gov.cn/doc/2026/10/30/642616.shtml",
+    "published": "2026-10-30",
+    "note": "全市地区生产总值1642.3亿元，同比增长4.6%"
+   },
+   "status": "q3_ok"
+  },
+  "忻州": {
+   "adcode": "140900",
+   "dv": "忻州市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": 928.3,
+    "growth_pct": -2.1,
+    "src": "http://tjj.sxxz.gov.cn/tjsj/tjfx/202611/t20261104_4215552.html",
+    "published": "2026-11-05",
+    "note": "前三季度全市地区生产总值928.3亿元，同比下降2.1%"
+   },
+   "status": "q3_ok"
+  },
+  "临汾": {
+   "adcode": "141000",
+   "dv": "临汾市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": 1742.2,
+    "growth_pct": 1.6,
+    "src": "http://tjj.linfen.gov.cn/contents/17349/2301.html",
+    "published": "2026-10-30",
+    "note": "全市地区生产总值1742.2亿元，同比增长1.6%"
+   },
+   "status": "q3_ok"
+  },
+  "吕梁": {
+   "adcode": "141100",
+   "dv": "吕梁市",
+   "prov": "山西",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市统计局“统计数据”栏目（tjxx_21589）返回 382 字节空壳，数据由 JS 加载；未取得 2026 年前三季度市级 GDP。"
+   },
+   "status": "not_found"
+  },
+  "包头": {
+   "adcode": "150200",
+   "dv": "包头市",
+   "prov": "内蒙古",
+   "q3": {
+    "gdp_yi": 3774.3,
+    "growth_pct": 5.4,
+    "src": "http://tjj.baotou.gov.cn/tjyw/tjfx/202610/t20261030_984847.html",
+    "published": "2026-10-30",
+    "note": "全市地区生产总值3774.3亿元，同比增长5.4%"
+   },
+   "status": "q3_ok"
+  },
+  "乌海": {
+   "adcode": "150300",
+   "dv": "乌海市",
+   "prov": "内蒙古",
+   "q3": {
+    "gdp_yi": 398.93,
+    "growth_pct": 0.2,
+    "src": "http://tjj.wuhai.gov.cn/tjj/zfxxgk9/fdzdgknr55/tjxx39/843340/2497742/index.html",
+    "published": "2026-10-27",
+    "note": "全市地区生产总值398.93亿元，同比增长0.2%"
+   },
+   "status": "q3_ok"
+  },
+  "通辽": {
+   "adcode": "150500",
+   "dv": "通辽市",
+   "prov": "内蒙古",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市政府“数据发布”栏目 2026 年主要经济指标最新为《2026年1-8月通辽市主要经济指标》，1-9 月尚未发布。"
+   },
+   "status": "not_found"
+  },
+  "鄂尔多斯": {
+   "adcode": "150600",
+   "dv": "鄂尔多斯市",
+   "prov": "内蒙古",
+   "q3": {
+    "gdp_yi": 4837.1,
+    "growth_pct": 5.6,
+    "src": "http://tjj.ordos.gov.cn/xwdt/202610/t20261029_2072283.html",
+    "published": "2026-10-29",
+    "note": "全市地区生产总值4837.1亿元，同比增长5.6%"
+   },
+   "status": "q3_ok"
+  },
+  "巴彦淖尔": {
+   "adcode": "150800",
+   "dv": "巴彦淖尔市",
+   "prov": "内蒙古",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市统计局“统计数据”栏目（tjjztzl/tjsj/）列表页无任何文章链接，正文由脚本渲染；未取得 2026 年前三季度市级 GDP。"
+   },
+   "status": "not_found"
+  },
+  "乌兰察布": {
+   "adcode": "150900",
+   "dv": "乌兰察布市",
+   "prov": "内蒙古",
+   "q3": {
+    "gdp_yi": 886.7,
+    "growth_pct": 5.3,
+    "src": "http://tjj.wulanchabu.gov.cn/tjxx/2029649.html",
+    "published": "2026-10-23",
+    "note": "全市地区生产总值886.7亿元，同比增长5.3%"
+   },
+   "status": "q3_ok"
+  },
+  "兴安盟": {
+   "adcode": "152200",
+   "dv": "兴安盟",
+   "prov": "内蒙古",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "盟统计局“数据发布与解读—统计月报”栏目页仅 1.3KB，无月报文章链接；未检索到 2026 年前三季度全盟 GDP。"
+   },
+   "status": "not_found"
+  },
+  "锡林郭勒盟": {
+   "adcode": "152500",
+   "dv": "锡林郭勒盟",
+   "prov": "内蒙古",
+   "q3": {
+    "gdp_yi": 958.6,
+    "growth_pct": 5.2,
+    "src": "http://tjj.xlgl.gov.cn/tjj/tjyw/fbyjd/2026102710505984530/index.html",
+    "published": "2026-10-27",
+    "note": "全盟口径，地区生产总值958.60亿元，同比增长5.2%"
+   },
+   "status": "q3_ok"
+  },
+  "阿拉善盟": {
+   "adcode": "152900",
+   "dv": "阿拉善盟",
+   "prov": "内蒙古",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "盟统计局门户无统计数据栏目，行署门户亦未检索到 2026 年前三季度全盟 GDP 通稿。"
+   },
+   "status": "not_found"
+  },
+  "沈阳": {
+   "adcode": "210100",
+   "dv": "沈阳市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": 6804.1,
+    "growth_pct": 1.8,
+    "src": "http://tjj.shenyang.gov.cn/sjfb/jdsj/202610/t20261027_5109357.html",
+    "published": "2026-10-27",
+    "note": "《2026年1-9月份主要经济指标》附件PDF《国民经济主要指标(9月)》第1页：地区生产总值 1-本月 6804.1 亿元、同比增长1.8%（PDF中文字体无ToUnicode，数值经页面渲染逐字核对）"
+   },
+   "status": "q3_ok"
+  },
+  "大连": {
+   "adcode": "210200",
+   "dv": "大连市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": 7726.7,
+    "growth_pct": 5.3,
+    "src": "http://www.stats.dl.gov.cn/art/2026/10/23/art_3810_2540802.html",
+    "published": "2026-10-23",
+    "note": "全市地区生产总值7726.7亿元，同比增长5.3%"
+   },
+   "status": "q3_ok"
+  },
+  "抚顺": {
+   "adcode": "210400",
+   "dv": "抚顺市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "www.fushun.gov.cn 抓取多次 0 字节；fstjj.fushun.gov.cn 可访问但仅统计公报栏目，无 2026 年前三季度 GDP。"
+   },
+   "status": "not_found"
+  },
+  "本溪": {
+   "adcode": "210500",
+   "dv": "本溪市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "tjj.benxi.gov.cn 域名解析时好时坏（多次 DNS 失败）；市政府门户未检索到 2026 年前三季度 GDP。"
+   },
+   "status": "not_found"
+  },
+  "丹东": {
+   "adcode": "210600",
+   "dv": "丹东市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市政府门户“数据发布”栏目未检索到 2026 年前三季度市级 GDP 稿件。"
+   },
+   "status": "not_found"
+  },
+  "锦州": {
+   "adcode": "210700",
+   "dv": "锦州市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": 1034.7,
+    "growth_pct": 2.4,
+    "src": "http://tjj.jz.gov.cn/info/1043/5292.htm",
+    "published": "2026-10-28",
+    "note": "全市地区生产总值1034.7亿元，同比增长2.4%"
+   },
+   "status": "q3_ok"
+  },
+  "营口": {
+   "adcode": "210800",
+   "dv": "营口市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": 1178.5,
+    "growth_pct": 0.5,
+    "src": "http://tjj.yingkou.gov.cn/govxxgk/tjj/2026-10-23/5a7e1329-13d0-4b10-a1c7-88cb609ffe86.html",
+    "published": "2026-10-23",
+    "note": "全市地区生产总值1178.5亿元，同比增长0.5%"
+   },
+   "status": "q3_ok"
+  },
+  "阜新": {
+   "adcode": "210900",
+   "dv": "阜新市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": 473.8,
+    "growth_pct": 0.4,
+    "src": "https://www.fuxin.gov.cn/content/2026/1113843.html",
+    "published": "2026-10-30",
+    "note": "全市地区生产总值473.8亿元，同比增长0.4%（增速原文为全角“0. 4%”）"
+   },
+   "status": "q3_ok"
+  },
+  "辽阳": {
+   "adcode": "211000",
+   "dv": "辽阳市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市统计局栏目 /tjgz/002003/list.html 可访问但无相关条目，/lystjj/tjsj/glist.html 返回 404；未取得 2026 年前三季度 GDP。"
+   },
+   "status": "not_found"
+  },
+  "盘锦": {
+   "adcode": "211100",
+   "dv": "盘锦市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": 1016,
+    "growth_pct": -1.9,
+    "src": "https://tjj.panjin.gov.cn/2026_10/27_14/content-580398.html",
+    "published": "2026-10-27",
+    "note": "全市地区生产总值1016.0亿元，同比下降1.9%"
+   },
+   "status": "q3_ok"
+  },
+  "铁岭": {
+   "adcode": "211200",
+   "dv": "铁岭市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市政府“数据发布”栏目（tieling/sjfb/index.html）32KB 无相关条目；未检索到 2026 年前三季度 GDP。"
+   },
+   "status": "not_found"
+  },
+  "朝阳": {
+   "adcode": "211300",
+   "dv": "朝阳市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": "市统计局“统计信息”栏目页仅 3.6KB，条目由 JS 加载；未取得 2026 年前三季度 GDP。"
+   },
+   "status": "not_found"
+  },
+  "葫芦岛": {
+   "adcode": "211400",
+   "dv": "葫芦岛市",
+   "prov": "辽宁",
+   "q3": {
+    "gdp_yi": 772.8,
+    "growth_pct": 3.7,
+    "src": "http://tjj.hld.gov.cn/zwgk/zfxxgk/fdzdgknr/tjxx/fxxx/202610/t20261023_1251180.html",
+    "published": "2026-10-23",
+    "note": "全市地区生产总值772.8亿元，同比增长3.7%"
+   },
+   "status": "q3_ok"
+  }
+ }
+}

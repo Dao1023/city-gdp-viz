@@ -1,0 +1,309 @@
+{
+ "group": "g7-jilin-heilongjiang",
+ "generated": "2026-12-08",
+ "cities": {
+  "长春": {
+   "adcode": "220100",
+   "prov": "吉林",
+   "dv": "长春市",
+   "q3": {
+    "gdp_yi": 5850.76,
+    "growth_pct": 1.8,
+    "src": "http://tjj.changchun.gov.cn/tjsj/202610/P020261026398741204751.pdf",
+    "published": "2026-10-26",
+    "note": "附件PDF《2026年前三季度长春市地区生产总值…》，正文文字层中文字形丢失但数字可读；一产239.38+二产1983.63+三产3627.74=5850.75 校验通过"
+   },
+   "status": "q3_ok"
+  },
+  "吉林": {
+   "adcode": "220200",
+   "prov": "吉林",
+   "dv": "吉林市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "省级“各市（州）地区生产总值”表只出到2026年1—2季度（tjj.jl.gov.cn/tjsj/jdsj/dqsczz/），1—3季度未发布；市局站点（tjj.xx.gov.cn）DNS不解析或栏目无Q3稿"
+  },
+  "四平": {
+   "adcode": "220300",
+   "prov": "吉林",
+   "dv": "四平市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "省级“各市（州）地区生产总值”表只出到2026年1—2季度（tjj.jl.gov.cn/tjsj/jdsj/dqsczz/），1—3季度未发布；市局站点（tjj.xx.gov.cn）DNS不解析或栏目无Q3稿"
+  },
+  "辽源": {
+   "adcode": "220400",
+   "prov": "吉林",
+   "dv": "辽源市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "省级“各市（州）地区生产总值”表只出到2026年1—2季度（tjj.jl.gov.cn/tjsj/jdsj/dqsczz/），1—3季度未发布；市局站点（tjj.xx.gov.cn）DNS不解析或栏目无Q3稿"
+  },
+  "通化": {
+   "adcode": "220500",
+   "prov": "吉林",
+   "dv": "通化市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "省级“各市（州）地区生产总值”表只出到2026年1—2季度（tjj.jl.gov.cn/tjsj/jdsj/dqsczz/），1—3季度未发布；市局站点（tjj.xx.gov.cn）DNS不解析或栏目无Q3稿"
+  },
+  "白山": {
+   "adcode": "220600",
+   "prov": "吉林",
+   "dv": "白山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "省级“各市（州）地区生产总值”表只出到2026年1—2季度（tjj.jl.gov.cn/tjsj/jdsj/dqsczz/），1—3季度未发布；市局站点（tjj.xx.gov.cn）DNS不解析或栏目无Q3稿"
+  },
+  "松原": {
+   "adcode": "220700",
+   "prov": "吉林",
+   "dv": "松原市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "省级“各市（州）地区生产总值”表只出到2026年1—2季度（tjj.jl.gov.cn/tjsj/jdsj/dqsczz/），1—3季度未发布；市局站点（tjj.xx.gov.cn）DNS不解析或栏目无Q3稿"
+  },
+  "白城": {
+   "adcode": "220800",
+   "prov": "吉林",
+   "dv": "白城市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "省级“各市（州）地区生产总值”表只出到2026年1—2季度（tjj.jl.gov.cn/tjsj/jdsj/dqsczz/），1—3季度未发布；市局站点（tjj.xx.gov.cn）DNS不解析或栏目无Q3稿"
+  },
+  "延边州": {
+   "adcode": "222400",
+   "prov": "吉林",
+   "dv": "延边朝鲜族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "省级“各市（州）地区生产总值”表只出到2026年1—2季度（tjj.jl.gov.cn/tjsj/jdsj/dqsczz/），1—3季度未发布；市局站点（tjj.xx.gov.cn）DNS不解析或栏目无Q3稿"
+  },
+  "哈尔滨": {
+   "adcode": "230100",
+   "prov": "黑龙江",
+   "dv": "哈尔滨市",
+   "q3": {
+    "gdp_yi": 4831.3,
+    "growth_pct": 3,
+    "src": "http://www.harbin.gov.cn/haerbin/c104571/202610/c01_1153558.shtml",
+    "published": "2026-10-28",
+    "note": "《2026年1-9月份国民经济主要指标》表，地区生产总值（亿元）4831.3，增长3.0%"
+   },
+   "status": "q3_ok"
+  },
+  "齐齐哈尔": {
+   "adcode": "230200",
+   "prov": "黑龙江",
+   "dv": "齐齐哈尔市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "市统计局站点未上线/栏目仅统计公报；市政府门户无“月、季度数据”入口（哈尔滨、伊春、双鸭山、鹤岗除外）"
+  },
+  "鸡西": {
+   "adcode": "230300",
+   "prov": "黑龙江",
+   "dv": "鸡西市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "市统计局站点未上线/栏目仅统计公报；市政府门户无“月、季度数据”入口（哈尔滨、伊春、双鸭山、鹤岗除外）"
+  },
+  "鹤岗": {
+   "adcode": "230400",
+   "prov": "黑龙江",
+   "dv": "鹤岗市",
+   "q3": {
+    "gdp_yi": 280.3,
+    "growth_pct": 3,
+    "src": "http://www.hegang.gov.cn/hegang/tjfx/202611/97007.shtml",
+    "published": "2026-11-30",
+    "note": "《2026年前三季度鹤岗市地区生产总值统一核算结果》，原文280.3亿元、同比增长3.0%"
+   },
+   "status": "q3_ok"
+  },
+  "双鸭山": {
+   "adcode": "230500",
+   "prov": "黑龙江",
+   "dv": "双鸭山市",
+   "q3": {
+    "gdp_yi": 328.2,
+    "growth_pct": 2.8,
+    "src": "http://www.shuangyashan.gov.cn/sys/50ecb4f29d74400db1ec61840dbe993f/202611/c07_257189.shtml",
+    "published": "2026-11-16",
+    "note": "《2026年前三季度双鸭山市地区生产总值统一核算结果》，原文328.2亿元、同比增长2.8%"
+   },
+   "status": "q3_ok"
+  },
+  "大庆": {
+   "adcode": "230600",
+   "prov": "黑龙江",
+   "dv": "大庆市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "市统计局站点未上线/栏目仅统计公报；市政府门户无“月、季度数据”入口（哈尔滨、伊春、双鸭山、鹤岗除外）"
+  },
+  "伊春": {
+   "adcode": "230700",
+   "prov": "黑龙江",
+   "dv": "伊春市",
+   "q3": {
+    "gdp_yi": 251.32,
+    "growth_pct": 3.8,
+    "src": "http://www.yc.gov.cn/ycsrmzf/shfb/202610/436816.shtml",
+    "published": "2026-10-26",
+    "note": "原文“地区生产总值为2513219万元”，万元÷10000=251.32亿元；增速3.8%"
+   },
+   "status": "q3_ok"
+  },
+  "佳木斯": {
+   "adcode": "230800",
+   "prov": "黑龙江",
+   "dv": "佳木斯市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "市统计局站点未上线/栏目仅统计公报；市政府门户无“月、季度数据”入口（哈尔滨、伊春、双鸭山、鹤岗除外）"
+  },
+  "七台河": {
+   "adcode": "230900",
+   "prov": "黑龙江",
+   "dv": "七台河市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "市统计局站点未上线/栏目仅统计公报；市政府门户无“月、季度数据”入口（哈尔滨、伊春、双鸭山、鹤岗除外）"
+  },
+  "牡丹江": {
+   "adcode": "231000",
+   "prov": "黑龙江",
+   "dv": "牡丹江市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "市统计局站点未上线/栏目仅统计公报；市政府门户无“月、季度数据”入口（哈尔滨、伊春、双鸭山、鹤岗除外）"
+  },
+  "黑河": {
+   "adcode": "231100",
+   "prov": "黑龙江",
+   "dv": "黑河市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "市统计局站点未上线/栏目仅统计公报；市政府门户无“月、季度数据”入口（哈尔滨、伊春、双鸭山、鹤岗除外）"
+  },
+  "绥化": {
+   "adcode": "231200",
+   "prov": "黑龙江",
+   "dv": "绥化市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "市统计局站点未上线/栏目仅统计公报；市政府门户无“月、季度数据”入口（哈尔滨、伊春、双鸭山、鹤岗除外）"
+  },
+  "大兴安岭": {
+   "adcode": "232700",
+   "prov": "黑龙江",
+   "dv": "大兴安岭地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found",
+   "reason": "市统计局站点未上线/栏目仅统计公报；市政府门户无“月、季度数据”入口（哈尔滨、伊春、双鸭山、鹤岗除外）"
+  }
+ }
+}

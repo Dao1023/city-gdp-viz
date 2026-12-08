@@ -808,9 +808,33 @@
     const withG = y.cities.filter(c => c.g != null).sort((a, b) => b.g - a.g);
     const fast = withG.slice(0, 10), slow = withG.slice(-8).reverse();
 
+    // 整省零覆盖的省份要点出来，否则读者会以为是数据错位
+    const provTotal = {}, provHave = {};
+    for (const c of window.DATA.cities) {
+      provTotal[c.p] = (provTotal[c.p] || 0) + 1;
+    }
+    const seen = new Set(y.cities.filter(c => c.g != null).map(c => c.p));
+    const zero = Object.keys(provTotal).filter(p => !seen.has(p));
+    const gapEl = document.getElementById('y26gap');
+    if (gapEl) gapEl.textContent = zero.length
+      ? '整省尚无数据的省级单位（' + zero.length + '）：' + zero.join('、') + '。'
+      : '';
+
     document.getElementById('y26hint').textContent =
       '已发布 ' + y.meta.n + ' / ' + y.meta.total + ' 个地级单元（' +
       Math.round(y.meta.n / y.meta.total * 100) + '%），其余城市 2026 年三季度数据尚未发布。';
+    // 出处自检：逐条回抓原文核对数字，说明有多少条是"正文里能逐字找到"的
+    const vf = {};
+    for (const c of y.cities) vf[c.vf || '-'] = (vf[c.vf || '-'] || 0) + 1;
+    const vfEl = document.getElementById('y26vf');
+    if (vfEl) {
+      const parts = [];
+      if (vf.ok) parts.push(vf.ok + ' 条在政府原文正文里逐字核到');
+      if (vf.file) parts.push(vf.file + ' 条出自 PDF/xlsx 附件');
+      if (vf.blocked) parts.push(vf.blocked + ' 条所在页面为反爬拦截或前端渲染');
+      if (vf.mismatch) parts.push(vf.mismatch + ' 条在页面正文中未检出（可能挂在附件里）');
+      vfEl.textContent = '出处自检：' + parts.join('，') + '。每一条都附原文链接，可逐条点开核对。';
+    }
     document.getElementById('y26fast').innerHTML = fast.map(row).join('');
     document.getElementById('y26slow').innerHTML = slow.map(row).join('');
     document.getElementById('y26prov').innerHTML = (y.provinces || []).slice(0, 12).map(p =>
