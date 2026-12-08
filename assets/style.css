@@ -218,3 +218,18 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border:3px solid #fff
   .cfgpanel{position:fixed; left:12px; right:12px; bottom:12px; top:auto; width:auto; z-index:60}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none !important; animation:none !important}}
+
+/* ---------- 2026 前三季度 ---------- */
+.y26{max-width:1240px; margin:48px auto 0; padding:0 28px}
+.y26grid{display:grid; grid-template-columns:1fr 1fr 1fr; gap:26px; margin-top:12px}
+.y26hd{font:600 13px var(--sans); border-bottom:1px solid var(--line); padding-bottom:6px; margin-bottom:4px}
+.y26hd em{font-style:normal; font-weight:400; font-size:11px; color:var(--faint); margin-left:6px}
+.y26row{display:flex; align-items:center; gap:8px; padding:4px 0; font-size:12.5px; border-bottom:1px solid var(--line2)}
+.y26row .nm{flex:1 1 auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--ink)}
+.y26row .bar{flex:0 0 52px; height:6px; border-radius:3px; background:var(--line2); overflow:hidden}
+.y26row .bar i{display:block; height:100%; border-radius:3px}
+.y26row .val{flex:0 0 46px; text-align:right; font-variant-numeric:tabular-nums; font-weight:600}
+.y26row .val.neg{color:#2166ac}
+.y26note{font-size:12px; color:var(--muted); line-height:1.8; margin-top:14px; border-top:1px solid var(--line); padding-top:10px}
+@media (max-width:900px){ .y26grid{grid-template-columns:1fr 1fr} }
+@media (max-width:640px){ .y26grid{grid-template-columns:1fr} }

@@ -780,9 +780,49 @@
     else if (e.code === 'Escape') { S.pinned = []; S.card = null; highlightMap(); renderCard(null); renderChart(); renderPicked(); }
   });
 
+  /* ---------- 2026 年前三季度（独立模块，不进年份动画） ---------- */
+  function render2026() {
+    const y = window.Y2026;
+    const box = document.getElementById('y26');
+    if (!y || !box || !y.cities || !y.cities.length) return;
+    box.hidden = false;
+
+    const pct = v => (v == null ? '—' : (v > 0 ? '+' : '') + v.toFixed(1) + '%');
+    // 所有条共用一把尺子：分母取"全模块最大绝对值"与 6% 的较大者。
+    // 若按当前列表的最大值归一，5.9% 与 5.6% 会看起来一样长，失去区分度。
+    const all = y.cities.map(c => c.g).concat((y.provinces || []).map(p => p.g)).filter(v => v != null);
+    const scale = Math.max(6, ...all.map(Math.abs));
+    const bar = v => {
+      const w = Math.max(3, Math.min(100, (Math.abs(v || 0) / scale) * 100));
+      const col = v >= 0 ? '#cb181d' : '#2166ac';
+      return '<i style="width:' + w.toFixed(1) + '%;background:' + col + '"></i>';
+    };
+    const row = c => {
+      const t = c.n + '：2026 年 1–9 月' + (c.gdp != null ? ' GDP ' + c.gdp.toFixed(1) + ' 亿元' : '') +
+        (c.g != null ? '，同比 ' + c.g.toFixed(1) + '%' : '') + (c.p ? '（' + c.p + '）' : '');
+      return '<div class="y26row" title="' + t + '"><span class="nm">' + c.n + '</span>' +
+        '<span class="bar">' + bar(c.g) + '</span>' +
+        '<span class="val' + (c.g < 0 ? ' neg' : '') + '">' + pct(c.g) + '</span></div>';
+    };
+
+    const withG = y.cities.filter(c => c.g != null).sort((a, b) => b.g - a.g);
+    const fast = withG.slice(0, 10), slow = withG.slice(-8).reverse();
+
+    document.getElementById('y26hint').textContent =
+      '已发布 ' + y.meta.n + ' / ' + y.meta.total + ' 个地级单元（' +
+      Math.round(y.meta.n / y.meta.total * 100) + '%），其余城市 2026 年三季度数据尚未发布。';
+    document.getElementById('y26fast').innerHTML = fast.map(row).join('');
+    document.getElementById('y26slow').innerHTML = slow.map(row).join('');
+    document.getElementById('y26prov').innerHTML = (y.provinces || []).slice(0, 12).map(p =>
+      '<div class="y26row" title="' + p.n + '：1–9 月' + (p.gdp != null ? ' GDP ' + p.gdp.toFixed(0) + ' 亿元' : '') + '，同比 ' + p.g + '%">' +
+      '<span class="nm">' + p.n + '</span><span class="bar">' + bar(p.g) + '</span>' +
+      '<span class="val' + (p.g < 0 ? ' neg' : '') + '">' + pct(p.g) + '</span></div>').join('');
+  }
+
   /* ---------- 启动 ---------- */
   buildMap();
   render();
+  render2026();
   // 首帧后把 1995→2024 快捷提示
   setTimeout(() => { document.getElementById('slider').value = S.k; }, 0);
 })();
