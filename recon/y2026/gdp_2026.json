@@ -1,0 +1,9857 @@
+{
+ "meta": {
+  "asof": "2026-12-08",
+  "note": "累计口径：q1=1-3月, h1=1-6月, q3=1-9月。gdp_yi 为现价地区生产总值（亿元），growth_pct 为不变价同比增速（%），两者不可互相推算。",
+  "built": "2026-12-08T09:10:26.338Z",
+  "schema_version": 1
+ },
+ "provinces": {
+  "北京": {
+   "adcode": "110000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "天津": {
+   "adcode": "120000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "河北": {
+   "adcode": "130000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "山西": {
+   "adcode": "140000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "内蒙古": {
+   "adcode": "150000",
+   "q3": {
+    "gdp_yi": 19848,
+    "growth_pct": 4.8,
+    "src": "https://tj.nmg.gov.cn/tjyw/fbyjd_11654/202610/t20261022_2968103.html",
+    "published": "2026-10-22",
+    "note": "全省（区、市）1-9月累计，初步核算"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "辽宁": {
+   "adcode": "210000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "吉林": {
+   "adcode": "220000",
+   "q3": {
+    "gdp_yi": 11076.53,
+    "growth_pct": 2.4,
+    "src": "https://tjj.jl.gov.cn/tjsj/qwfb/202610/t20261023_3681935.html",
+    "published": "2026-10-23",
+    "note": "全省（区、市）1-9月累计，初步核算"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "黑龙江": {
+   "adcode": "230000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "上海": {
+   "adcode": "310000",
+   "q3": {
+    "gdp_yi": 43306.62,
+    "growth_pct": 5.5,
+    "src": "https://tjj.sh.gov.cn/tjxw/20261021/9b4d5e5607ca4d3aac0037f386800320.html",
+    "published": "2026-10-22",
+    "note": "全省（区、市）1-9月累计，初步核算"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "江苏": {
+   "adcode": "320000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "浙江": {
+   "adcode": "330000",
+   "q3": {
+    "gdp_yi": 73224,
+    "growth_pct": 5.6,
+    "src": "https://tjj.zj.gov.cn/col/col1229129213/art/2026/art_536be78011a0456d960cd40a319bcef6.html",
+    "published": "2026-10-26",
+    "note": "全省（区、市）1-9月累计，初步核算"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "安徽": {
+   "adcode": "340000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "福建": {
+   "adcode": "350000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "江西": {
+   "adcode": "360000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "山东": {
+   "adcode": "370000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "河南": {
+   "adcode": "410000",
+   "q3": {
+    "gdp_yi": 51899.32,
+    "growth_pct": 5,
+    "src": "http://tjj.henan.gov.cn/2026/10-21/3439171.html",
+    "published": "2026-10-21",
+    "note": "全省（区、市）1-9月累计，初步核算"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "湖北": {
+   "adcode": "420000",
+   "q3": {
+    "gdp_yi": 47385.97,
+    "growth_pct": 4.7,
+    "src": "http://tjj.hubei.gov.cn/tjsj/tjfx/qstjfx/202610/t20261022_6038187.shtml",
+    "published": "2026-10-22",
+    "note": "全省（区、市）1-9月累计，初步核算"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "湖南": {
+   "adcode": "430000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "广东": {
+   "adcode": "440000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "广西": {
+   "adcode": "450000",
+   "q3": {
+    "gdp_yi": 22331.88,
+    "growth_pct": 2.5,
+    "src": "http://tjj.gxzf.gov.cn/tjsj/xwfb/tjxx_sjfb/t28256877.shtml",
+    "published": "2026-10-23",
+    "note": "全省（区、市）1-9月累计，初步核算"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "海南": {
+   "adcode": "460000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "重庆": {
+   "adcode": "500000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "四川": {
+   "adcode": "510000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "贵州": {
+   "adcode": "520000",
+   "q3": {
+    "gdp_yi": 18252.16,
+    "growth_pct": 4.3,
+    "src": "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202610/t20261027_91041453.html",
+    "published": "2026-10-27",
+    "note": "全省（区、市）1-9月累计，初步核算"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "云南": {
+   "adcode": "530000",
+   "q3": {
+    "gdp_yi": 24521.24,
+    "growth_pct": 2.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "全省（区、市）1-9月累计，初步核算"
+   },
+   "h1": {
+    "gdp_yi": 16217.198,
+    "growth_pct": 2.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "全省累计，初步核算"
+   },
+   "q1": {
+    "gdp_yi": 7754.2995,
+    "growth_pct": 2.99,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "全省累计，初步核算"
+   },
+   "status": "q3_ok"
+  },
+  "西藏": {
+   "adcode": "540000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "陕西": {
+   "adcode": "610000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "甘肃": {
+   "adcode": "620000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "青海": {
+   "adcode": "630000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宁夏": {
+   "adcode": "640000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "新疆": {
+   "adcode": "650000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "新疆兵团": {
+   "adcode": "660000",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  }
+ },
+ "cities": {
+  "北京": {
+   "adcode": "110000",
+   "prov": "北京",
+   "dv": "北京市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "天津": {
+   "adcode": "120000",
+   "prov": "天津",
+   "dv": "天津市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "石家庄": {
+   "adcode": "130100",
+   "prov": "河北",
+   "dv": "石家庄市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "唐山": {
+   "adcode": "130200",
+   "prov": "河北",
+   "dv": "唐山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "秦皇岛": {
+   "adcode": "130300",
+   "prov": "河北",
+   "dv": "秦皇岛市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "邯郸": {
+   "adcode": "130400",
+   "prov": "河北",
+   "dv": "邯郸市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "邢台": {
+   "adcode": "130500",
+   "prov": "河北",
+   "dv": "邢台市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "保定": {
+   "adcode": "130600",
+   "prov": "河北",
+   "dv": "保定市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "张家口": {
+   "adcode": "130700",
+   "prov": "河北",
+   "dv": "张家口市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "承德": {
+   "adcode": "130800",
+   "prov": "河北",
+   "dv": "承德市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "沧州": {
+   "adcode": "130900",
+   "prov": "河北",
+   "dv": "沧州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "廊坊": {
+   "adcode": "131000",
+   "prov": "河北",
+   "dv": "廊坊市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "衡水": {
+   "adcode": "131100",
+   "prov": "河北",
+   "dv": "衡水市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "太原": {
+   "adcode": "140100",
+   "prov": "山西",
+   "dv": "太原市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "大同": {
+   "adcode": "140200",
+   "prov": "山西",
+   "dv": "大同市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "阳泉": {
+   "adcode": "140300",
+   "prov": "山西",
+   "dv": "阳泉市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "长治": {
+   "adcode": "140400",
+   "prov": "山西",
+   "dv": "长治市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "晋城": {
+   "adcode": "140500",
+   "prov": "山西",
+   "dv": "晋城市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "朔州": {
+   "adcode": "140600",
+   "prov": "山西",
+   "dv": "朔州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "晋中": {
+   "adcode": "140700",
+   "prov": "山西",
+   "dv": "晋中市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "运城": {
+   "adcode": "140800",
+   "prov": "山西",
+   "dv": "运城市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "忻州": {
+   "adcode": "140900",
+   "prov": "山西",
+   "dv": "忻州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "临汾": {
+   "adcode": "141000",
+   "prov": "山西",
+   "dv": "临汾市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "吕梁": {
+   "adcode": "141100",
+   "prov": "山西",
+   "dv": "吕梁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "呼和浩特": {
+   "adcode": "150100",
+   "prov": "内蒙古",
+   "dv": "呼和浩特市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "包头": {
+   "adcode": "150200",
+   "prov": "内蒙古",
+   "dv": "包头市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "乌海": {
+   "adcode": "150300",
+   "prov": "内蒙古",
+   "dv": "乌海市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "赤峰": {
+   "adcode": "150400",
+   "prov": "内蒙古",
+   "dv": "赤峰市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "通辽": {
+   "adcode": "150500",
+   "prov": "内蒙古",
+   "dv": "通辽市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "鄂尔多斯": {
+   "adcode": "150600",
+   "prov": "内蒙古",
+   "dv": "鄂尔多斯市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "呼伦贝尔": {
+   "adcode": "150700",
+   "prov": "内蒙古",
+   "dv": "呼伦贝尔市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "巴彦淖尔": {
+   "adcode": "150800",
+   "prov": "内蒙古",
+   "dv": "巴彦淖尔市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "乌兰察布": {
+   "adcode": "150900",
+   "prov": "内蒙古",
+   "dv": "乌兰察布市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "兴安盟": {
+   "adcode": "152200",
+   "prov": "内蒙古",
+   "dv": "兴安盟",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "锡林郭勒盟": {
+   "adcode": "152500",
+   "prov": "内蒙古",
+   "dv": "锡林郭勒盟",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "阿拉善盟": {
+   "adcode": "152900",
+   "prov": "内蒙古",
+   "dv": "阿拉善盟",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "沈阳": {
+   "adcode": "210100",
+   "prov": "辽宁",
+   "dv": "沈阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "大连": {
+   "adcode": "210200",
+   "prov": "辽宁",
+   "dv": "大连市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "鞍山": {
+   "adcode": "210300",
+   "prov": "辽宁",
+   "dv": "鞍山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "抚顺": {
+   "adcode": "210400",
+   "prov": "辽宁",
+   "dv": "抚顺市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "本溪": {
+   "adcode": "210500",
+   "prov": "辽宁",
+   "dv": "本溪市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "丹东": {
+   "adcode": "210600",
+   "prov": "辽宁",
+   "dv": "丹东市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "锦州": {
+   "adcode": "210700",
+   "prov": "辽宁",
+   "dv": "锦州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "营口": {
+   "adcode": "210800",
+   "prov": "辽宁",
+   "dv": "营口市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "阜新": {
+   "adcode": "210900",
+   "prov": "辽宁",
+   "dv": "阜新市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "辽阳": {
+   "adcode": "211000",
+   "prov": "辽宁",
+   "dv": "辽阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "盘锦": {
+   "adcode": "211100",
+   "prov": "辽宁",
+   "dv": "盘锦市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "铁岭": {
+   "adcode": "211200",
+   "prov": "辽宁",
+   "dv": "铁岭市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "朝阳": {
+   "adcode": "211300",
+   "prov": "辽宁",
+   "dv": "朝阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "葫芦岛": {
+   "adcode": "211400",
+   "prov": "辽宁",
+   "dv": "葫芦岛市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "长春": {
+   "adcode": "220100",
+   "prov": "吉林",
+   "dv": "长春市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "吉林": {
+   "adcode": "220200",
+   "prov": "吉林",
+   "dv": "吉林市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "四平": {
+   "adcode": "220300",
+   "prov": "吉林",
+   "dv": "四平市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "辽源": {
+   "adcode": "220400",
+   "prov": "吉林",
+   "dv": "辽源市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "通化": {
+   "adcode": "220500",
+   "prov": "吉林",
+   "dv": "通化市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "白山": {
+   "adcode": "220600",
+   "prov": "吉林",
+   "dv": "白山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "松原": {
+   "adcode": "220700",
+   "prov": "吉林",
+   "dv": "松原市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "白城": {
+   "adcode": "220800",
+   "prov": "吉林",
+   "dv": "白城市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "延边州": {
+   "adcode": "222400",
+   "prov": "吉林",
+   "dv": "延边朝鲜族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "哈尔滨": {
+   "adcode": "230100",
+   "prov": "黑龙江",
+   "dv": "哈尔滨市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "齐齐哈尔": {
+   "adcode": "230200",
+   "prov": "黑龙江",
+   "dv": "齐齐哈尔市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "鸡西": {
+   "adcode": "230300",
+   "prov": "黑龙江",
+   "dv": "鸡西市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "鹤岗": {
+   "adcode": "230400",
+   "prov": "黑龙江",
+   "dv": "鹤岗市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "双鸭山": {
+   "adcode": "230500",
+   "prov": "黑龙江",
+   "dv": "双鸭山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "大庆": {
+   "adcode": "230600",
+   "prov": "黑龙江",
+   "dv": "大庆市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "伊春": {
+   "adcode": "230700",
+   "prov": "黑龙江",
+   "dv": "伊春市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "佳木斯": {
+   "adcode": "230800",
+   "prov": "黑龙江",
+   "dv": "佳木斯市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "七台河": {
+   "adcode": "230900",
+   "prov": "黑龙江",
+   "dv": "七台河市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "牡丹江": {
+   "adcode": "231000",
+   "prov": "黑龙江",
+   "dv": "牡丹江市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "黑河": {
+   "adcode": "231100",
+   "prov": "黑龙江",
+   "dv": "黑河市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "绥化": {
+   "adcode": "231200",
+   "prov": "黑龙江",
+   "dv": "绥化市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "大兴安岭": {
+   "adcode": "232700",
+   "prov": "黑龙江",
+   "dv": "大兴安岭地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "上海": {
+   "adcode": "310000",
+   "prov": "上海",
+   "dv": "上海市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "南京": {
+   "adcode": "320100",
+   "prov": "江苏",
+   "dv": "南京市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "无锡": {
+   "adcode": "320200",
+   "prov": "江苏",
+   "dv": "无锡市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "徐州": {
+   "adcode": "320300",
+   "prov": "江苏",
+   "dv": "徐州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "常州": {
+   "adcode": "320400",
+   "prov": "江苏",
+   "dv": "常州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "苏州": {
+   "adcode": "320500",
+   "prov": "江苏",
+   "dv": "苏州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "南通": {
+   "adcode": "320600",
+   "prov": "江苏",
+   "dv": "南通市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "连云港": {
+   "adcode": "320700",
+   "prov": "江苏",
+   "dv": "连云港市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "淮安": {
+   "adcode": "320800",
+   "prov": "江苏",
+   "dv": "淮安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "盐城": {
+   "adcode": "320900",
+   "prov": "江苏",
+   "dv": "盐城市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "扬州": {
+   "adcode": "321000",
+   "prov": "江苏",
+   "dv": "扬州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "镇江": {
+   "adcode": "321100",
+   "prov": "江苏",
+   "dv": "镇江市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "泰州": {
+   "adcode": "321200",
+   "prov": "江苏",
+   "dv": "泰州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宿迁": {
+   "adcode": "321300",
+   "prov": "江苏",
+   "dv": "宿迁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "杭州": {
+   "adcode": "330100",
+   "prov": "浙江",
+   "dv": "杭州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宁波": {
+   "adcode": "330200",
+   "prov": "浙江",
+   "dv": "宁波市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "温州": {
+   "adcode": "330300",
+   "prov": "浙江",
+   "dv": "温州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "嘉兴": {
+   "adcode": "330400",
+   "prov": "浙江",
+   "dv": "嘉兴市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "湖州": {
+   "adcode": "330500",
+   "prov": "浙江",
+   "dv": "湖州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "绍兴": {
+   "adcode": "330600",
+   "prov": "浙江",
+   "dv": "绍兴市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "金华": {
+   "adcode": "330700",
+   "prov": "浙江",
+   "dv": "金华市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "衢州": {
+   "adcode": "330800",
+   "prov": "浙江",
+   "dv": "衢州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "舟山": {
+   "adcode": "330900",
+   "prov": "浙江",
+   "dv": "舟山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "台州": {
+   "adcode": "331000",
+   "prov": "浙江",
+   "dv": "台州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "丽水": {
+   "adcode": "331100",
+   "prov": "浙江",
+   "dv": "丽水市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "合肥": {
+   "adcode": "340100",
+   "prov": "安徽",
+   "dv": "合肥市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "芜湖": {
+   "adcode": "340200",
+   "prov": "安徽",
+   "dv": "芜湖市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "蚌埠": {
+   "adcode": "340300",
+   "prov": "安徽",
+   "dv": "蚌埠市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "淮南": {
+   "adcode": "340400",
+   "prov": "安徽",
+   "dv": "淮南市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "马鞍山": {
+   "adcode": "340500",
+   "prov": "安徽",
+   "dv": "马鞍山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "淮北": {
+   "adcode": "340600",
+   "prov": "安徽",
+   "dv": "淮北市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "铜陵": {
+   "adcode": "340700",
+   "prov": "安徽",
+   "dv": "铜陵市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "安庆": {
+   "adcode": "340800",
+   "prov": "安徽",
+   "dv": "安庆市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "黄山": {
+   "adcode": "341000",
+   "prov": "安徽",
+   "dv": "黄山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "滁州": {
+   "adcode": "341100",
+   "prov": "安徽",
+   "dv": "滁州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "阜阳": {
+   "adcode": "341200",
+   "prov": "安徽",
+   "dv": "阜阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宿州": {
+   "adcode": "341300",
+   "prov": "安徽",
+   "dv": "宿州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "六安": {
+   "adcode": "341500",
+   "prov": "安徽",
+   "dv": "六安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "亳州": {
+   "adcode": "341600",
+   "prov": "安徽",
+   "dv": "亳州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "池州": {
+   "adcode": "341700",
+   "prov": "安徽",
+   "dv": "池州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宣城": {
+   "adcode": "341800",
+   "prov": "安徽",
+   "dv": "宣城市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "福州": {
+   "adcode": "350100",
+   "prov": "福建",
+   "dv": "福州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "厦门": {
+   "adcode": "350200",
+   "prov": "福建",
+   "dv": "厦门市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "莆田": {
+   "adcode": "350300",
+   "prov": "福建",
+   "dv": "莆田市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "三明": {
+   "adcode": "350400",
+   "prov": "福建",
+   "dv": "三明市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "泉州": {
+   "adcode": "350500",
+   "prov": "福建",
+   "dv": "泉州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "漳州": {
+   "adcode": "350600",
+   "prov": "福建",
+   "dv": "漳州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "南平": {
+   "adcode": "350700",
+   "prov": "福建",
+   "dv": "南平市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "龙岩": {
+   "adcode": "350800",
+   "prov": "福建",
+   "dv": "龙岩市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宁德": {
+   "adcode": "350900",
+   "prov": "福建",
+   "dv": "宁德市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "南昌": {
+   "adcode": "360100",
+   "prov": "江西",
+   "dv": "南昌市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "景德镇": {
+   "adcode": "360200",
+   "prov": "江西",
+   "dv": "景德镇市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "萍乡": {
+   "adcode": "360300",
+   "prov": "江西",
+   "dv": "萍乡市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "九江": {
+   "adcode": "360400",
+   "prov": "江西",
+   "dv": "九江市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "新余": {
+   "adcode": "360500",
+   "prov": "江西",
+   "dv": "新余市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "鹰潭": {
+   "adcode": "360600",
+   "prov": "江西",
+   "dv": "鹰潭市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "赣州": {
+   "adcode": "360700",
+   "prov": "江西",
+   "dv": "赣州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "吉安": {
+   "adcode": "360800",
+   "prov": "江西",
+   "dv": "吉安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宜春": {
+   "adcode": "360900",
+   "prov": "江西",
+   "dv": "宜春市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "抚州": {
+   "adcode": "361000",
+   "prov": "江西",
+   "dv": "抚州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "上饶": {
+   "adcode": "361100",
+   "prov": "江西",
+   "dv": "上饶市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "济南": {
+   "adcode": "370100",
+   "prov": "山东",
+   "dv": "济南市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "青岛": {
+   "adcode": "370200",
+   "prov": "山东",
+   "dv": "青岛市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "淄博": {
+   "adcode": "370300",
+   "prov": "山东",
+   "dv": "淄博市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "枣庄": {
+   "adcode": "370400",
+   "prov": "山东",
+   "dv": "枣庄市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "东营": {
+   "adcode": "370500",
+   "prov": "山东",
+   "dv": "东营市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "烟台": {
+   "adcode": "370600",
+   "prov": "山东",
+   "dv": "烟台市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "潍坊": {
+   "adcode": "370700",
+   "prov": "山东",
+   "dv": "潍坊市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "济宁": {
+   "adcode": "370800",
+   "prov": "山东",
+   "dv": "济宁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "泰安": {
+   "adcode": "370900",
+   "prov": "山东",
+   "dv": "泰安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "威海": {
+   "adcode": "371000",
+   "prov": "山东",
+   "dv": "威海市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "日照": {
+   "adcode": "371100",
+   "prov": "山东",
+   "dv": "日照市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "临沂": {
+   "adcode": "371300",
+   "prov": "山东",
+   "dv": "临沂市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "德州": {
+   "adcode": "371400",
+   "prov": "山东",
+   "dv": "德州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "聊城": {
+   "adcode": "371500",
+   "prov": "山东",
+   "dv": "聊城市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "滨州": {
+   "adcode": "371600",
+   "prov": "山东",
+   "dv": "滨州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "菏泽": {
+   "adcode": "371700",
+   "prov": "山东",
+   "dv": "菏泽市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "郑州": {
+   "adcode": "410100",
+   "prov": "河南",
+   "dv": "郑州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "开封": {
+   "adcode": "410200",
+   "prov": "河南",
+   "dv": "开封市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "洛阳": {
+   "adcode": "410300",
+   "prov": "河南",
+   "dv": "洛阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "平顶山": {
+   "adcode": "410400",
+   "prov": "河南",
+   "dv": "平顶山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "安阳": {
+   "adcode": "410500",
+   "prov": "河南",
+   "dv": "安阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "鹤壁": {
+   "adcode": "410600",
+   "prov": "河南",
+   "dv": "鹤壁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "新乡": {
+   "adcode": "410700",
+   "prov": "河南",
+   "dv": "新乡市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "焦作": {
+   "adcode": "410800",
+   "prov": "河南",
+   "dv": "焦作市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "濮阳": {
+   "adcode": "410900",
+   "prov": "河南",
+   "dv": "濮阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "许昌": {
+   "adcode": "411000",
+   "prov": "河南",
+   "dv": "许昌市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "漯河": {
+   "adcode": "411100",
+   "prov": "河南",
+   "dv": "漯河市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "三门峡": {
+   "adcode": "411200",
+   "prov": "河南",
+   "dv": "三门峡市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "南阳": {
+   "adcode": "411300",
+   "prov": "河南",
+   "dv": "南阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "商丘": {
+   "adcode": "411400",
+   "prov": "河南",
+   "dv": "商丘市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "信阳": {
+   "adcode": "411500",
+   "prov": "河南",
+   "dv": "信阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "周口": {
+   "adcode": "411600",
+   "prov": "河南",
+   "dv": "周口市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "驻马店": {
+   "adcode": "411700",
+   "prov": "河南",
+   "dv": "驻马店市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "武汉": {
+   "adcode": "420100",
+   "prov": "湖北",
+   "dv": "武汉市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "黄石": {
+   "adcode": "420200",
+   "prov": "湖北",
+   "dv": "黄石市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "十堰": {
+   "adcode": "420300",
+   "prov": "湖北",
+   "dv": "十堰市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宜昌": {
+   "adcode": "420500",
+   "prov": "湖北",
+   "dv": "宜昌市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "襄阳": {
+   "adcode": "420600",
+   "prov": "湖北",
+   "dv": "襄阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "鄂州": {
+   "adcode": "420700",
+   "prov": "湖北",
+   "dv": "鄂州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "荆门": {
+   "adcode": "420800",
+   "prov": "湖北",
+   "dv": "荆门市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "孝感": {
+   "adcode": "420900",
+   "prov": "湖北",
+   "dv": "孝感市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "荆州": {
+   "adcode": "421000",
+   "prov": "湖北",
+   "dv": "荆州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "黄冈": {
+   "adcode": "421100",
+   "prov": "湖北",
+   "dv": "黄冈市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "咸宁": {
+   "adcode": "421200",
+   "prov": "湖北",
+   "dv": "咸宁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "随州": {
+   "adcode": "421300",
+   "prov": "湖北",
+   "dv": "随州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "恩施州": {
+   "adcode": "422800",
+   "prov": "湖北",
+   "dv": "恩施土家族苗族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "长沙": {
+   "adcode": "430100",
+   "prov": "湖南",
+   "dv": "长沙市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "株洲": {
+   "adcode": "430200",
+   "prov": "湖南",
+   "dv": "株洲市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "湘潭": {
+   "adcode": "430300",
+   "prov": "湖南",
+   "dv": "湘潭市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "衡阳": {
+   "adcode": "430400",
+   "prov": "湖南",
+   "dv": "衡阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "邵阳": {
+   "adcode": "430500",
+   "prov": "湖南",
+   "dv": "邵阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "岳阳": {
+   "adcode": "430600",
+   "prov": "湖南",
+   "dv": "岳阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "常德": {
+   "adcode": "430700",
+   "prov": "湖南",
+   "dv": "常德市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "张家界": {
+   "adcode": "430800",
+   "prov": "湖南",
+   "dv": "张家界市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "益阳": {
+   "adcode": "430900",
+   "prov": "湖南",
+   "dv": "益阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "郴州": {
+   "adcode": "431000",
+   "prov": "湖南",
+   "dv": "郴州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "永州": {
+   "adcode": "431100",
+   "prov": "湖南",
+   "dv": "永州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "怀化": {
+   "adcode": "431200",
+   "prov": "湖南",
+   "dv": "怀化市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "娄底": {
+   "adcode": "431300",
+   "prov": "湖南",
+   "dv": "娄底市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "湘西州": {
+   "adcode": "433100",
+   "prov": "湖南",
+   "dv": "湘西土家族苗族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "广州": {
+   "adcode": "440100",
+   "prov": "广东",
+   "dv": "广州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "韶关": {
+   "adcode": "440200",
+   "prov": "广东",
+   "dv": "韶关市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "深圳": {
+   "adcode": "440300",
+   "prov": "广东",
+   "dv": "深圳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "珠海": {
+   "adcode": "440400",
+   "prov": "广东",
+   "dv": "珠海市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "汕头": {
+   "adcode": "440500",
+   "prov": "广东",
+   "dv": "汕头市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "佛山": {
+   "adcode": "440600",
+   "prov": "广东",
+   "dv": "佛山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "江门": {
+   "adcode": "440700",
+   "prov": "广东",
+   "dv": "江门市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "湛江": {
+   "adcode": "440800",
+   "prov": "广东",
+   "dv": "湛江市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "茂名": {
+   "adcode": "440900",
+   "prov": "广东",
+   "dv": "茂名市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "肇庆": {
+   "adcode": "441200",
+   "prov": "广东",
+   "dv": "肇庆市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "惠州": {
+   "adcode": "441300",
+   "prov": "广东",
+   "dv": "惠州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "梅州": {
+   "adcode": "441400",
+   "prov": "广东",
+   "dv": "梅州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "汕尾": {
+   "adcode": "441500",
+   "prov": "广东",
+   "dv": "汕尾市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "河源": {
+   "adcode": "441600",
+   "prov": "广东",
+   "dv": "河源市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "阳江": {
+   "adcode": "441700",
+   "prov": "广东",
+   "dv": "阳江市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "清远": {
+   "adcode": "441800",
+   "prov": "广东",
+   "dv": "清远市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "东莞": {
+   "adcode": "441900",
+   "prov": "广东",
+   "dv": "东莞市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "中山": {
+   "adcode": "442000",
+   "prov": "广东",
+   "dv": "中山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "潮州": {
+   "adcode": "445100",
+   "prov": "广东",
+   "dv": "潮州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "揭阳": {
+   "adcode": "445200",
+   "prov": "广东",
+   "dv": "揭阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "云浮": {
+   "adcode": "445300",
+   "prov": "广东",
+   "dv": "云浮市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "南宁": {
+   "adcode": "450100",
+   "prov": "广西",
+   "dv": "南宁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "柳州": {
+   "adcode": "450200",
+   "prov": "广西",
+   "dv": "柳州市",
+   "q3": {
+    "gdp_yi": 2419.9,
+    "growth_pct": 5.9,
+    "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28303259.shtml",
+    "published": "2026-10-28",
+    "note": "市级生产总值统一核算结果，1-9月累计"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "桂林": {
+   "adcode": "450300",
+   "prov": "广西",
+   "dv": "桂林市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "梧州": {
+   "adcode": "450400",
+   "prov": "广西",
+   "dv": "梧州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "北海": {
+   "adcode": "450500",
+   "prov": "广西",
+   "dv": "北海市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "防城港": {
+   "adcode": "450600",
+   "prov": "广西",
+   "dv": "防城港市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "钦州": {
+   "adcode": "450700",
+   "prov": "广西",
+   "dv": "钦州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "贵港": {
+   "adcode": "450800",
+   "prov": "广西",
+   "dv": "贵港市",
+   "q3": {
+    "gdp_yi": 1192.13,
+    "growth_pct": 1.4,
+    "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283257.shtml",
+    "published": "2026-10-28",
+    "note": "市级生产总值统一核算结果，1-9月累计"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "玉林": {
+   "adcode": "450900",
+   "prov": "广西",
+   "dv": "玉林市",
+   "q3": {
+    "gdp_yi": 1833.2,
+    "growth_pct": 3.3,
+    "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28321356.shtml",
+    "published": "2026-10-27",
+    "note": "市级生产总值统一核算结果，1-9月累计"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "百色": {
+   "adcode": "451000",
+   "prov": "广西",
+   "dv": "百色市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "贺州": {
+   "adcode": "451100",
+   "prov": "广西",
+   "dv": "贺州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "河池": {
+   "adcode": "451200",
+   "prov": "广西",
+   "dv": "河池市",
+   "q3": {
+    "gdp_yi": 1076.78,
+    "growth_pct": 3.1,
+    "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283377.shtml",
+    "published": "2026-10-26",
+    "note": "市级生产总值统一核算结果，1-9月累计"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "来宾": {
+   "adcode": "451300",
+   "prov": "广西",
+   "dv": "来宾市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "崇左": {
+   "adcode": "451400",
+   "prov": "广西",
+   "dv": "崇左市",
+   "q3": {
+    "gdp_yi": 994.13,
+    "growth_pct": 0.4,
+    "src": "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283200.shtml",
+    "published": "2026-10-26",
+    "note": "市级生产总值统一核算结果，1-9月累计"
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "海口": {
+   "adcode": "460100",
+   "prov": "海南",
+   "dv": "海口市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "三亚": {
+   "adcode": "460200",
+   "prov": "海南",
+   "dv": "三亚市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "儋州": {
+   "adcode": "460400",
+   "prov": "海南",
+   "dv": "儋州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "重庆": {
+   "adcode": "500000",
+   "prov": "重庆",
+   "dv": "重庆市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "成都": {
+   "adcode": "510100",
+   "prov": "四川",
+   "dv": "成都市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "自贡": {
+   "adcode": "510300",
+   "prov": "四川",
+   "dv": "自贡市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "攀枝花": {
+   "adcode": "510400",
+   "prov": "四川",
+   "dv": "攀枝花市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "泸州": {
+   "adcode": "510500",
+   "prov": "四川",
+   "dv": "泸州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "德阳": {
+   "adcode": "510600",
+   "prov": "四川",
+   "dv": "德阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "绵阳": {
+   "adcode": "510700",
+   "prov": "四川",
+   "dv": "绵阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "广元": {
+   "adcode": "510800",
+   "prov": "四川",
+   "dv": "广元市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "遂宁": {
+   "adcode": "510900",
+   "prov": "四川",
+   "dv": "遂宁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "内江": {
+   "adcode": "511000",
+   "prov": "四川",
+   "dv": "内江市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "乐山": {
+   "adcode": "511100",
+   "prov": "四川",
+   "dv": "乐山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "南充": {
+   "adcode": "511300",
+   "prov": "四川",
+   "dv": "南充市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "眉山": {
+   "adcode": "511400",
+   "prov": "四川",
+   "dv": "眉山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宜宾": {
+   "adcode": "511500",
+   "prov": "四川",
+   "dv": "宜宾市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "广安": {
+   "adcode": "511600",
+   "prov": "四川",
+   "dv": "广安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "达州": {
+   "adcode": "511700",
+   "prov": "四川",
+   "dv": "达州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "雅安": {
+   "adcode": "511800",
+   "prov": "四川",
+   "dv": "雅安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "巴中": {
+   "adcode": "511900",
+   "prov": "四川",
+   "dv": "巴中市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "资阳": {
+   "adcode": "512000",
+   "prov": "四川",
+   "dv": "资阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "阿坝州": {
+   "adcode": "513200",
+   "prov": "四川",
+   "dv": "阿坝藏族羌族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "甘孜州": {
+   "adcode": "513300",
+   "prov": "四川",
+   "dv": "甘孜藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "凉山州": {
+   "adcode": "513400",
+   "prov": "四川",
+   "dv": "凉山彝族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "贵阳": {
+   "adcode": "520100",
+   "prov": "贵州",
+   "dv": "贵阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "六盘水": {
+   "adcode": "520200",
+   "prov": "贵州",
+   "dv": "六盘水市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "遵义": {
+   "adcode": "520300",
+   "prov": "贵州",
+   "dv": "遵义市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "安顺": {
+   "adcode": "520400",
+   "prov": "贵州",
+   "dv": "安顺市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "毕节": {
+   "adcode": "520500",
+   "prov": "贵州",
+   "dv": "毕节市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "铜仁": {
+   "adcode": "520600",
+   "prov": "贵州",
+   "dv": "铜仁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "黔西南州": {
+   "adcode": "522300",
+   "prov": "贵州",
+   "dv": "黔西南布依族苗族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "黔东南州": {
+   "adcode": "522600",
+   "prov": "贵州",
+   "dv": "黔东南苗族侗族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "黔南州": {
+   "adcode": "522700",
+   "prov": "贵州",
+   "dv": "黔南布依族苗族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "昆明": {
+   "adcode": "530100",
+   "prov": "云南",
+   "dv": "昆明市",
+   "q3": {
+    "gdp_yi": 6750.4989,
+    "growth_pct": 2.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 4517.9381,
+    "growth_pct": 2.6,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 2235.3593,
+    "growth_pct": 3.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "曲靖": {
+   "adcode": "530300",
+   "prov": "云南",
+   "dv": "曲靖市",
+   "q3": {
+    "gdp_yi": 2679.3418,
+    "growth_pct": 2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 1713.1327,
+    "growth_pct": 1.6,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 794.2617,
+    "growth_pct": 1,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "玉溪": {
+   "adcode": "530400",
+   "prov": "云南",
+   "dv": "玉溪市",
+   "q3": {
+    "gdp_yi": 2126.7071,
+    "growth_pct": 3.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 1431.8468,
+    "growth_pct": 3.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 659.652,
+    "growth_pct": 3.7,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "保山": {
+   "adcode": "530500",
+   "prov": "云南",
+   "dv": "保山市",
+   "q3": {
+    "gdp_yi": 929.4479,
+    "growth_pct": 1.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 639.5172,
+    "growth_pct": 3.1,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 280.435,
+    "growth_pct": 2.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "昭通": {
+   "adcode": "530600",
+   "prov": "云南",
+   "dv": "昭通市",
+   "q3": {
+    "gdp_yi": 1571.3903,
+    "growth_pct": 3.1,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 1018.3834,
+    "growth_pct": 4,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 488.9996,
+    "growth_pct": 4.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "丽江": {
+   "adcode": "530700",
+   "prov": "云南",
+   "dv": "丽江市",
+   "q3": {
+    "gdp_yi": 519.6185,
+    "growth_pct": -1.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 357.0214,
+    "growth_pct": 0.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 176.77,
+    "growth_pct": 2.7,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "普洱": {
+   "adcode": "530800",
+   "prov": "云南",
+   "dv": "普洱市",
+   "q3": {
+    "gdp_yi": 953.2464,
+    "growth_pct": 4.1,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 594.8477,
+    "growth_pct": 4.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 267.943,
+    "growth_pct": 5.4,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "临沧": {
+   "adcode": "530900",
+   "prov": "云南",
+   "dv": "临沧市",
+   "q3": {
+    "gdp_yi": 761.2669,
+    "growth_pct": -2.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 494.5113,
+    "growth_pct": -1.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 224.8481,
+    "growth_pct": 0.1,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "红河州": {
+   "adcode": "532500",
+   "prov": "云南",
+   "dv": "红河哈尼族彝族自治州",
+   "q3": {
+    "gdp_yi": 2355.5788,
+    "growth_pct": 2.3,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 1582.3895,
+    "growth_pct": 3.7,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 758.6858,
+    "growth_pct": 4,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "文山州": {
+   "adcode": "532600",
+   "prov": "云南",
+   "dv": "文山壮族苗族自治州",
+   "q3": {
+    "gdp_yi": 1180.9737,
+    "growth_pct": 3.3,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 797.0891,
+    "growth_pct": 3.7,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 375.6612,
+    "growth_pct": 5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "西双版纳州": {
+   "adcode": "532800",
+   "prov": "云南",
+   "dv": "西双版纳傣族自治州",
+   "q3": {
+    "gdp_yi": 673.6436,
+    "growth_pct": 2.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 450.8809,
+    "growth_pct": 3.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 204.199996,
+    "growth_pct": 3.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "大理州": {
+   "adcode": "532900",
+   "prov": "云南",
+   "dv": "大理白族自治州",
+   "q3": {
+    "gdp_yi": 1541.9764,
+    "growth_pct": 2.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 985.2878,
+    "growth_pct": 2.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 474.7314,
+    "growth_pct": 2.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "德宏州": {
+   "adcode": "533100",
+   "prov": "云南",
+   "dv": "德宏傣族景颇族自治州",
+   "q3": {
+    "gdp_yi": 501.6894,
+    "growth_pct": 5.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 359.6272,
+    "growth_pct": 5.6,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 177.0517,
+    "growth_pct": 5.3,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "怒江州": {
+   "adcode": "533300",
+   "prov": "云南",
+   "dv": "怒江傈僳族自治州",
+   "q3": {
+    "gdp_yi": 216.7552,
+    "growth_pct": 2.6,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 138.3095,
+    "growth_pct": 2.6,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 68.4197,
+    "growth_pct": 5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "迪庆州": {
+   "adcode": "533400",
+   "prov": "云南",
+   "dv": "迪庆藏族自治州",
+   "q3": {
+    "gdp_yi": 245.7241,
+    "growth_pct": 0.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 168.7613,
+    "growth_pct": 0.1,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 87.3339,
+    "growth_pct": 1.3,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  },
+  "拉萨": {
+   "adcode": "540100",
+   "prov": "西藏",
+   "dv": "拉萨市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "日喀则": {
+   "adcode": "540200",
+   "prov": "西藏",
+   "dv": "日喀则市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "昌都": {
+   "adcode": "540300",
+   "prov": "西藏",
+   "dv": "昌都市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "林芝": {
+   "adcode": "540400",
+   "prov": "西藏",
+   "dv": "林芝市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "山南": {
+   "adcode": "540500",
+   "prov": "西藏",
+   "dv": "山南市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "那曲": {
+   "adcode": "540600",
+   "prov": "西藏",
+   "dv": "那曲市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "西安": {
+   "adcode": "610100",
+   "prov": "陕西",
+   "dv": "西安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "铜川": {
+   "adcode": "610200",
+   "prov": "陕西",
+   "dv": "铜川市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "宝鸡": {
+   "adcode": "610300",
+   "prov": "陕西",
+   "dv": "宝鸡市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "咸阳": {
+   "adcode": "610400",
+   "prov": "陕西",
+   "dv": "咸阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "渭南": {
+   "adcode": "610500",
+   "prov": "陕西",
+   "dv": "渭南市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "延安": {
+   "adcode": "610600",
+   "prov": "陕西",
+   "dv": "延安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "汉中": {
+   "adcode": "610700",
+   "prov": "陕西",
+   "dv": "汉中市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "榆林": {
+   "adcode": "610800",
+   "prov": "陕西",
+   "dv": "榆林市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "安康": {
+   "adcode": "610900",
+   "prov": "陕西",
+   "dv": "安康市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "商洛": {
+   "adcode": "611000",
+   "prov": "陕西",
+   "dv": "商洛市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "兰州": {
+   "adcode": "620100",
+   "prov": "甘肃",
+   "dv": "兰州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "嘉峪关": {
+   "adcode": "620200",
+   "prov": "甘肃",
+   "dv": "嘉峪关市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "金昌": {
+   "adcode": "620300",
+   "prov": "甘肃",
+   "dv": "金昌市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "白银": {
+   "adcode": "620400",
+   "prov": "甘肃",
+   "dv": "白银市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "天水": {
+   "adcode": "620500",
+   "prov": "甘肃",
+   "dv": "天水市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "武威": {
+   "adcode": "620600",
+   "prov": "甘肃",
+   "dv": "武威市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "张掖": {
+   "adcode": "620700",
+   "prov": "甘肃",
+   "dv": "张掖市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "平凉": {
+   "adcode": "620800",
+   "prov": "甘肃",
+   "dv": "平凉市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "酒泉": {
+   "adcode": "620900",
+   "prov": "甘肃",
+   "dv": "酒泉市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "庆阳": {
+   "adcode": "621000",
+   "prov": "甘肃",
+   "dv": "庆阳市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "定西": {
+   "adcode": "621100",
+   "prov": "甘肃",
+   "dv": "定西市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "陇南": {
+   "adcode": "621200",
+   "prov": "甘肃",
+   "dv": "陇南市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "临夏州": {
+   "adcode": "622900",
+   "prov": "甘肃",
+   "dv": "临夏回族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "甘南州": {
+   "adcode": "623000",
+   "prov": "甘肃",
+   "dv": "甘南藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "西宁": {
+   "adcode": "630100",
+   "prov": "青海",
+   "dv": "西宁市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "海东": {
+   "adcode": "630200",
+   "prov": "青海",
+   "dv": "海东市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "海北州": {
+   "adcode": "632200",
+   "prov": "青海",
+   "dv": "海北藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "黄南州": {
+   "adcode": "632300",
+   "prov": "青海",
+   "dv": "黄南藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "海南州": {
+   "adcode": "632500",
+   "prov": "青海",
+   "dv": "海南藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "果洛州": {
+   "adcode": "632600",
+   "prov": "青海",
+   "dv": "果洛藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "玉树州": {
+   "adcode": "632700",
+   "prov": "青海",
+   "dv": "玉树藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "海西州": {
+   "adcode": "632800",
+   "prov": "青海",
+   "dv": "海西蒙古族藏族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "银川": {
+   "adcode": "640100",
+   "prov": "宁夏",
+   "dv": "银川市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "石嘴山": {
+   "adcode": "640200",
+   "prov": "宁夏",
+   "dv": "石嘴山市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "吴忠": {
+   "adcode": "640300",
+   "prov": "宁夏",
+   "dv": "吴忠市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "固原": {
+   "adcode": "640400",
+   "prov": "宁夏",
+   "dv": "固原市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "中卫": {
+   "adcode": "640500",
+   "prov": "宁夏",
+   "dv": "中卫市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "乌鲁木齐": {
+   "adcode": "650100",
+   "prov": "新疆",
+   "dv": "乌鲁木齐市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "克拉玛依": {
+   "adcode": "650200",
+   "prov": "新疆",
+   "dv": "克拉玛依市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "吐鲁番": {
+   "adcode": "650400",
+   "prov": "新疆",
+   "dv": "吐鲁番市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "哈密": {
+   "adcode": "650500",
+   "prov": "新疆",
+   "dv": "哈密市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "昌吉州": {
+   "adcode": "652300",
+   "prov": "新疆",
+   "dv": "昌吉回族自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "博尔塔拉州": {
+   "adcode": "652700",
+   "prov": "新疆",
+   "dv": "博尔塔拉蒙古自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "巴音郭楞州": {
+   "adcode": "652800",
+   "prov": "新疆",
+   "dv": "巴音郭楞蒙古自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "阿克苏地区": {
+   "adcode": "652900",
+   "prov": "新疆",
+   "dv": "阿克苏地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "克孜勒苏州": {
+   "adcode": "653000",
+   "prov": "新疆",
+   "dv": "克孜勒苏柯尔克孜自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "喀什地区": {
+   "adcode": "653100",
+   "prov": "新疆",
+   "dv": "喀什地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "和田地区": {
+   "adcode": "653200",
+   "prov": "新疆",
+   "dv": "和田地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "伊犁州": {
+   "adcode": "654000",
+   "prov": "新疆",
+   "dv": "伊犁哈萨克自治州",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "塔城地区": {
+   "adcode": "654200",
+   "prov": "新疆",
+   "dv": "塔城地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "阿勒泰地区": {
+   "adcode": "654300",
+   "prov": "新疆",
+   "dv": "阿勒泰地区",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "h1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "q1": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_collected"
+  },
+  "楚雄州": {
+   "adcode": "532300",
+   "prov": "云南",
+   "dv": "楚雄彝族自治州",
+   "q3": {
+    "gdp_yi": 1529.2022,
+    "growth_pct": 1.1,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx",
+    "published": "2026-11-10",
+    "note": "统计月报\"分州市地区生产总值\"1-9月累计，现价；增速为不变价同比"
+   },
+   "h1": {
+    "gdp_yi": 978.2566,
+    "growth_pct": -2.5,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/P020260804585663155362.xlsx",
+    "published": "2026-08-04",
+    "note": "统计月报\"分州市地区生产总值\"1-6月累计，现价；增速为不变价同比"
+   },
+   "q1": {
+    "gdp_yi": 484.7972,
+    "growth_pct": 0.2,
+    "src": "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202604/P020260622452673552337.xlsx",
+    "published": "2026-04-29",
+    "note": "统计月报\"分州市地区生产总值\"1-3月累计，现价；增速为不变价同比"
+   },
+   "status": "q3_ok"
+  }
+ }
+}

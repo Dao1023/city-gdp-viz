@@ -1,0 +1,615 @@
+[
+ {
+  "n": "北京",
+  "status": 200,
+  "len": 50195,
+  "err": "",
+  "hits": [
+   [
+    "月、季度数据发布计划",
+    "https://tjj.beijing.gov.cn/tjsj_31433/tjbmfbjh/yjdsj_31435/"
+   ],
+   [
+    "月、季度信息发布计划",
+    "https://tjj.beijing.gov.cn/tjsj_31433/tjbmfbjh/yjdxx/"
+   ],
+   [
+    "月/季度数据",
+    "https://tjj.beijing.gov.cn/tjsj_31433/yjdsj_31440/"
+   ],
+   [
+    "月、季度数据发布计划",
+    "https://tjj.beijing.gov.cn/tjsj_31433/tjbmfbjh/yjdsj_31435/"
+   ],
+   [
+    "月、季度信息发布计划",
+    "https://tjj.beijing.gov.cn/tjsj_31433/tjbmfbjh/yjdxx/"
+   ],
+   [
+    "月/季度数据",
+    "https://tjj.beijing.gov.cn/tjsj_31433/yjdsj_31440/"
+   ],
+   [
+    "月、季度数据",
+    "https://tjj.beijing.gov.cn/tjsj_31433/tjbmfbjh/yjdsj_31435/"
+   ],
+   [
+    "月、季度信息",
+    "https://tjj.beijing.gov.cn/tjsj_31433/tjbmfbjh/yjdxx/"
+   ],
+   [
+    "地区生产总值",
+    "https://tjj.beijing.gov.cn/tjsj_31433/yjdsj_31440/gdp_31750/"
+   ],
+   [
+    "前三季度京津冀经济总体平稳区域协作继续深化",
+    "https://tjj.beijing.gov.cn/tjsj_31433/sjjd_31444/202611/t20261126_4958782.html"
+   ],
+   [
+    "2026年1-9月规模以上中小微企业运行情况",
+    "https://tjj.beijing.gov.cn/tjsj_31433/sjjd_31444/202611/t20261117_4948844.html"
+   ]
+  ]
+ },
+ {
+  "n": "天津",
+  "status": 200,
+  "len": 74938,
+  "err": "",
+  "hits": [
+   [
+    "四季度",
+    "https://stats.tj.gov.cn/tjsj_52032/sjcx/tjtjyb/dqsczzjb/202602/t20260227_7251767.html"
+   ],
+   [
+    "三季度",
+    "https://stats.tj.gov.cn/tjsj_52032/sjcx/tjtjyb/dqsczzjb/202602/t20260227_7251763.html"
+   ],
+   [
+    "二季度",
+    "https://stats.tj.gov.cn/tjsj_52032/sjcx/tjtjyb/dqsczzjb/202602/t20260227_7251762.html"
+   ],
+   [
+    "一季度",
+    "https://stats.tj.gov.cn/tjsj_52032/sjcx/tjtjyb/dqsczzjb/202602/t20260226_7250520.html"
+   ],
+   [
+    "四季度",
+    "https://stats.tj.gov.cn/tjsj_52032/sjcx/tjtjyb/dqsczzjb/202502/t20250219_6861960.html"
+   ],
+   [
+    "三季度",
+    "https://stats.tj.gov.cn/tjsj_52032/sjcx/tjtjyb/dqsczzjb/202502/t20250219_6861958.html"
+   ],
+   [
+    "二季度",
+    "https://stats.tj.gov.cn/tjsj_52032/sjcx/tjtjyb/dqsczzjb/202502/t20250219_6861957.html"
+   ],
+   [
+    "一季度",
+    "https://stats.tj.gov.cn/tjsj_52032/sjcx/tjtjyb/dqsczzjb/202502/t20250219_6861956.html"
+   ]
+  ]
+ },
+ {
+  "n": "河北",
+  "status": 200,
+  "len": 12479,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "山西",
+  "status": 200,
+  "len": 49307,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "内蒙古",
+  "status": 200,
+  "len": 25037,
+  "err": "",
+  "hits": [
+   [
+    "统计月报",
+    "https://tj.nmg.gov.cn/tjyw/jpsj/"
+   ],
+   [
+    "统计月报",
+    "https://tj.nmg.gov.cn/tjyw/jpsj/"
+   ],
+   [
+    "前三季度全区经济稳中有进、向新向好",
+    "https://tj.nmg.gov.cn/tjyw/fbyjd_11654/202610/t20261022_2968103.html"
+   ]
+  ]
+ },
+ {
+  "n": "辽宁",
+  "status": 200,
+  "len": 60201,
+  "err": "",
+  "hits": [
+   [
+    "2026年1-9月份全省规模以上工业企业主要财务指标",
+    "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/ydsj/2026103014064591089/index.shtml"
+   ],
+   [
+    "2026年1-9月份全省主要经济指标",
+    "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/ydsj/2026102217043078389/index.shtml"
+   ],
+   [
+    "2026年1-9月份规模以上工业生产主要数据",
+    "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/ydsj/2026101916181074775/index.shtml"
+   ],
+   [
+    "2026年1-9月份全省规模以上工业主要能源产品产量",
+    "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/ydsj/2026102116122396659/index.shtml"
+   ],
+   [
+    "2026年1-9月份社会消费品零售总额主要数据",
+    "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/ydsj/2026102010533149131/index.shtml"
+   ],
+   [
+    "2026年1-9月份居民消费价格指数",
+    "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/ydsj/2026102213582776967/index.shtml"
+   ]
+  ]
+ },
+ {
+  "n": "吉林",
+  "status": 200,
+  "len": 23217,
+  "err": "",
+  "hits": [
+   [
+    "2026年前三季度吉林省地区生产...",
+    "https://tjj.jl.gov.cn/tjsj/qwfb/202610/t20261023_3681935.html"
+   ],
+   [
+    "2026年一季度全省经济平稳起步",
+    "https://tjj.jl.gov.cn/tjsj/qwfb/202604/t20260424_3626677.html"
+   ],
+   [
+    "2026年一季度吉林省地区生产总...",
+    "https://tjj.jl.gov.cn/tjsj/qwfb/202604/t20260424_3626670.html"
+   ],
+   [
+    "1-9月份通化市全社会用电量同比...",
+    "https://tjj.jl.gov.cn/tjsj/sstj/202612/t20261207_3692505.html"
+   ],
+   [
+    "1-9月份白山市限额以上社会消费...",
+    "https://tjj.jl.gov.cn/tjsj/sstj/202611/t20261123_3688298.html"
+   ],
+   [
+    "地区生产总值",
+    "https://tjj.jl.gov.cn/tjsj/jdsj/dqsczz/"
+   ]
+  ]
+ },
+ {
+  "n": "黑龙江",
+  "status": 200,
+  "len": 109066,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "上海",
+  "status": 404,
+  "len": 1029,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "江苏",
+  "status": 404,
+  "len": 548,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "浙江",
+  "status": 200,
+  "len": 5188,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "安徽",
+  "status": 404,
+  "len": 548,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "福建",
+  "status": 200,
+  "len": 61199,
+  "err": "",
+  "hits": [
+   [
+    "福建省2026年前三季度地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202610/t20261022_7239393.htm"
+   ],
+   [
+    "福建省2026年上半年地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202607/t20260722_7190778.htm"
+   ],
+   [
+    "福建省2026年一季度地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202604/t20260421_7129657.htm"
+   ],
+   [
+    "福建省2025年地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202601/t20260123_7084352.htm"
+   ],
+   [
+    "福建省2025年前三季度地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202510/t20251024_7024979.htm"
+   ],
+   [
+    "福建省2025年上半年地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202507/t20250721_6969174.htm"
+   ],
+   [
+    "福建省2025年一季度地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202504/t20250421_6902935.htm"
+   ],
+   [
+    "福建省2024年地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202501/t20250122_6706478.htm"
+   ],
+   [
+    "福建省2024年前三季度地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202410/t20241024_6553002.htm"
+   ],
+   [
+    "福建省2024年上半年地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202407/t20240722_6487040.htm"
+   ],
+   [
+    "福建省2024年一季度地区生产总值初步核算结果",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/202404/t20240419_6437270.htm"
+   ]
+  ]
+ },
+ {
+  "n": "江西",
+  "status": 200,
+  "len": 27575,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "山东",
+  "status": 200,
+  "len": 12419,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "河南",
+  "status": 200,
+  "len": 16009,
+  "err": "",
+  "hits": [
+   [
+    "2026年前三季度全省经济运行情况",
+    "http://tjj.henan.gov.cn/2026/10-21/3439171.html"
+   ],
+   [
+    "2026年前三季度全省GDP初步核算结果",
+    "http://tjj.henan.gov.cn/2026/10-21/3438981.html"
+   ],
+   [
+    "2026年1-9月份全省固定资产投资（不含农户）基本情况",
+    "http://tjj.henan.gov.cn/2026/10-19/3438438.html"
+   ],
+   [
+    "2026年1-9月份全省房地产市场基本情况",
+    "http://tjj.henan.gov.cn/2026/10-19/3438398.html"
+   ]
+  ]
+ },
+ {
+  "n": "湖北",
+  "status": 200,
+  "len": 71,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "湖南",
+  "status": 200,
+  "len": 66,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "广东",
+  "status": 200,
+  "len": 951,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "广西",
+  "status": 200,
+  "len": 35692,
+  "err": "",
+  "hits": [
+   [
+    "前三季度广西经济运行情况",
+    "http://tjj.gxzf.gov.cn/tjsj/xwfb/tjxx_sjfb/t28256877.shtml"
+   ],
+   [
+    "国家统计局：前三季度经济运行总体平稳高质量发展取得新成效",
+    "https://www.stats.gov.cn/sj/zxfbhjd/202610/t20261019_1965618.html"
+   ],
+   [
+    "国家统计局副局长就2026年前三季度国民经济运行情况答记者问",
+    "https://www.stats.gov.cn/sj/zxfbhjd/202610/t20261019_1965653.html"
+   ],
+   [
+    "前三季度广西经济运行情况",
+    "http://tjj.gxzf.gov.cn/tjsj/xwfb/tjxx_sjfb/t28256877.shtml"
+   ],
+   [
+    "柳州市2026年前三季度经济运行稳中向新向优向好",
+    "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28303259.shtml"
+   ],
+   [
+    "贵港市2026年前三季度经济运行情况",
+    "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283257.shtml"
+   ],
+   [
+    "玉林市2026年前三季度经济运行情况",
+    "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28321356.shtml"
+   ],
+   [
+    "河池市2026年前三季度经济运行情况",
+    "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283377.shtml"
+   ],
+   [
+    "崇左市2026年前三季度经济运行情况",
+    "http://tjj.gxzf.gov.cn/tjsj/jdfx/sx/t28283200.shtml"
+   ],
+   [
+    "2026年前三季度广西社会消费品零售总额（季度数）",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/qqjdsj/2026_qqjdsj/t28284669.shtml"
+   ],
+   [
+    "2026年前三季度广西农业经济",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/qqjdsj/2026_qqjdsj/t28284644.shtml"
+   ],
+   [
+    "2026年前三季度广西国民经济核算",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/qqjdsj/2026_qqjdsj/t28284621.shtml"
+   ],
+   [
+    "2026年上半年广西社会消费品零售总额（季度数）",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/qqjdsj/2026_qqjdsj/t27973239.shtml"
+   ],
+   [
+    "2026年1-9月广西分市工业用电量",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/gsydsj/2026_gsydsj/t28301726.shtml"
+   ],
+   [
+    "2026年1-9月广西分市规模以上工业企业能源消费及全社会用电量",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/gsydsj/2026_gsydsj/t28301724.shtml"
+   ],
+   [
+    "2026年1-9月广西分市分区域进出口总额",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/gsydsj/2026_gsydsj/t28301719.shtml"
+   ],
+   [
+    "2026年1-9月广西分市分区域商品房销售面积及销售额",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/gsydsj/2026_gsydsj/t28301717.shtml"
+   ],
+   [
+    "2026年1-9月广西分市分区域固定资产投资",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/gsydsj/2026_gsydsj/t28301709.shtml"
+   ],
+   [
+    "2026年前三季度广西分市分区域社会消费品零售总额（季度数）",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/gsjdsj/2026_gsjdsj/t28301735.shtml"
+   ],
+   [
+    "2026年前三季度广西分市分区域地区生产总值及三次产业增加值（季度数）",
+    "http://tjj.gxzf.gov.cn/tjsj/jdsj/gsjdsj/2026_gsjdsj/t28301732.shtml"
+   ]
+  ]
+ },
+ {
+  "n": "海南",
+  "status": 0,
+  "len": 0,
+  "err": "read ECONNRESET",
+  "hits": []
+ },
+ {
+  "n": "重庆",
+  "status": 200,
+  "len": 61221,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "四川",
+  "status": 404,
+  "len": 548,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "贵州",
+  "status": 200,
+  "len": 26367,
+  "err": "",
+  "hits": [
+   [
+    "统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/"
+   ],
+   [
+    "2026年10月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202611/t20261126_91143752.html"
+   ],
+   [
+    "2026年9月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202610/t20261029_91053797.html"
+   ],
+   [
+    "2026年8月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202609/t20260923_90935102.html"
+   ],
+   [
+    "2026年7月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202608/t20260824_90776032.html"
+   ],
+   [
+    "2026年6月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202607/t20260727_90662109.html"
+   ],
+   [
+    "2026年5月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202606/t20260629_90564845.html"
+   ],
+   [
+    "2026年4月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202606/t20260615_90523285.html"
+   ],
+   [
+    "2026年3月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202604/t20260427_90049108.html"
+   ],
+   [
+    "2026年2月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202603/t20260323_89899172.html"
+   ],
+   [
+    "2026年1月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202603/t20260304_89603456.html"
+   ],
+   [
+    "2025年12月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202601/t20260129_89354680.html"
+   ],
+   [
+    "2025年11月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202512/t20251224_89083931.html"
+   ],
+   [
+    "2025年10月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202511/t20251128_88995676.html"
+   ],
+   [
+    "2025年9月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202510/t20251031_88893516.html"
+   ],
+   [
+    "2025年8月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202509/t20250926_88654777.html"
+   ]
+  ]
+ },
+ {
+  "n": "云南",
+  "status": 200,
+  "len": 58430,
+  "err": "",
+  "hits": [
+   [
+    "前三季度全省经济运行总体平稳",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjfb/202611/t20261106_4381310.html"
+   ],
+   [
+    "1—9月规上服务业重点行业平稳增长",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd/202611/t20261126_4394226.html"
+   ],
+   [
+    "2026年前三季度全省农业经济运行平稳有序",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd/202611/t20261106_4381327.html"
+   ],
+   [
+    "前三季度全省工业生产总体平稳",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd/202611/t20261106_4381325.html"
+   ],
+   [
+    "2026年9月云南统计月报",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202611/P020261110521697458276.xlsx"
+   ],
+   [
+    "2026年8月云南统计月报",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202609/P020260929552774763351.xlsx"
+   ],
+   [
+    "2026年7月云南统计月报",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202609/t20260910_4296114.html"
+   ],
+   [
+    "2026年6月云南统计月报",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202608/t20260804_3301064.html"
+   ],
+   [
+    "2026年5月云南统计月报",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjjd_517/202607/P020260721552741742299.xlsx"
+   ]
+  ]
+ },
+ {
+  "n": "陕西",
+  "status": 200,
+  "len": 60451,
+  "err": "",
+  "hits": [
+   [
+    "前三季度全省规模以上文化企业运行情况",
+    "https://tjj.shaanxi.gov.cn/tjsj/tjxx/qs/202611/t20261110_3723344.html"
+   ],
+   [
+    "2026年1-9月全国主要经济指标",
+    "https://tjj.shaanxi.gov.cn/tjsj/jdsj/qg_439/202610/t20261028_3707601.html"
+   ],
+   [
+    "2026年1-9月交通运输邮电",
+    "https://tjj.shaanxi.gov.cn/tjsj/jdsj/qs_440/202612/t20261202_3734847.html"
+   ],
+   [
+    "各市",
+    "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjgb/gs/"
+   ]
+  ]
+ },
+ {
+  "n": "甘肃",
+  "status": 412,
+  "len": 6511,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "青海",
+  "status": 412,
+  "len": 2614,
+  "err": "",
+  "hits": []
+ },
+ {
+  "n": "宁夏",
+  "status": 0,
+  "len": 0,
+  "err": "getaddrinfo ENOTFOUND nxtj.gov.cn",
+  "hits": []
+ },
+ {
+  "n": "新疆",
+  "status": 403,
+  "len": 548,
+  "err": "",
+  "hits": []
+ }
+]

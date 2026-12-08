@@ -1,0 +1,167 @@
+[
+ {
+  "n": "四川",
+  "u": "https://tjj.sc.gov.cn/",
+  "cand": [
+   [
+    "javascript:void(0);",
+    "市州统计网站"
+   ],
+   [
+    "http://tjj.luzhou.gov.cn/",
+    "泸州市统计局"
+   ]
+  ]
+ },
+ {
+  "n": "河南",
+  "u": "https://tjj.henan.gov.cn/",
+  "cand": []
+ },
+ {
+  "n": "湖北",
+  "u": "http://tjj.hubei.gov.cn/",
+  "cand": []
+ },
+ {
+  "n": "山东",
+  "u": "http://tjj.shandong.gov.cn/",
+  "cand": []
+ },
+ {
+  "n": "广东",
+  "u": "http://stats.gd.gov.cn/",
+  "cand": []
+ },
+ {
+  "n": "江苏",
+  "u": "http://tj.jiangsu.gov.cn/",
+  "cand": [
+   [
+    "http://tj.xz.gov.cn/",
+    "徐州市统计局"
+   ],
+   [
+    "http://tjj.changzhou.gov.cn/",
+    "常州市统计局"
+   ],
+   [
+    "http://tjj.suzhou.gov.cn/",
+    "苏州市统计局"
+   ],
+   [
+    "http://tjj.yangzhou.gov.cn/",
+    "扬州市统计局"
+   ],
+   [
+    "http://tjj.taizhou.gov.cn/",
+    "泰州市统计局"
+   ]
+  ]
+ },
+ {
+  "n": "浙江",
+  "u": "https://tjj.zj.gov.cn/",
+  "cand": [
+   [
+    "https://tjj.zj.gov.cn/col/col1525699/index.html",
+    "各市信用公示链接"
+   ]
+  ]
+ },
+ {
+  "n": "安徽",
+  "u": "https://tjj.ah.gov.cn/",
+  "cand": [
+   [
+    "javascript:void(0)",
+    "省内各市统计局"
+   ]
+  ]
+ },
+ {
+  "n": "湖南",
+  "u": "http://tjj.hunan.gov.cn/",
+  "cand": []
+ },
+ {
+  "n": "河北",
+  "u": "https://tjj.hebei.gov.cn/",
+  "cand": [
+   [
+    "https://tj.cangzhou.gov.cn/",
+    "沧州市统计局"
+   ],
+   [
+    "javascript:;",
+    "各市（区）统计局网站"
+   ]
+  ]
+ },
+ {
+  "n": "江西",
+  "u": "http://tjj.jiangxi.gov.cn/",
+  "cand": []
+ },
+ {
+  "n": "陕西",
+  "u": "https://tjj.shaanxi.gov.cn/",
+  "cand": []
+ },
+ {
+  "n": "福建",
+  "u": "https://tjj.fujian.gov.cn/",
+  "cand": [
+   [
+    "https://tjj.fujian.gov.cn/tjgg/sjjs/",
+    "设区市统计局"
+   ],
+   [
+    "https://tjj.fujian.gov.cn/xwdt/sxdt/",
+    "市县动态"
+   ],
+   [
+    "http://tjj.fuzhou.gov.cn/",
+    "福州市统计局"
+   ],
+   [
+    "http://tjj.zhangzhou.gov.cn/",
+    "漳州市统计局"
+   ],
+   [
+    "http://tjj.quanzhou.gov.cn/",
+    "泉州市统计局"
+   ]
+  ]
+ },
+ {
+  "n": "辽宁",
+  "u": "https://tjj.ln.gov.cn/",
+  "cand": [
+   [
+    "http://tjj.jz.gov.cn/",
+    "锦州市统计局"
+   ]
+  ]
+ },
+ {
+  "n": "山西",
+  "u": "https://tjj.shanxi.gov.cn/",
+  "cand": []
+ },
+ {
+  "n": "内蒙古",
+  "u": "https://tj.nmg.gov.cn/",
+  "cand": [
+   [
+    "javascript:;",
+    "各盟市统计局"
+   ]
+  ]
+ },
+ {
+  "n": "贵州",
+  "u": "http://stjj.guizhou.gov.cn/",
+  "cand": []
+ }
+]

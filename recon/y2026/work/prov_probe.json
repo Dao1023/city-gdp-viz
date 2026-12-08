@@ -1,0 +1,882 @@
+[
+ {
+  "name": "北京",
+  "u": "https://tjj.beijing.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 110434,
+  "links": [
+   [
+    "统计数据",
+    "https://tjj.beijing.gov.cn/tjsj_31433/"
+   ],
+   [
+    "月、季度数据发布计划",
+    "https://tjj.beijing.gov.cn/tjsj_31433/tjbmfbjh/yjdsj_31435/"
+   ],
+   [
+    "统计数据",
+    "javascript:;"
+   ],
+   [
+    "统计数据",
+    "https://tjj.beijing.gov.cn/tjsj_31433/"
+   ],
+   [
+    "月、季度数据发布计划",
+    "https://tjj.beijing.gov.cn/tjsj_31433/tjbmfbjh/yjdsj_31435/"
+   ],
+   [
+    "2026年1-10月北京规模以上服务业企业运行情",
+    "https://tjj.beijing.gov.cn/zxfbu/202611/t20261130_4960907.html"
+   ],
+   [
+    "2026年1-10月北京消费市场运行情况",
+    "https://tjj.beijing.gov.cn/zxfbu/202611/t20261117_4949018.html"
+   ],
+   [
+    "2026年1-9月规模以上中小微企业运行情况",
+    "https://tjj.beijing.gov.cn/zxfbu/202611/t20261117_4948844.html"
+   ],
+   [
+    "2026年1-10月北京市房地产市场运行情况",
+    "https://tjj.beijing.gov.cn/zxfbu/202611/t20261117_4948839.html"
+   ],
+   [
+    "2026年1-10月北京市固定资产投资运行情况",
+    "https://tjj.beijing.gov.cn/zxfbu/202611/t20261117_4948829.html"
+   ],
+   [
+    "统计数据",
+    "https://tjj.beijing.gov.cn/tjsj_31433/"
+   ],
+   [
+    "统计数据",
+    "javascript:;"
+   ]
+  ]
+ },
+ {
+  "name": "天津",
+  "u": "https://stats.tj.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 250814,
+  "links": [
+   [
+    "统计数据",
+    "https://stats.tj.gov.cn/tjsj_52032/"
+   ],
+   [
+    "【贸易外经处解读】2026年1—10月份全市消费",
+    "https://stats.tj.gov.cn/sy_51953/jjxx/202611/t20261120_7659615.html"
+   ],
+   [
+    "统计数据",
+    "https://stats.tj.gov.cn/tjsj_52032/"
+   ]
+  ]
+ },
+ {
+  "name": "河北",
+  "u": "https://tjj.hebei.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 41203,
+  "links": [
+   [
+    "2026年上半年河北经济运行情况新闻发布会召开",
+    "https://tjj.hebei.gov.cn/hbstjj/xw/tjxw/tjgz/101783041393708.html"
+   ],
+   [
+    "2026年上半年河北经济运行情况新闻发布会召开",
+    "https://tjj.hebei.gov.cn/hbstjj/xw/tjxw/tjgz/101783041393708.html"
+   ],
+   [
+    "周国华一级巡视员、彭青伟二级巡视员在2026年上",
+    "https://tjj.hebei.gov.cn/hbstjj/sj/fbh/101783041393723.html"
+   ],
+   [
+    "徐付军局长、周国华一级巡视员、彭青伟二级巡视员在",
+    "https://tjj.hebei.gov.cn/hbstjj/sj/fbh/101767073137061.html"
+   ],
+   [
+    "统计数据查询",
+    "https://tjj.hebei.gov.cn/hbstjj/sj/sjcx"
+   ]
+  ]
+ },
+ {
+  "name": "山西",
+  "u": "https://tjj.shanxi.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 87384,
+  "links": [
+   [
+    "统计数据",
+    "https://tjj.shanxi.gov.cn/tjsj/"
+   ],
+   [
+    "省统计局综合处解读2026年1-10月份全省经济",
+    "https://tjj.shanxi.gov.cn/tjsj/sjjd/202611/t20261120_10264194.shtml"
+   ],
+   [
+    "省统计局综合处解读2026年前三季度全省经济运行",
+    "https://tjj.shanxi.gov.cn/tjsj/sjjd/202610/t20261023_10243173.shtml"
+   ],
+   [
+    "省统计局工交处解读2026年前三季度全省规模以上",
+    "https://tjj.shanxi.gov.cn/tjsj/sjjd/202610/t20261023_10243091.shtml"
+   ],
+   [
+    "省统计局投资处解读2026年前三季度投资运行情况",
+    "https://tjj.shanxi.gov.cn/tjsj/sjjd/202610/t20261022_10241591.shtml"
+   ],
+   [
+    "省统计局贸易处解读2026年前三季度山西消费市场",
+    "https://tjj.shanxi.gov.cn/tjsj/sjjd/202610/t20261023_10243103.shtml"
+   ],
+   [
+    "省统计局服务业处解读前三季度服务业运行情况",
+    "https://tjj.shanxi.gov.cn/tjsj/sjjd/202610/t20261022_10241612.shtml"
+   ],
+   [
+    "省统计局综合处解读2026年1-8月份全省经济运",
+    "https://tjj.shanxi.gov.cn/tjsj/sjjd/202609/t20260918_10223021.shtml"
+   ],
+   [
+    "省统计局综合处解读2026年1-7月份全省经济运",
+    "https://tjj.shanxi.gov.cn/tjsj/sjjd/202608/t20260820_10203629.shtml"
+   ],
+   [
+    "月度数据",
+    "http://tjj.shanxi.gov.cn/sxsj-show/month/month"
+   ],
+   [
+    "进度数据",
+    "https://tjj.shanxi.gov.cn/tjsj/jdsj/"
+   ]
+  ]
+ },
+ {
+  "name": "内蒙古",
+  "u": "https://tj.nmg.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 45327,
+  "links": [
+   [
+    "统计数据",
+    "https://tj.nmg.gov.cn/tjyw/"
+   ],
+   [
+    "统计数据",
+    "https://tj.nmg.gov.cn/tjyw/"
+   ],
+   [
+    "数据发布与解读",
+    "https://tj.nmg.gov.cn/tjyw/fbyjd_11654/"
+   ]
+  ]
+ },
+ {
+  "name": "辽宁",
+  "u": "https://tjj.ln.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 64234,
+  "links": [
+   [
+    "统计数据",
+    "https://tjj.ln.gov.cn/tjj/tjsj/index.shtml"
+   ],
+   [
+    "数据发布",
+    "https://tjj.ln.gov.cn/tjj/tjsj/index.shtml"
+   ],
+   [
+    "数据发布",
+    "https://tjj.ln.gov.cn/tjj/tjsj/index.shtml"
+   ],
+   [
+    "月度数据",
+    "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/ydsj/index.shtml"
+   ],
+   [
+    "统计数据",
+    "https://tjj.ln.gov.cn/tjj/tjsj/index.shtml"
+   ],
+   [
+    "月度数据",
+    "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/ydsj/index.shtml"
+   ]
+  ]
+ },
+ {
+  "name": "吉林",
+  "u": "http://tjj.jl.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 42804,
+  "links": [
+   [
+    "统计数据",
+    "https://tjj.jl.gov.cn/tjsj/"
+   ]
+  ]
+ },
+ {
+  "name": "黑龙江",
+  "u": "https://tjj.hlj.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 98448,
+  "links": [
+   [
+    "统计信息",
+    "https://tjj.hlj.gov.cn/tjj/c106777/common_zfxxgk.shtml?tab=tjxx"
+   ],
+   [
+    "月度数据",
+    "https://tjj.hlj.gov.cn/tjj/c106783/common_zfxxgk.shtml"
+   ],
+   [
+    "2026年1-10月月度数据",
+    "https://tjj.hlj.gov.cn/tjj/c106783/202611/c00_31998898.shtml"
+   ],
+   [
+    "2026年1-9月月度数据",
+    "https://tjj.hlj.gov.cn/tjj/c106783/202610/c00_31988731.shtml"
+   ],
+   [
+    "2026年1-8月月度数据",
+    "https://tjj.hlj.gov.cn/tjj/c106783/202609/c00_31980627.shtml"
+   ],
+   [
+    "2026年1-7月月度数据",
+    "https://tjj.hlj.gov.cn/tjj/c106783/202608/c00_31970669.shtml"
+   ],
+   [
+    "2026年1-6月月度数据",
+    "https://tjj.hlj.gov.cn/tjj/c106783/202608/c00_31964029.shtml"
+   ],
+   [
+    "2026年1-5月月度数据",
+    "https://tjj.hlj.gov.cn/tjj/c106783/202607/c00_31955866.shtml"
+   ],
+   [
+    "2026年1-4月月度数据",
+    "https://tjj.hlj.gov.cn/tjj/c106783/202605/c00_31944260.shtml"
+   ]
+  ]
+ },
+ {
+  "name": "上海",
+  "u": "https://tjj.sh.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 44556,
+  "links": [
+   [
+    "2026年前三季度上海市国民经济运行情况",
+    "https://tjj.sh.gov.cn/tjxw/20261021/9b4d5e5607ca4d3aac0037f386800320.html"
+   ],
+   [
+    "2024年上海居民消费价格运行情况",
+    "https://tjj.sh.gov.cn/tjfx/20250123/6e857f5e9ee94bec8bd13d8740d158dd.html"
+   ],
+   [
+    "2024年我市固定资产投资运行情况",
+    "https://tjj.sh.gov.cn/tjfx/20250117/9a7267393ef046c18a38d4e8ae1e128c.html"
+   ]
+  ]
+ },
+ {
+  "name": "江苏",
+  "u": "http://tj.jiangsu.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 50201,
+  "links": []
+ },
+ {
+  "name": "浙江",
+  "u": "https://tjj.zj.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 44783,
+  "links": [
+   [
+    "10月份浙江经济运行情况",
+    "https://tjj.zj.gov.cn/col/col1229129214/art/2026/art_e7191f4244f14d99a3c235538954f11b.html"
+   ],
+   [
+    "前三季度浙江经济运行情况（新闻发布稿）",
+    "https://tjj.zj.gov.cn/col/col1229129213/art/2026/art_536be78011a0456d960cd40a319bcef6.html"
+   ],
+   [
+    "8月份浙江经济运行情况",
+    "https://tjj.zj.gov.cn/col/col1229129214/art/2026/art_6b925fb495fc4915bf089d895e16fc3f.html"
+   ],
+   [
+    "7月份浙江经济运行情况",
+    "https://tjj.zj.gov.cn/col/col1229129214/art/2026/art_2cb6bb912151464c9cb06cac91b42aad.html"
+   ],
+   [
+    "上半年浙江经济运行情况",
+    "https://tjj.zj.gov.cn/col/col1229129214/art/2026/art_20b467e5c35a4a71abb4e01a97110499.html"
+   ],
+   [
+    "上半年浙江经济运行情况（新闻发布稿）",
+    "https://tjj.zj.gov.cn/col/col1229129213/art/2026/art_bcc3ed537cfc4aa5b6f56a0780b28453.html"
+   ],
+   [
+    "5月份浙江经济运行情况",
+    "https://tjj.zj.gov.cn/col/col1229129214/art/2026/art_c72a99e1781a4381960e6830a35c5e92.html"
+   ],
+   [
+    "4月份浙江经济运行情况",
+    "https://tjj.zj.gov.cn/col/col1229129214/art/2026/art_33f95d9988cc4f7e919cf933a6d9c154.html"
+   ],
+   [
+    "浙江省统计局相关部门负责人解读前三季度主要经济数",
+    "https://tjj.zj.gov.cn/col/col1525784/art/2026/art_7bc332ed365fba0995d1a09476d1c170.html"
+   ],
+   [
+    "前三季度浙江经济运行情况（新闻发布稿）",
+    "https://tjj.zj.gov.cn/col/col1229129213/art/2026/art_536be78011a0456d960cd40a319bcef6.html"
+   ],
+   [
+    "视频丨2026年上半年浙江经济运行情况新闻发布会",
+    "https://www.zj.gov.cn/col/col1229823373/xwfbhbzlm433/art/2026/art_0a882fbccc624e9e802512b8656633bb.html"
+   ],
+   [
+    "上半年浙江经济运行情况（新闻发布稿）",
+    "https://tjj.zj.gov.cn/col/col1229129213/art/2026/art_bcc3ed537cfc4aa5b6f56a0780b28453.html"
+   ],
+   [
+    "视频丨2026年一季度浙江经济运行情况新闻发布会",
+    "https://www.zj.gov.cn/col/col1229823373/xwfbhbzlm433/art/2026/art_444addc607d84968aa3a9799872da26d.html"
+   ],
+   [
+    "2025年浙江省人民生活等相关统计数据公报",
+    "https://tjj.zj.gov.cn/col/col1229129205/art/2026/art_f57c33b8745a42a490ce968e32ec815b.html"
+   ],
+   [
+    "浙江省统计局相关部门负责人解读前三季度主要经济数",
+    "https://tjj.zj.gov.cn/col/col1525784/art/2026/art_7bc332ed365fba0995d1a09476d1c170.html"
+   ],
+   [
+    "前三季度浙江经济运行情况（新闻发布稿）",
+    "https://tjj.zj.gov.cn/col/col1229129213/art/2026/art_536be78011a0456d960cd40a319bcef6.html"
+   ],
+   [
+    "视频丨2026年上半年浙江经济运行情况新闻发布会",
+    "https://www.zj.gov.cn/col/col1229823373/xwfbhbzlm433/art/2026/art_0a882fbccc624e9e802512b8656633bb.html"
+   ],
+   [
+    "上半年浙江经济运行情况（新闻发布稿）",
+    "https://tjj.zj.gov.cn/col/col1229129213/art/2026/art_bcc3ed537cfc4aa5b6f56a0780b28453.html"
+   ],
+   [
+    "视频丨2026年一季度浙江经济运行情况新闻发布会",
+    "https://www.zj.gov.cn/col/col1229823373/xwfbhbzlm433/art/2026/art_444addc607d84968aa3a9799872da26d.html"
+   ],
+   [
+    "2025年浙江省人民生活等相关统计数据公报",
+    "https://tjj.zj.gov.cn/col/col1229129205/art/2026/art_f57c33b8745a42a490ce968e32ec815b.html"
+   ]
+  ]
+ },
+ {
+  "name": "安徽",
+  "u": "https://tjj.ah.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 45283,
+  "links": []
+ },
+ {
+  "name": "福建",
+  "u": "https://tjj.fujian.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 89999,
+  "links": [
+   [
+    "统计信息",
+    "https://tjj.fujian.gov.cn/xxgk/tjxx/"
+   ],
+   [
+    "进度数据",
+    "https://tjj.fujian.gov.cn/xxgk/jdsj/"
+   ],
+   [
+    "图解：2026年1-10月全省经济运行情况",
+    "https://tjj.fujian.gov.cn/xxgk/tjxx/jjyxqk/202611/t20261120_7253085.htm"
+   ],
+   [
+    "2026年福建省统计局主要统计信息发布日程表",
+    "https://tjj.fujian.gov.cn/xxgk/ztgg/202601/t20260107_7072372.htm"
+   ],
+   [
+    "2025年福建省统计局主要统计信息发布日程表",
+    "https://tjj.fujian.gov.cn/xxgk/ztgg/202501/t20250108_6619898.htm"
+   ],
+   [
+    "2025年度福建省统计信息服务中心单位决算",
+    "https://tjj.fujian.gov.cn/xxgk/czzj/czyjs/202609/P020260909369312947377.pdf"
+   ],
+   [
+    "图解：2026年1-10月全省经济运行情况",
+    "https://tjj.fujian.gov.cn/xxgk/zcjd/202611/t20261120_7253085.htm"
+   ],
+   [
+    "统计信息发布日程表",
+    "javascript:;"
+   ]
+  ]
+ },
+ {
+  "name": "江西",
+  "u": "http://tjj.jiangxi.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 158754,
+  "links": []
+ },
+ {
+  "name": "山东",
+  "u": "http://tjj.shandong.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 84729,
+  "links": [
+   [
+    "统计数据查询",
+    "http://tjj.shandong.gov.cn/col/col6279/index.html"
+   ]
+  ]
+ },
+ {
+  "name": "河南",
+  "u": "https://tjj.henan.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 27891,
+  "links": [
+   [
+    "数据发布与解读",
+    "https://tjj.henan.gov.cn/tjfw/zxfb/sjfbs/"
+   ],
+   [
+    "月度数据",
+    "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsMonthData"
+   ]
+  ]
+ },
+ {
+  "name": "湖北",
+  "u": "https://tjj.hubei.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 53531,
+  "links": [
+   [
+    "统计数据",
+    "http://tjj.hubei.gov.cn/tjsj/"
+   ],
+   [
+    "统计数据",
+    "http://tjj.hubei.gov.cn/tjsj/"
+   ],
+   [
+    "湖北省政府新闻办召开2026年前三季度湖北经济运",
+    "http://tjj.hubei.gov.cn/bmdt/sjdt/202610/t20261022_6038155.shtml"
+   ],
+   [
+    "统计数据",
+    "https://tjj.hubei.gov.cn/tjsj/"
+   ],
+   [
+    "【视频解读】2026年上半年湖北经济运行情况解读",
+    "https://tjj.hubei.gov.cn/zfxxgk_GK2020/zc_GK2020/zcjd_GK2020/202608/t20260828_6002829.shtml"
+   ],
+   [
+    "【问答解读】2026年一季度湖北经济运行情况解读",
+    "https://tjj.hubei.gov.cn/zfxxgk_GK2020/zc_GK2020/zcjd_GK2020/202604/t20260421_5918647.shtml"
+   ],
+   [
+    "统计月报",
+    "https://tjj.hubei.gov.cn/tjsj/sjkscx/tjyb/"
+   ],
+   [
+    "数据发布与解读",
+    "https://tjj.hubei.gov.cn/tjsj/tjfx/qstjfx/"
+   ],
+   [
+    "2026年前三季度湖北经济运行情况解读",
+    "http://tjj.hubei.gov.cn/tjsj/tjfx/qstjfx/202610/t20261022_6038219.shtml"
+   ],
+   [
+    "2026年前三季度湖北经济运行情况",
+    "http://tjj.hubei.gov.cn/tjsj/tjfx/qstjfx/202610/t20261022_6038187.shtml"
+   ],
+   [
+    "【来信公示】2010-2024年湖北省分市州GD",
+    "https://tjj.hubei.gov.cn/hdjl/lxgs/202611/t20261116_6085651.shtml"
+   ]
+  ]
+ },
+ {
+  "name": "湖南",
+  "u": "https://tjj.hunan.gov.cn/",
+  "status": 0,
+  "err": "write EPROTO 3CB90000:error:0A000132:SSL routines:tls_process_ske_ecdhe:bad ecpoint:openssl\\ssl\\statem\\statem_clnt.c:2422:\n",
+  "len": 0,
+  "links": []
+ },
+ {
+  "name": "广东",
+  "u": "https://stats.gd.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 59534,
+  "links": [
+   [
+    "统计数据",
+    "http://stats.gd.gov.cn/tjsj186/index.html"
+   ],
+   [
+    "统计数据",
+    "http://stats.gd.gov.cn/tjsj186/index.html"
+   ],
+   [
+    "2026年前三季度广东规模以上文化及相关产业总体",
+    "http://stats.gd.gov.cn/tjkx185/content/post_4974195.html"
+   ],
+   [
+    "2025年广东经济运行情况分析",
+    "http://stats.gd.gov.cn/tjfx/content/post_4883640.html"
+   ],
+   [
+    "2025年前三季度广东经济运行情况分析",
+    "http://stats.gd.gov.cn/tjfx/content/post_4831560.html"
+   ],
+   [
+    "图说经济|广东2026年前三季度经济运行情况",
+    "http://stats.gd.gov.cn/tjzl/sjjd/content/post_4970327.html"
+   ],
+   [
+    "图说经济|广东2026年上半年经济运行情况",
+    "http://stats.gd.gov.cn/tjzl/sjjd/content/post_4932834.html"
+   ],
+   [
+    "图说经济|广东2026年一季度经济运行情况",
+    "http://stats.gd.gov.cn/tjzl/sjjd/content/post_4888671.html"
+   ],
+   [
+    "图说经济|广东2025年经济运行情况",
+    "http://stats.gd.gov.cn/tjzl/sjjd/content/post_4850575.html"
+   ],
+   [
+    "图说经济|广东2025年前三季度经济运行情况",
+    "http://stats.gd.gov.cn/tjzl/sjjd/content/post_4791748.html"
+   ],
+   [
+    "图说经济|广东2025年上半年经济运行情况",
+    "http://stats.gd.gov.cn/tjzl/sjjd/content/post_4752313.html"
+   ]
+  ]
+ },
+ {
+  "name": "广西",
+  "u": "https://tjj.gxzf.gov.cn/",
+  "status": 0,
+  "err": "write EPROTO 3CB90000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:openssl\\ssl\\record\\rec_layer_s3.c:918:SSL alert number 112\n",
+  "len": 0,
+  "links": []
+ },
+ {
+  "name": "海南",
+  "u": "https://stats.hainan.gov.cn/",
+  "status": 0,
+  "err": "read ECONNRESET",
+  "len": 0,
+  "links": []
+ },
+ {
+  "name": "重庆",
+  "u": "https://tjj.cq.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 71137,
+  "links": [
+   [
+    "统计信息",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/"
+   ],
+   [
+    "进度数据",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/jdsj_55474/"
+   ],
+   [
+    "2026年10月综合月度数据",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/jdsj_55474/202611/t20261130_16499688.html"
+   ],
+   [
+    "2026年9月综合月度数据",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/jdsj_55474/202610/t20261030_16328812.html"
+   ],
+   [
+    "2026年8月综合月度数据",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/jdsj_55474/202609/t20260930_16159664.html"
+   ],
+   [
+    "2026年7月综合月度数据",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/jdsj_55474/202608/t20260831_16006193.html"
+   ],
+   [
+    "2026年6月综合月度数据",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/jdsj_55474/202607/t20260728_15864909.html"
+   ],
+   [
+    "2026年5月综合月度数据",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/jdsj_55474/202607/t20260701_15790037.html"
+   ],
+   [
+    "2026年4月综合月度数据",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/jdsj_55474/202605/t20260527_15708229.html"
+   ],
+   [
+    "2026年3月综合月度数据",
+    "https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/jdsj_55474/202604/t20260428_15641054.html"
+   ]
+  ]
+ },
+ {
+  "name": "四川",
+  "u": "https://tjj.sc.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 79516,
+  "links": []
+ },
+ {
+  "name": "贵州",
+  "u": "https://stjj.guizhou.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 71973,
+  "links": [
+   [
+    "统计数据",
+    "http://stjj.guizhou.gov.cn/tjsj/"
+   ],
+   [
+    "贵州省召开2026年前三季度经济运行情况新闻发布",
+    "http://stjj.guizhou.gov.cn/xwzx/tjyw/202610/t20261029_91049737.html"
+   ],
+   [
+    "图解：2026年1—10月贵州省经济运行情况",
+    "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202611/t20261127_91150543.html"
+   ],
+   [
+    "1—10月全省经济运行情况",
+    "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202611/t20261120_91126336.html"
+   ],
+   [
+    "贵州省2026年前三季度经济运行情况",
+    "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202610/t20261027_91041453.html"
+   ],
+   [
+    "1—8月全省经济运行情况",
+    "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202609/t20260918_90897675.html"
+   ],
+   [
+    "1—7月全省经济运行情况",
+    "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202608/t20260820_90760659.html"
+   ],
+   [
+    "贵州省2026年上半年经济运行情况",
+    "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202607/t20260723_90655772.html"
+   ],
+   [
+    "1—5月全省经济运行情况",
+    "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202606/t20260622_90545601.html"
+   ],
+   [
+    "1—4月全省经济运行情况",
+    "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202605/t20260522_90204131.html"
+   ],
+   [
+    "贵州省2026年一季度经济运行情况",
+    "http://stjj.guizhou.gov.cn/tjsj/tjfbyjd/202604/t20260423_90038328.html"
+   ],
+   [
+    "统计数据",
+    "http://stjj.guizhou.gov.cn/tjsj/"
+   ],
+   [
+    "2026年10月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202611/t20261126_91143752.html"
+   ],
+   [
+    "2026年9月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202610/t20261029_91053797.html"
+   ],
+   [
+    "2026年8月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202609/t20260923_90935102.html"
+   ],
+   [
+    "2026年7月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202608/t20260824_90776032.html"
+   ],
+   [
+    "2026年6月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202607/t20260727_90662109.html"
+   ],
+   [
+    "2026年5月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202606/t20260629_90564845.html"
+   ],
+   [
+    "2026年4月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202606/t20260615_90523285.html"
+   ],
+   [
+    "2026年3月统计月报",
+    "http://stjj.guizhou.gov.cn/tjsj/sjcx/tjyb/202604/t20260427_90049108.html"
+   ]
+  ]
+ },
+ {
+  "name": "云南",
+  "u": "https://stats.yn.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 50720,
+  "links": [
+   [
+    "统计数据",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/"
+   ],
+   [
+    "数据发布",
+    "https://stats.yn.gov.cn/zwgk/zfxxgk/fdzdgknr/tjsj/sjfb/"
+   ]
+  ]
+ },
+ {
+  "name": "西藏",
+  "u": "http://tjj.xizang.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 34639,
+  "links": [
+   [
+    "统计信息",
+    "http://tjj.xizang.gov.cn/xxgk/tjxx/"
+   ],
+   [
+    "统计数据",
+    "http://tjj.xizang.gov.cn/xxgk/tjxx/tjsj/"
+   ],
+   [
+    "统计数据",
+    "http://tjj.xizang.gov.cn/xxgk/tjxx/tjsj/"
+   ],
+   [
+    "统计数据",
+    "javascript:;"
+   ],
+   [
+    "月度数据",
+    "javascript:;"
+   ],
+   [
+    "统计信息",
+    "http://tjj.xizang.gov.cn/xxgk/tjxx/"
+   ],
+   [
+    "统计数据",
+    "javascript:;"
+   ],
+   [
+    "统计数据",
+    "http://tjj.xizang.gov.cn/xxgk/tjxx/tjsj/"
+   ]
+  ]
+ },
+ {
+  "name": "陕西",
+  "u": "https://tjj.shaanxi.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 70685,
+  "links": [
+   [
+    "统计数据",
+    "https://tjj.shaanxi.gov.cn/tjsj/"
+   ],
+   [
+    "统计信息",
+    "https://tjj.shaanxi.gov.cn/tjsj/tjxx/"
+   ],
+   [
+    "进度数据",
+    "https://tjj.shaanxi.gov.cn/tjsj/jdsj/"
+   ],
+   [
+    "1-10月陕西外贸外资运行情况",
+    "https://tjj.shaanxi.gov.cn/tjsj/tjxx/qs/202612/t20261207_3736620.html"
+   ],
+   [
+    "2026年11月中国采购经理指数运行情况",
+    "https://tjj.shaanxi.gov.cn/tjsj/tjxx/qg/202612/t20261202_3734870.html"
+   ],
+   [
+    "1—10月份全省固定资产投资运行情况",
+    "https://tjj.shaanxi.gov.cn/tjsj/tjxx/qs/202612/t20261202_3734881.html"
+   ],
+   [
+    "陕西统计数据库",
+    "javascript:;"
+   ]
+  ]
+ },
+ {
+  "name": "甘肃",
+  "u": "https://tjj.gansu.gov.cn/",
+  "status": 412,
+  "err": "",
+  "len": 6425,
+  "links": []
+ },
+ {
+  "name": "青海",
+  "u": "http://tjj.qinghai.gov.cn/",
+  "status": 412,
+  "err": "",
+  "len": 2543,
+  "links": []
+ },
+ {
+  "name": "宁夏",
+  "u": "https://nxtj.gov.cn/",
+  "status": 0,
+  "err": "getaddrinfo ENOTFOUND nxtj.gov.cn",
+  "len": 0,
+  "links": []
+ },
+ {
+  "name": "新疆",
+  "u": "https://tjj.xinjiang.gov.cn/",
+  "status": 200,
+  "err": "",
+  "len": 49675,
+  "links": []
+ }
+]
