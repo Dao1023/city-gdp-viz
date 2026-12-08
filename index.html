@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>中国城市 GDP 增速 · 1995–2025</title>
-<meta name="description" content="296 个地级市 1995–2025 年 GDP 增速的逐年地图与折线图，数据整理自 CEIC 汇编的各地统计口径。">
+<meta name="description" content="334 个地级单元 1995–2025 年 GDP 增速的逐年地图与折线图，数据来自 CEIC 汇编面板与各地统计公报。">
+<meta property="og:title" content="中国城市 GDP 增速 1995–2025">
+<meta property="og:description" content="334 个地级单元逐年名义增速地图与对比折线。">
 <link rel="stylesheet" href="assets/style.css?v=11">
 </head>
 <body>
@@ -13,7 +15,7 @@
   <div class="hd-in">
     <p class="kicker">数据可视化 · 1995–2025</p>
     <h1>中国城市 GDP 增速</h1>
-    <p class="dek">296 个地级及以上城市，逐年看谁在跑、谁在停。<strong>口径为名义增速（当年价）</strong>，
+    <p class="dek">334 个地级单元，逐年看谁在跑、谁在停。<strong>口径为名义增速（当年价）</strong>，
       地图颜色按当年全国中位数分色，越红越高于典型城市。</p>
     <div class="hd-meta">
       <span>数据：各地统计局 / CEIC 汇编，经 <code>dachuang</code> 整理</span>
@@ -54,7 +56,7 @@
       <svg id="lgbar" viewBox="0 0 240 12" preserveAspectRatio="none"></svg>
       <div class="lg-scale"><span id="lgleft">0%</span><span id="lgright">10%</span></div>
       <div class="lg-note" id="lgnote">中点 = 当年 293 城增速中位数 5.2%</div>
-      <div class="lg-nodata"><i></i>自治州 / 地区 / 盟：无公开年度序列</div>
+      <div class="lg-nodata"><i></i>阿里地区、三沙市：无公开年度序列</div>
     </div>
     <div class="tip" id="tip" hidden></div>
     <button class="cfgbtn" id="cfgbtn">配色 <em id="cfgState">自适应</em></button>
@@ -102,18 +104,23 @@
       地级市层面没有全国统一的可机读面板，故本图一律使用名义增速，<em>不要</em>与新闻里的 5% 直接对比。</li>
     <li><strong>普查修订年</strong>：2004（第一次经济普查）、2015–2016（辽宁挤水分）、2019（第四次经济普查）
       的基数被系统性上调或下调，地图上会出现成片的深红或深蓝，<strong>那不是真实增速</strong>。折线图中的竖带即为此标出。</li>
-    <li><strong>未覆盖</strong>：30 个自治州、7 个地区、3 个盟、三沙市（共 41 个地级单元）没有公开的连续年度序列，图中留白。
-      覆盖率为 296/337 = 87.8%。</li>
+    <li><strong>覆盖</strong>：共 334 个地级单元（333 个地级行政区 + 省直辖县市合并计入），覆盖率 99.4%。
+      其中 296 个来自 CEIC 导出面板（1991–2025），38 个自治州 / 地区 / 盟由各地《国民经济和社会发展统计公报》逐年录入
+      （2000–2025，多数自 2003 年起连续）。<strong>真正没有数据的只有阿里地区与三沙市</strong>，图中留白。</li>
+    <li><strong>自治州的年份更短</strong>：攀枝花以东的城市 1991 年就有数，西部自治州多数 2003 年才有第一条公报，
+      所以动画播放时西部是"逐渐亮起来"的，这不是渲染问题。</li>
     <li><strong>1991–1994</strong>：原表覆盖在此处断裂（1991 有 248 城、1992 骤降至 65 城），动画自 1995 年起播。</li>
     <li><strong>异常值</strong>：两类观测按缺失处理——名义增速绝对值超过 60% 的跳变（21 个，如保定 1995 +315%、
       拉萨 1999 +320%）；以及与前后两年都衔接不上的单年数值（如宝鸡 2024 只有相邻年份的一半，会同时造出
       −53% 和 +114% 两个假信号）。地图留白、折线断开，绝不为了好看去补数。</li>
-    <li><strong>2025</strong>：仅 263 城有数且多为初核，仅作参考。</li>
+    <li><strong>2025</strong>：仅 288 城有数且多为初核，仅作参考。</li>
+    <li><strong>已知口径切换</strong>：阿克苏地区 2016 年水平值由"全口径含石油作业区"改为"含一师不含石油"
+      （1199.9 → 792.7 亿元），该年增速按缺失处理，不参与排行与折线。</li>
   </ul>
 </footer>
 
-<script src="data/cities.js?v=11"></script>
-<script src="data/geo.js?v=11"></script>
-<script src="assets/app.js?v=13"></script>
+<script src="data/cities.js?v=12"></script>
+<script src="data/geo.js?v=12"></script>
+<script src="assets/app.js?v=14"></script>
 </body>
 </html>

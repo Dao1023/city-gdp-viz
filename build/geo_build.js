@@ -273,7 +273,9 @@ async function main() {
   const pref = JSON.parse(fs.readFileSync(PREF, 'utf8'));
   const match = JSON.parse(fs.readFileSync(MATCH, 'utf8'));
   const whitelist = new Set(match.results.map((r) => String(r.adcode)));
-  if (whitelist.size !== 296) throw new Error('白名单应为 296 个，实际 ' + whitelist.size);
+  if (whitelist.size !== match.results.length) {
+    throw new Error('白名单与匹配表数量不符：' + whitelist.size + ' vs ' + match.results.length);
+  }
 
   const provCodes = Object.keys(pref); // 31 个省级（含 4 直辖市）
   const targets = provCodes.concat(HMT.filter((a) => a !== '710000')).concat(['100000']);

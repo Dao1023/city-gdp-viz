@@ -12,6 +12,9 @@
   const END = YEARS.length - 1;          // 2025
   const BROKEN = 0.6;                    // |名义增速| 超过 60% 视为口径断裂
   const byId = new Map(CITIES.map(c => [c.i, c]));
+  // 已核实的口径切换年（不是增速事件）：阿克苏 2015→2016 由"全口径含石油作业区"
+  // 改为"含一师不含石油"，水平值从 1199.9 亿掉到 792.7 亿，该年增速作废。
+  const KNOWN_BREAK = { '阿克苏地区': { 2016: 1 } };
 
   /* ---------- 派生：逐年增速 ---------- */
   const gRaw = new Map(), pgArr = new Map(), badMap = new Map();
@@ -34,7 +37,8 @@
         const g = b / a - 1;
         // |增速| > 60% 的极端跳变基本是统计口径断裂（区划调整、普查基数改写、个别年份录入错误），
         // 全样本仅 21 个观测（0.24%），一律按缺失处理，避免 315%/-53% 这类数字污染地图和排行。
-        raw[k] = Math.abs(g) > BROKEN ? null : g;
+        const kb = KNOWN_BREAK[c.n];
+        raw[k] = (Math.abs(g) > BROKEN || (kb && kb[YEARS[k]])) ? null : g;
       }
     }
     gRaw.set(c.i, raw); badMap.set(c.i, bad);
@@ -56,6 +60,8 @@
         if (a == null || b == null || a <= 0 || b <= 0) continue;
         if (bad[k - win] || bad[k]) continue;          // 端点本身是断裂值，不用它算窗口
         const g = Math.pow(b / a, 1 / win) - 1;
+        const kb = KNOWN_BREAK[c.n];
+        if (kb && kb[YEARS[k]]) continue;              // 窗口末年是已知口径切换年
         out[k] = Math.abs(g) > BROKEN ? null : g;
       }
       m.set(c.i, out);
