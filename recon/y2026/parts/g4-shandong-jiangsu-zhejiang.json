@@ -1,0 +1,547 @@
+{
+ "group": "g4-shandong-jiangsu-zhejiang",
+ "provs": [
+  "山东",
+  "江苏",
+  "浙江",
+  "上海",
+  "北京",
+  "天津"
+ ],
+ "updated": "2026-12-08",
+ "cities": {
+  "北京": {
+   "adcode": "110000",
+   "prov": "北京",
+   "dv": "北京市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "天津": {
+   "adcode": "120000",
+   "prov": "天津",
+   "dv": "天津市",
+   "q3": {
+    "gdp_yi": 14101.4,
+    "growth_pct": 4.8,
+    "src": "https://stats.tj.gov.cn/sy_51953/jjxx/202610/t20261022_7639308.html",
+    "published": "2026-10-23",
+    "note": "全市口径"
+   },
+   "status": "q3_ok"
+  },
+  "上海": {
+   "adcode": "310000",
+   "prov": "上海",
+   "dv": "上海市",
+   "q3": {
+    "gdp_yi": 43306.62,
+    "growth_pct": 5.5,
+    "src": "https://tjj.sh.gov.cn/tjxw/20261021/9b4d5e5607ca4d3aac0037f386800320.html",
+    "published": "2026-10-21",
+    "note": "全市口径"
+   },
+   "status": "q3_ok"
+  },
+  "南京": {
+   "adcode": "320100",
+   "prov": "江苏",
+   "dv": "南京市",
+   "q3": {
+    "gdp_yi": 14959.14,
+    "growth_pct": 5.3,
+    "src": "https://tjj.nanjing.gov.cn/tjxx/202610/t20261026_6025341.html",
+    "published": "2026-10-26",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "无锡": {
+   "adcode": "320200",
+   "prov": "江苏",
+   "dv": "无锡市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "徐州": {
+   "adcode": "320300",
+   "prov": "江苏",
+   "dv": "徐州市",
+   "q3": {
+    "gdp_yi": 7591.45,
+    "growth_pct": 5.1,
+    "src": "http://tj.xz.gov.cn/xwzx/001003/20261029/a7c5f2d8-a8fe-4a10-a0fc-f7ab485c410f.html",
+    "published": "2026-10-29",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "南通": {
+   "adcode": "320600",
+   "prov": "江苏",
+   "dv": "南通市",
+   "q3": {
+    "gdp_yi": 9970,
+    "growth_pct": 5.2,
+    "src": "https://tjj.nantong.gov.cn/ntstj/xwfbh/content/e39e9611-205c-43f8-b7ec-59224721d8f1.html",
+    "published": "2026-10-29",
+    "note": "新闻发布会稿，原文9970.0亿元"
+   },
+   "status": "q3_ok"
+  },
+  "连云港": {
+   "adcode": "320700",
+   "prov": "江苏",
+   "dv": "连云港市",
+   "q3": {
+    "gdp_yi": 3601.24,
+    "growth_pct": 4.5,
+    "src": "http://tjj.lyg.gov.cn/tjxxw/tjxx/content/3d5f65a7-e738-40b0-8ad7-f3bf2aafdc8a.html",
+    "published": "",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "淮安": {
+   "adcode": "320800",
+   "prov": "江苏",
+   "dv": "淮安市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "盐城": {
+   "adcode": "320900",
+   "prov": "江苏",
+   "dv": "盐城市",
+   "q3": {
+    "gdp_yi": 6127.8,
+    "growth_pct": 5.2,
+    "src": "https://tjj.yancheng.gov.cn/art/2026/10/29/art_1773_4463783.html",
+    "published": "2026-10-29",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "扬州": {
+   "adcode": "321000",
+   "prov": "江苏",
+   "dv": "扬州市",
+   "q3": {
+    "gdp_yi": 6154.92,
+    "growth_pct": 4.9,
+    "src": "http://tjj.yangzhou.gov.cn/zfxxgk/fdzdgknr/tjxx/sjfb/art/2026/art_d1588dd1863740a0a3a9fef18b00b814.html",
+    "published": "2026-11-02",
+    "note": "取自《2026年1-9月全市主要经济指标情况表》表格行“地区生产总值（亿元）6154.92 累计±% 4.9”"
+   },
+   "status": "q3_ok"
+  },
+  "镇江": {
+   "adcode": "321100",
+   "prov": "江苏",
+   "dv": "镇江市",
+   "q3": {
+    "gdp_yi": 4463.56,
+    "growth_pct": 5.3,
+    "src": "https://tjj.zhenjiang.gov.cn/tjj/tjsj1/202610/f7e06759803c47b18be1aaad35b55274.shtml",
+    "published": "2026-10",
+    "note": "原文“比上年同期增长5.3%”"
+   },
+   "status": "q3_ok"
+  },
+  "泰州": {
+   "adcode": "321200",
+   "prov": "江苏",
+   "dv": "泰州市",
+   "q3": {
+    "gdp_yi": 5597.34,
+    "growth_pct": 4.5,
+    "src": "http://tjj.taizhou.gov.cn/tjzl/tjfx/art/2026/art_06f8a6889fd347c484abfc41b2710ede.html",
+    "published": "2026-10",
+    "note": "《1-9月份全市经济运行综合情况分析》，正文口径为前三季度"
+   },
+   "status": "q3_ok"
+  },
+  "宿迁": {
+   "adcode": "321300",
+   "prov": "江苏",
+   "dv": "宿迁市",
+   "q3": {
+    "gdp_yi": 3800.92,
+    "growth_pct": 5.4,
+    "src": "https://tjj.suqian.gov.cn/stjj/tzgg/202610/35240463300547fab6843f408ee1030f.shtml",
+    "published": "2026-10",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "杭州": {
+   "adcode": "330100",
+   "prov": "浙江",
+   "dv": "杭州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "宁波": {
+   "adcode": "330200",
+   "prov": "浙江",
+   "dv": "宁波市",
+   "q3": {
+    "gdp_yi": 14434,
+    "growth_pct": 5.3,
+    "src": "https://tjj.ningbo.gov.cn/col/col1229042910/art/2026/art_d4e69eb6ae724fd09c4d6cb183f25b39.html",
+    "published": "2026-10",
+    "note": "原文为整数14434亿元，未给小数"
+   },
+   "status": "q3_ok"
+  },
+  "温州": {
+   "adcode": "330300",
+   "prov": "浙江",
+   "dv": "温州市",
+   "q3": {
+    "gdp_yi": 7896.8,
+    "growth_pct": 5.9,
+    "src": "http://wztjj.wenzhou.gov.cn/col/col1229429195/art/2026/art_f44b0c1d014b4ee497b9ef7066db631f.html",
+    "published": "2026-10",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "嘉兴": {
+   "adcode": "330400",
+   "prov": "浙江",
+   "dv": "嘉兴市",
+   "q3": {
+    "gdp_yi": 6142.76,
+    "growth_pct": 6.8,
+    "src": "https://tjj.jiaxing.gov.cn/col/col1512316/art/2026/art_2f6f1700d5e74410b2c6c52138dc5af4.html",
+    "published": "2026-10",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "湖州": {
+   "adcode": "330500",
+   "prov": "浙江",
+   "dv": "湖州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "绍兴": {
+   "adcode": "330600",
+   "prov": "浙江",
+   "dv": "绍兴市",
+   "q3": {
+    "gdp_yi": 6944,
+    "growth_pct": 6.4,
+    "src": "http://tjj.sx.gov.cn/col/col1229361945/art/2026/art_fa06e1b2b74cd993db6400e62ad3aa5d.html",
+    "published": "2026-10",
+    "note": "原文整数6944亿元"
+   },
+   "status": "q3_ok"
+  },
+  "金华": {
+   "adcode": "330700",
+   "prov": "浙江",
+   "dv": "金华市",
+   "q3": {
+    "gdp_yi": 5639.2,
+    "growth_pct": 6.1,
+    "src": "https://tjj.jinhua.gov.cn/col/col1229317895/art/2026/art_1912b7557dc64ac49c14759eb8e9fc3f.html",
+    "published": "2026-10",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "衢州": {
+   "adcode": "330800",
+   "prov": "浙江",
+   "dv": "衢州市",
+   "q3": {
+    "gdp_yi": 1851.69,
+    "growth_pct": 6,
+    "src": "https://tjj.qz.gov.cn/col/col1512005/art/2026/art_0a97dcacc9f54c60991cbbb85603956b.html",
+    "published": "2026-10",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "舟山": {
+   "adcode": "330900",
+   "prov": "浙江",
+   "dv": "舟山市",
+   "q3": {
+    "gdp_yi": 1648,
+    "growth_pct": -2.9,
+    "src": "https://zstj.zhoushan.gov.cn/col/col1229339436/art/2026/art_1305c9091cf341c9a949a0790439cf0c.html",
+    "published": "2026-10-28",
+    "note": "负增长，按可比价格计算同比下降2.9%；原文数字排版为“164 8 亿元”"
+   },
+   "status": "q3_ok"
+  },
+  "台州": {
+   "adcode": "331000",
+   "prov": "浙江",
+   "dv": "台州市",
+   "q3": {
+    "gdp_yi": 5344.3,
+    "growth_pct": 5.4,
+    "src": "https://tjj.zjtz.gov.cn/col/col1229890988/art/2026/art_9536dceac73e450b811fe2eb926c9b10.html",
+    "published": "2026-10",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "丽水": {
+   "adcode": "331100",
+   "prov": "浙江",
+   "dv": "丽水市",
+   "q3": {
+    "gdp_yi": 1776,
+    "growth_pct": 6.3,
+    "src": "https://tjj.lishui.gov.cn/col/col1229892120/art/2026/art_aad87c0022254219964a94f1f1204685.html",
+    "published": "2026-10",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "济南": {
+   "adcode": "370100",
+   "prov": "山东",
+   "dv": "济南市",
+   "q3": {
+    "gdp_yi": 11100.5,
+    "growth_pct": 5.5,
+    "src": "https://jntj.jinan.gov.cn/col/col56888/art/2026/art_927e966a7e224be58603ac0d41bad8b9.html",
+    "published": "2026-10-30",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "青岛": {
+   "adcode": "370200",
+   "prov": "山东",
+   "dv": "青岛市",
+   "q3": {
+    "gdp_yi": 14168.3,
+    "growth_pct": 5.5,
+    "src": "http://qdtj.qingdao.gov.cn/tongjisj/zxfbyjd/202610/t20261027_10762148.shtml",
+    "published": "2026-10-27",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "淄博": {
+   "adcode": "370300",
+   "prov": "山东",
+   "dv": "淄博市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "枣庄": {
+   "adcode": "370400",
+   "prov": "山东",
+   "dv": "枣庄市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "东营": {
+   "adcode": "370500",
+   "prov": "山东",
+   "dv": "东营市",
+   "q3": {
+    "gdp_yi": 3674.64,
+    "growth_pct": 5.9,
+    "src": "http://dystjj.dongying.gov.cn/art/2026/11/2/art_203347_10289746.html",
+    "published": "2026-11-02",
+    "note": "《2026年前三季度全市主要经济指标完成情况》"
+   },
+   "status": "q3_ok"
+  },
+  "烟台": {
+   "adcode": "370600",
+   "prov": "山东",
+   "dv": "烟台市",
+   "q3": {
+    "gdp_yi": 8832.18,
+    "growth_pct": 5.7,
+    "src": "https://tjj.yantai.gov.cn/col/col117/art/2026/art_1beb28e7742c4e65b49c2c38d8523957.html",
+    "published": "2026-10",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "潍坊": {
+   "adcode": "370700",
+   "prov": "山东",
+   "dv": "潍坊市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "济宁": {
+   "adcode": "370800",
+   "prov": "山东",
+   "dv": "济宁市",
+   "q3": {
+    "gdp_yi": 5045,
+    "growth_pct": 6,
+    "src": "https://tjj.jining.gov.cn/art/2026/10/31/art_6811_2707496.html",
+    "published": "2026-10-31",
+    "note": "原文整数5045亿元"
+   },
+   "status": "q3_ok"
+  },
+  "泰安": {
+   "adcode": "370900",
+   "prov": "山东",
+   "dv": "泰安市",
+   "q3": {
+    "gdp_yi": 3126.8,
+    "growth_pct": 5.8,
+    "src": "https://tjj.taian.gov.cn/art/2026/11/24/art_46884_10303409.html",
+    "published": "2026-11-24",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "威海": {
+   "adcode": "371000",
+   "prov": "山东",
+   "dv": "威海市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "日照": {
+   "adcode": "371100",
+   "prov": "山东",
+   "dv": "日照市",
+   "q3": {
+    "gdp_yi": 2147.64,
+    "growth_pct": 6,
+    "src": "http://tjj.rizhao.gov.cn/art/2026/10/31/art_30716_10277050.html",
+    "published": "2026-10-31",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "临沂": {
+   "adcode": "371300",
+   "prov": "山东",
+   "dv": "临沂市",
+   "q3": {
+    "gdp_yi": 5500.7,
+    "growth_pct": 5.6,
+    "src": "https://tjj.linyi.gov.cn/info/1064/16208.htm",
+    "published": "2026-11-02",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "德州": {
+   "adcode": "371400",
+   "prov": "山东",
+   "dv": "德州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "聊城": {
+   "adcode": "371500",
+   "prov": "山东",
+   "dv": "聊城市",
+   "q3": {
+    "gdp_yi": 2560.81,
+    "growth_pct": 5.6,
+    "src": "http://tjj.liaocheng.gov.cn/channel_t_178_12966/doc_6ae85441037b3d2a16689dd7.html",
+    "published": "2026-10",
+    "note": ""
+   },
+   "status": "q3_ok"
+  },
+  "滨州": {
+   "adcode": "371600",
+   "prov": "山东",
+   "dv": "滨州市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  },
+  "菏泽": {
+   "adcode": "371700",
+   "prov": "山东",
+   "dv": "菏泽市",
+   "q3": {
+    "gdp_yi": null,
+    "growth_pct": null,
+    "src": "",
+    "published": "",
+    "note": ""
+   },
+   "status": "not_found"
+  }
+ }
+}
