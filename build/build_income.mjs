@@ -5,7 +5,8 @@
  *         （RichardHuang0001/china-city-atlas 归档，数值与各市统计公报直报值核对一致）
  * 补充来源：tjcn.org（2013–2023 各市统计公报）、tjgb.hongheiku.com（2024–2025 各市统计公报）
  * 缺口补录：build/supplement_2025.json 的 income（2025 公报/PDF 估算）及 byYear[*].income（2023–24 估算）
- * 缺失年：若公报同篇给出城镇/农村收入与常住人口城镇化率，按人口加权估算，并乘以 1.036 口径校准系数
+ * 缺失年：若公报同篇给出城镇/农村收入与常住人口城镇化率，按人口加权估算；旧抓取路径乘 1.036 校准，
+ *         2026 年收入候选（黑龙江/四川统计年鉴）按原始加权值，不乘校准
  *
  * 输出：window.INCOME = { years, cities: {adcode:{n,p,v,m,r}}, refs, coverage }
  *   v: 每年数值（与 window.DATA.years 等长，2016 年前为 null）
@@ -225,7 +226,7 @@ for (const c of DATA.cities) {
 const out = {
   generated: new Date().toISOString().slice(0, 10),
   source: '全体居民人均可支配收入（元/人，当年价）',
-  method: '2016–2025 优先采用第一财经城市研究所 337 城宏观面板（与各市统计公报直报值核对一致）；缺失年用同篇公报城镇/农村收入按常住人口城镇化率加权（×1.036 口径校准）；2016 年前不展示',
+  method: '2016–2025 优先采用第一财经城市研究所 337 城宏观面板（与各市统计公报直报值核对一致）；缺失年用同篇公报城镇/农村收入按常住人口城镇化率加权估算；旧公报抓取路径乘 1.036 校准，2026 年黑龙江/四川统计年鉴候选按原始加权值不乘校准；2016 年前不展示',
   range: [2016, 2025],
   panelSource: PANEL_SOURCE,
   supplement: { file: 'build/supplement_2025.json', income: supplementIncomeCount },

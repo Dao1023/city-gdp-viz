@@ -129,6 +129,7 @@ for (const [ad, rec] of Object.entries(supplement.pgdp || {})) {
   c.pg[K2025] = Math.round(rec.value);
   (c.s ||= {}).pgdp = rec.url;
   (c.pgSrc ||= {})[2025] = rec.url;
+  if (rec.note) (c.pgNote ||= {})[2025] = rec.note;
   if (rec.estimated) (c.pgEst ||= []).push(2025);
   suppPgdp++;
 }
@@ -152,6 +153,7 @@ for (const [ys, recs] of Object.entries(supplement.byYear || {})) {
     if (c.pg[k] != null || !(rec.value > 0)) continue;
     c.pg[k] = Math.round(rec.value);
     (c.pgSrc ||= {})[y] = rec.url || PANEL_SOURCE;
+    if (rec.note) (c.pgNote ||= {})[y] = rec.note;
     if (rec.estimated) {
       (c.pgEst ||= []).push(y);
       suppByYear[y].pgdpEstimated++; byPgEst++;
@@ -190,7 +192,7 @@ const payload = {
       2025: suppByYear[2025] || { gdp: 0, pgdp: 0, pgdpEstimated: 0 },
     },
     panelSource: PANEL_SOURCE,
-    note: '只补原文/面板可核验值，仅填空值、不覆盖已有历史值；2022 年 5 城 GDP 为第一财经历史基期面板补缺（非新推算）；estimated=true 的 pgdp 按当年 GDP÷年末常住人口推算。不插值、不回推。',
+    note: '只补原文/面板可核验值，仅填空值、不覆盖已有历史值；2022 年 5 城 GDP 为第一财经历史基期面板补缺（非新推算）；estimated=true 的 pgdp 按当年 GDP÷对应年末常住人口推算（2025 兜底条目沿用 2024 年末人口，逐条见 note）。不插值、不回推。',
   },
 };
 const js = '/* 自动生成，勿手改。构建脚本 build/build_data_2025.mjs */\nwindow.DATA=' + JSON.stringify(payload) + ';\n';

@@ -733,7 +733,9 @@
       if (suppUrl) {
         const panel = suppUrl.indexOf('datayicai') >= 0;
         const est = METRIC === 'pgdp' && isPgEstimate(c, sy);
-        const lead = est ? '按 GDP ÷ 年末常住人口推算（推算值，不是统计公报直报）'
+        const estNote = est && c.pgNote && c.pgNote[sy] || '';
+        const pop2024 = estNote.indexOf('2024 年末') >= 0;
+        const lead = est ? '按 GDP ÷ 年末常住人口推算（推算值，不是统计公报直报）' + (pop2024 ? '；2025 年末人口未公布，沿用 2024 年末人口' : '')
           : panel ? (METRIC === 'growth' ? 'GDP ' : '') + sy + ' 年数据为面板补充值'
             : sy + ' 年数据由统计公报补充';
         const linkLabel = panel ? '第一财经城市研究所宏观面板' : '查看公报原文';
