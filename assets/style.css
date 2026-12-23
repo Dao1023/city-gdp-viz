@@ -104,18 +104,30 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border:3px solid #fff
   border-radius:4px; padding:5px 9px; font:500 12px var(--sans); color:var(--ink2); cursor:pointer}
 .cfgbtn:hover{border-color:var(--accent); color:var(--accent)}
 .cfgbtn em{font-style:normal; color:var(--faint); margin-left:4px}
-.cfgpanel{position:absolute; right:6px; top:38px; z-index:13; width:272px; background:#fff; border:1px solid var(--line);
+.cfgpanel{position:absolute; right:6px; top:38px; z-index:13; width:300px; background:#fff; border:1px solid var(--line);
   border-radius:6px; box-shadow:0 10px 30px rgba(0,0,0,.12); padding:12px 13px 11px; font-size:12.5px}
 .cfgt{font-weight:600; margin-bottom:9px}
-.cfgr{display:grid; grid-template-columns:32px 1fr 14px 30px; gap:6px; align-items:center; margin-bottom:7px}
-.cfgr label{color:var(--muted); font-size:12px}
-.cfgr input[type=number]{width:100%; min-width:0; padding:4px 6px; border:1px solid var(--line); border-radius:3px;
-  font:13px var(--sans); background:#fff; color:var(--ink); text-align:right}
-.cfgr input[type=number]:focus{outline:none; border-color:var(--accent)}
-.cfgr input[type=number].bad{border-color:#c0392b; background:#fdf0ee}
-.cfgr span{color:var(--muted); font-size:11px; text-align:center}
-.cfgr i{display:block; width:30px}
-.cfgr input[type=color]{width:30px; height:24px; padding:0; border:1px solid var(--line); border-radius:3px; background:#fff; cursor:pointer}
+.cfgslider{margin:4px 1px 0; padding-top:24px}
+.cfs-track{position:relative; height:10px; border-radius:5px; background:linear-gradient(90deg,#08306b,#f7f7f7,#cb181d);
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.08); touch-action:none; cursor:pointer}
+.cfs-band{position:absolute; inset:0; border-radius:5px; pointer-events:none}
+.cfs-thumb{position:absolute; top:50%; width:18px; height:18px; margin:-9px 0 0 -9px; border-radius:50%;
+  background:#fff; border:2px solid var(--ink2); box-shadow:0 1px 4px rgba(0,0,0,.22); cursor:grab;
+  touch-action:none; z-index:2; transition:box-shadow .12s,border-color .12s; outline:none}
+.cfs-thumb:hover,.cfs-thumb:focus-visible{border-color:var(--accent); box-shadow:0 0 0 4px rgba(0,132,126,.18)}
+.cfs-thumb:active,.cfgdragging .cfs-thumb{cursor:grabbing; border-color:var(--accent)}
+.cfs-thumb.disabled{opacity:.38; cursor:not-allowed; pointer-events:none}
+.cfs-lab{position:absolute; left:50%; top:-20px; transform:translateX(-50%); font-size:10px; color:var(--muted);
+  white-space:nowrap; pointer-events:none; user-select:none}
+body.cfgdragging{user-select:none; -webkit-user-select:none}
+.cfs-readout{display:flex; justify-content:space-between; gap:6px; margin-top:11px; font-size:10.5px; color:var(--muted)}
+.cfs-readout span{white-space:nowrap}
+.cfs-readout b{font-weight:600; font-size:12px; color:var(--ink); margin-left:2px}
+.cfs-readout em{font-style:normal; color:var(--faint); margin-left:1px}
+.cfs-empty{margin-top:9px; font-size:11px; color:#8a5a00; background:#fff8e6; border:1px solid #f0e2bd; border-radius:3px; padding:3px 6px}
+.cfgcolors{display:flex; gap:18px; align-items:center; margin:2px 0 9px}
+.cfgcolors label{display:flex; align-items:center; gap:6px; color:var(--muted); font-size:12px}
+.cfgcolors input[type=color]{width:30px; height:24px; padding:0; border:1px solid var(--line); border-radius:3px; background:#fff; cursor:pointer}
 .cfgnote{color:var(--faint); font-size:11px; line-height:1.5; margin:4px 0 9px}
 .cfgbtns{display:flex; gap:8px}
 .cfgbtns button{flex:1; padding:5px 8px; border:1px solid var(--line); background:#fff; border-radius:3px;

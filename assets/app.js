@@ -102,6 +102,12 @@
   /* ---------- 指标 ---------- */
   const INCOME = window.INCOME || { cities: {}, refs: [] };
   const incomeArr = new Map(Object.entries(INCOME.cities || {}).map(([id, o]) => [id, o.v || []]));
+  const HOUSE = window.HOUSE || {
+    cities: {}, coverage: {}, area: 100, range: [2011, 2024], ratioRange: [2016, 2024],
+    sourceUrl: '', sourceName: '年度二手房均价',
+  };
+  const houseArr = new Map(Object.entries(HOUSE.cities || {}).map(([id, o]) => [id, o.v || []]));
+  const ratioArr = new Map(Object.entries(HOUSE.cities || {}).map(([id, o]) => [id, o.ratio || []]));
   const METRICS = {
     growth: {
       name: 'GDP 增速', short: '增速', level: false, chartTitle: '增速轨迹',
@@ -130,8 +136,22 @@
       rankTitle: '当年人均可支配收入', legendName: '人均可支配收入（元）', bigUnit: '元',
       span: [YEARS.indexOf(2016), END],
     },
+    price: {
+      name: '房价（二手房均价）', short: '房价', level: true, unit: '元/㎡',
+      chartTitle: '房价轨迹（二手房均价）',
+      chartHint: '悬停任意城市即可加入对比；点击锁定，最多 6 条。黑线为当年样本中位数；2016 年前样本较少。',
+      rankTitle: '当年房价', legendName: '二手房均价（元/㎡）', bigUnit: '元/㎡',
+      span: [YEARS.indexOf(2011), YEARS.indexOf(2024)],
+    },
+    ratio: {
+      name: '房价收入比', short: '房价收入比', level: true, unit: '年',
+      chartTitle: '房价收入比轨迹',
+      chartHint: '悬停任意城市即可加入对比；点击锁定，最多 6 条。黑线为当年样本中位数；100㎡ 总价 ÷ 当年人均可支配收入。',
+      rankTitle: '当年房价收入比', legendName: '房价收入比（年）', bigUnit: '年 · 100㎡',
+      span: [YEARS.indexOf(2016), YEARS.indexOf(2024)],
+    },
   };
-  const METRIC_ORDER = ['growth', 'gdp', 'pgdp', 'income'];
+  const METRIC_ORDER = ['growth', 'gdp', 'pgdp', 'income', 'price', 'ratio'];
   let METRIC = 'growth';
   const metricMeta = () => METRICS[METRIC];
   const isLevel = () => metricMeta().level;
@@ -140,35 +160,47 @@
     if (METRIC === 'growth') return growthOf(id, k);
     if (METRIC === 'gdp') return byId.get(id).v[k];
     if (METRIC === 'pgdp') return (pgArr.get(id) || [])[k];
-    return (incomeArr.get(id) || [])[k];
+    if (METRIC === 'income') return (incomeArr.get(id) || [])[k];
+    if (METRIC === 'price') return (houseArr.get(id) || [])[k];
+    return (ratioArr.get(id) || [])[k];
   }
   const fmtInt = v => Math.round(v).toLocaleString('zh-CN');
   function fmtValue(v) {
     if (v == null) return '—';
     if (METRIC === 'growth') return pct(v);
     if (METRIC === 'gdp') return gdpText(v);
+    if (METRIC === 'price') return fmtInt(v) + ' 元/㎡';
+    if (METRIC === 'ratio') return v.toFixed(1) + ' 年';
     return fmtInt(v) + ' 元';
   }
   function fmtShort(v) {
     if (v == null) return '—';
     if (METRIC === 'growth') return pct0(v);
     if (METRIC === 'gdp') return gdpText(v).replace(' ', '');
+    if (METRIC === 'price') return v >= 10000 ? (v / 10000).toFixed(1) + '万' : fmtInt(v);
+    if (METRIC === 'ratio') return v.toFixed(1) + '年';
     return v >= 10000 ? (v / 10000).toFixed(1) + '万' : fmtInt(v);
   }
   function fmtLegend(v) {
     if (v == null) return '—';
     if (METRIC === 'growth') return pct0(v);
     if (METRIC === 'gdp') return gdpText(v).replace(' ', '');
+    if (METRIC === 'price') return fmtInt(v);
+    if (METRIC === 'ratio') return v.toFixed(1);
     return fmtInt(v);
   }
   function fmtBig(v) {
     if (v == null) return '—';
     if (METRIC === 'growth') return pct(v);
+    if (METRIC === 'price') return fmtInt(v);
+    if (METRIC === 'ratio') return v.toFixed(1);
     return fmtInt(v);
   }
   function fmtAxis(v) {
     if (METRIC === 'growth') return Math.round(v * 100) + '%';
     if (METRIC === 'gdp') return v >= 10000 ? (v / 10000).toFixed(v % 10000 === 0 ? 0 : 1) + ' 万亿' : Math.round(v) + ' 亿';
+    if (METRIC === 'price') return v >= 10000 ? (v / 10000).toFixed(v % 10000 === 0 ? 0 : 1) + ' 万' : Math.round(v).toString();
+    if (METRIC === 'ratio') return (Math.round(v * 10) / 10) + ' 年';
     return v >= 10000 ? (v / 10000).toFixed(1) + ' 万' : fmtInt(v);
   }
   function incomeInfo(id, k) {
@@ -178,6 +210,12 @@
   function incomeNote(id, k) {
     const m = incomeInfo(id, k).method;
     return m === 1 ? '公报/数据库直报' : m === 2 ? '城乡加权估算' : '';
+  }
+  function houseLink() {
+    const label = HOUSE.sourceName || '聚汇数据年度二手房均价 · Lucewood 公开快照';
+    return HOUSE.sourceUrl
+      ? '<a href="' + HOUSE.sourceUrl + '" target="_blank" rel="noopener">' + label + '</a>'
+      : label;
   }
 
   /* ---------- 色阶（两端可配置） ---------- */
@@ -189,29 +227,36 @@
 
   // 当前生效的色阶：两端数值、中点数值、两端颜色都可以被用户覆盖
   let SCALE = { lo: -0.1, mid: 0, hi: 0.1 };
-  function resolveScale(st) {
-    const cfg = S.cfg;
-    cfg.on = cfg.lo != null || cfg.mid != null || cfg.hi != null;
+  // 自动色阶：增速以当年中位数为中点、按 q90 距离取半幅；水平指标同理
+  function autoScale(st) {
     const med = st.med == null ? 0 : st.med;
     if (!isLevel()) {
-      const mid = cfg.mid != null ? cfg.mid : (S.zero ? 0 : med);
+      const mid = S.zero ? 0 : med;
       // 自适应半幅：以当年 90 分位到中位数的距离为准，保证每一帧都能用满色阶
       const auto = S.zero ? 0.15 : Math.max(0.02, Math.min(0.25, (st.q90 == null ? 0.1 : st.q90) - med));
-      let lo = cfg.lo != null ? cfg.lo : (S.zero ? -0.10 : mid - auto);
-      let hi = cfg.hi != null ? cfg.hi : mid + auto;
-      if (!(lo < mid)) lo = mid - 0.002;   // 中点必须严格落在两端之间，否则色阶会反向
-      if (!(hi > mid)) hi = mid + 0.002;
-      SCALE = { lo, mid, hi };
-      return;
+      return { lo: S.zero ? -0.10 : mid - auto, mid, hi: mid + auto };
     }
     // 水平指标沿用同一套红蓝中位色阶，半幅按当年 90 分位与中位数之差（元/亿元）计算
-    const mid = cfg.mid != null ? cfg.mid : med;
+    const mid = med;
     const auto = Math.max(1, st.q90 == null ? Math.abs(mid) * 0.3 : Math.abs(st.q90 - med));
-    let lo = cfg.lo != null ? cfg.lo : Math.max(0, mid - auto);
-    let hi = cfg.hi != null ? cfg.hi : mid + auto;
+    let lo = Math.max(0, mid - auto);
+    let hi = mid + auto;
     if (!(lo < mid)) lo = Math.max(0, mid - Math.max(1, mid * 0.02));
     if (!(lo < mid)) lo = mid - 1;
     if (!(hi > mid)) hi = mid + 1;
+    return { lo, mid, hi };
+  }
+  function resolveScale(st) {
+    const cfg = S.cfg;
+    cfg.on = cfg.lo != null || cfg.mid != null || cfg.hi != null;
+    const auto = autoScale(st);
+    const mid = cfg.mid != null ? cfg.mid : auto.mid;
+    let lo = cfg.lo != null ? cfg.lo : auto.lo;
+    let hi = cfg.hi != null ? cfg.hi : auto.hi;
+    if (isLevel()) lo = Math.max(0, lo);   // 水平指标低端不能低于 0
+    if (!(lo < mid)) lo = Math.max(0, mid - Math.max(1e-4, Math.abs(mid) * 0.002));   // 中点必须严格落在两端之间，否则色阶会反向
+    if (!(lo < mid)) lo = mid - 1;
+    if (!(hi > mid)) hi = mid + Math.max(1e-4, Math.abs(mid) * 0.002);
     SCALE = { lo, mid, hi };
   }
   function colorAt(v) {
@@ -364,7 +409,8 @@
       const span = S.win > 1 ? YEARS[Math.max(0, k - S.win + 1)] + '–' + YEARS[k] + ' 复合' : YEARS[k] + ' 年';
       sub = span + ' · GDP ' + gdpText(c.v[k]);
     } else {
-      const note = METRIC === 'income' ? incomeNote(id, k) : '';
+      const note = METRIC === 'income' ? incomeNote(id, k)
+        : METRIC === 'ratio' ? '100㎡ 总价 ÷ 年人均收入' : '';
       sub = YEARS[k] + ' 年 · ' + metricMeta().name + (note ? ' · ' + note : '');
     }
     tip.innerHTML = '<b>' + c.n + '</b><div class="tv">' + (v == null ? '无数据' : fmtValue(v)) + '</div>' +
@@ -438,7 +484,7 @@
     renderCard(S.card);
     renderChart();
     renderPicked();
-    syncCfgUI();
+    syncSliderUI();
   }
 
   function renderKPI() {
@@ -455,8 +501,12 @@
         ['最快', mx ? pct(mx.g) : '—', mx ? mx.c.n + ' · ' + mx.c.p : ''],
       ];
     } else {
+      const yearSub = METRIC === 'income' ? '全体居民 · 当年价'
+        : METRIC === 'price' ? '年度二手房均价 · 当年价'
+          : METRIC === 'ratio' ? '100㎡ 总价 ÷ 年人均收入'
+            : '当年价 · ' + meta.unit;
       cells = [
-        ['年份', YEARS[S.k], METRIC === 'income' ? '全体居民 · 当年价' : '当年价 · ' + meta.unit],
+        ['年份', YEARS[S.k], yearSub],
         ['覆盖', stats.n + ' / ' + CITIES.length, '占全部地级单元 ' + Math.round(stats.n / CITIES.length * 100) + '%'],
         [meta.short + '中位数', med == null ? '—' : fmtValue(med), '当年中位数'],
         [meta.short + '最高', mx ? fmtValue(mx.g) : '—', mx ? mx.c.n + ' · ' + mx.c.p : ''],
@@ -480,7 +530,8 @@
     document.getElementById('lgleft').textContent = fmtLegend(L.lo);
     document.getElementById('lgright').textContent = fmtLegend(L.hi);
     document.getElementById('lgnote').textContent = '中点 ' + fmtLegend(L.mid) +
-      (S.cfg.on ? '（自定义）' : '（= 当年 ' + stats.n + ' 城中位数，半幅自适应）');
+      (S.cfg.on ? '（自定义）' : (!meta.level && S.zero ? '（以 0 为中点）'
+        : '（= 当年 ' + stats.n + ' 城中位数，半幅自适应）'));
     const nodata = document.querySelector('.lg-nodata');
     if (nodata) {
       const label = METRIC === 'growth'
@@ -489,7 +540,11 @@
           ? (S.k > YEARS.indexOf(2024) ? '2025 年暂无数据 · 灰色为缺数据' : '灰色为当年无数据')
           : METRIC === 'income'
             ? '灰色：当年未发布或未覆盖（' + YEARS[S.k] + ' 年 ' + stats.n + ' 城）'
-            : '灰色为当年无数据';
+            : METRIC === 'price'
+              ? '灰色：当年无观测（' + YEARS[S.k] + ' 年 ' + stats.n + ' 城）'
+              : METRIC === 'ratio'
+                ? '灰色：当年缺房价或收入（' + YEARS[S.k] + ' 年 ' + stats.n + ' 城）'
+                : '灰色为当年无数据';
       nodata.innerHTML = '<i></i>' + label;
     }
   }
@@ -540,21 +595,28 @@
           ? '<div class="row"><span>数据覆盖率</span><b>' + Math.round(m.n / CITIES.length * 100) + '%</b></div>'
           : '<div class="row"><span>样本合计 GDP</span><b>' + gdpText(m.sum) + '</b></div>',
       ].join('');
+      const foot = METRIC === 'price'
+        ? '<div class="src">口径：年度二手房均价（当年价，观察值 2011–2024，不插值、不回推）。来源：' + houseLink() + '</div>'
+        : METRIC === 'ratio'
+          ? '<div class="src">口径：100㎡ × 当年二手房均价 ÷ 当年全体居民人均可支配收入（人均口径，不是官方发布口径）；缺失不补。</div>'
+          : '';
       el.innerHTML = '<div class="cn">' + YEARS[S.k] + ' 年的中国城市</div>' +
         '<div class="cp">' + meta.name + ' · 把鼠标移到地图上，或点右侧排行里的城市</div>' +
-        '<div class="rows">' + rows + '</div>';
+        '<div class="rows">' + rows + '</div>' + foot;
       return;
     }
     const c = byId.get(id), k = S.k;
     const v = valOf(id, k), vPrev = valOf(id, k - 1);
     const pgv = (pgArr.get(id) || [])[k];
     const incv = (incomeArr.get(id) || [])[k];
+    const pricev = (houseArr.get(id) || [])[k];
+    const ratiov = (ratioArr.get(id) || [])[k];
     const info = incomeInfo(id, k);
     const rank = stats.rows.findIndex(r => r.c.i === id) + 1;
     const gdpRows = CITIES.filter(x => x.v[k] != null).sort((a, b) => b.v[k] - a.v[k]);
     const totRank = gdpRows.findIndex(x => x.i === id) + 1;
     const big = v == null ? '—' : (meta.level ? fmtBig(v) : pct(v));
-    const bigUnit = meta.level ? meta.unit : '较上年';
+    const bigUnit = meta.level ? (meta.bigUnit || meta.unit) : '较上年';
     let rows;
     if (!meta.level) {
       rows = '<div class="row"><span>GDP 总量</span><b>' + (c.v[k] == null ? '—' : gdpText(c.v[k])) + '</b></div>' +
@@ -568,18 +630,36 @@
         '<div class="row"><span>' + meta.short + '排名</span><b>' + (rank ? '第 ' + rank + ' / ' + stats.n : '—') + '</b></div>' +
         '<div class="row"><span>全国中位数</span><b>' + (stats.med == null ? '—' : fmtValue(stats.med)) + '</b></div>' +
         '<div class="row"><span>较上年</span><b>' + (v == null || vPrev == null || vPrev <= 0 ? '—' : pct(v / vPrev - 1)) + '</b></div>' +
-        (METRIC === 'pgdp' ? '' : '<div class="row"><span>人均 GDP</span><b>' + (pgv == null ? '—' : fmtInt(pgv) + ' 元') + '</b></div>') +
-        (METRIC === 'income' ? '' : '<div class="row"><span>人均可支配收入</span><b>' + (incv == null ? '—' : fmtInt(incv) + ' 元') + '</b></div>');
+        (METRIC === 'pgdp' || METRIC === 'price' || METRIC === 'ratio' ? '' : '<div class="row"><span>人均 GDP</span><b>' + (pgv == null ? '—' : fmtInt(pgv) + ' 元') + '</b></div>') +
+        (METRIC === 'income' ? '' : '<div class="row"><span>人均可支配收入</span><b>' + (incv == null ? '—' : fmtInt(incv) + ' 元') + '</b></div>') +
+        (METRIC === 'price'
+          ? '<div class="row"><span>房价收入比（100㎡）</span><b>' + (ratiov == null ? '—' : ratiov.toFixed(1) + ' 年') + '</b></div>'
+          : '') +
+        (METRIC === 'ratio'
+          ? '<div class="row"><span>二手房均价</span><b>' + (pricev == null ? '—' : fmtInt(pricev) + ' 元/㎡') + '</b></div>' +
+            '<div class="row"><span>100㎡ 总价</span><b>' + (pricev == null ? '—' : (pricev / 100).toFixed(1) + ' 万元') + '</b></div>'
+          : '');
     }
     const refUrl = INCOME.refs && INCOME.refs[info.ref];
     const refLabel = refUrl && refUrl.indexOf('datayicai') >= 0 ? '第一财经城市数据库' : '统计公报原文';
-    const src = METRIC === 'income' && incv != null
-      ? '<div class="src">来源：' + (refUrl
+    let src = '';
+    if (METRIC === 'income' && incv != null) {
+      src = '<div class="src">来源：' + (refUrl
         ? '<a href="' + refUrl + '" target="_blank" rel="noopener">' + refLabel + '</a>'
-        : '各市统计公报') + (incomeNote(id, k) ? ' · ' + incomeNote(id, k) : '') + '</div>'
-      : '';
+        : '各市统计公报') + (incomeNote(id, k) ? ' · ' + incomeNote(id, k) : '') + '</div>';
+    } else if (METRIC === 'price') {
+      src = '<div class="src">来源：' + houseLink() + '</div>';
+    } else if (METRIC === 'ratio') {
+      src = '<div class="src">口径：100㎡ × 当年二手房均价 ÷ 当年全体居民人均可支配收入（人均口径，未按户均人口/套均面积折算；不是官方发布口径）。<br>房价：' + houseLink();
+      if (incv != null) {
+        src += ' · 收入：' + (refUrl
+          ? '<a href="' + refUrl + '" target="_blank" rel="noopener">' + refLabel + '</a>'
+          : '各市统计公报') + (incomeNote(id, k) ? '（' + incomeNote(id, k) + '）' : '');
+      }
+      src += '</div>';
+    }
     el.innerHTML = '<div class="cn">' + c.n + '</div>' +
-      '<div class="cp">' + c.p + (c.p !== c.n ? ' · ' : '') + YEARS[k] + ' 年</div>' +
+      '<div class="cp">' + c.p + ' · ' + YEARS[k] + ' 年</div>' +
       '<div class="cbig"><div class="lab">' + meta.name + '</div><div class="num">' + big +
       (v == null ? '' : '<small>' + bigUnit + '</small>') + '</div></div>' +
       '<div class="rows">' + rows + '</div>' + src;
@@ -955,6 +1035,7 @@
     // 数值色阶按指标重置，自动重新适配；两端颜色保留用户选择
     S.cfg.lo = S.cfg.mid = S.cfg.hi = null;
     S.cfg.on = false;
+    SLIDE_KEY = ''; SLIDE_DOM = null;
     METRIC = m;
     const [a, b] = metricMeta().span;
     if (S.k < a || S.k > b || yearStats(S.k).n === 0) {
@@ -987,40 +1068,180 @@
     S.zero = e.target.checked; S.cfg.mid = null; render();
   });
 
-  /* ---------- 配色面板 ---------- */
-  const CFGF = [['cfgLo', 'lo'], ['cfgMid', 'mid'], ['cfgHi', 'hi']];
-  function syncCfgUI() {
-    for (const [id, key] of CFGF) {
-      const el = document.getElementById(id);
-      if (document.activeElement === el) continue;
-      el.step = METRIC === 'growth' ? '0.1' : METRIC === 'gdp' ? '10' : '100';
-      el.placeholder = key === 'mid' ? '中位数' : '自动';
-      el.value = S.cfg[key] == null ? '' : METRIC === 'growth' ? (S.cfg[key] * 100).toFixed(1) : String(Math.round(S.cfg[key]));
-      const invalid = key === 'lo' ? !(S.cfg[key] == null || S.cfg[key] < SCALE.mid)
-        : key === 'hi' ? !(S.cfg[key] == null || S.cfg[key] > SCALE.mid) : false;
-      el.classList.toggle('bad', invalid);
-    }
-    document.getElementById('cfgClo').value = S.cfg.cLo;
-    document.getElementById('cfgChi').value = S.cfg.cHi;
-    document.querySelectorAll('.cfgunit').forEach(u => {
-      u.textContent = METRIC === 'growth' ? '%' : METRIC === 'gdp' ? '亿元' : '元';
-    });
-    document.getElementById('cfgState').textContent = S.cfg.on ? '自定义' : '自适应';
+  /* ---------- 配色面板：三点拖动条 ---------- */
+  const CFG_THUMBS = [['lo', 'cfsLo', 'cfsLoVal'], ['mid', 'cfsMid', 'cfsMidVal'], ['hi', 'cfsHi', 'cfsHiVal']];
+  const SLIDE_MIN_GAP_FRAC = 0.015;
+  let SLIDE_KEY = '', SLIDE_DOM = null;
+  let cfgDrag = null, cfgRaf = 0;
+
+  function sliderUnit() {
+    return METRIC === 'growth' ? '%' : METRIC === 'gdp' ? '亿元'
+      : METRIC === 'price' ? '元/㎡' : METRIC === 'ratio' ? '年' : '元';
   }
-  for (const [id, key] of CFGF) {
-    document.getElementById(id).addEventListener('input', e => {
-      const v = e.target.value.trim();
-      if (v === '') { S.cfg[key] = null; render(); return; }
-      const num = parseFloat(v);
-      if (!isFinite(num)) return;
-      S.cfg[key] = METRIC === 'growth' ? num / 100 : num;
+  function fmtCfgValue(v) {
+    if (v == null || !isFinite(v)) return '—';
+    if (METRIC === 'growth') return (v * 100).toFixed(1);
+    if (METRIC === 'ratio') return v.toFixed(1);
+    return Math.round(v).toLocaleString('zh-CN');
+  }
+  function cfgStep(dom) {
+    const span = dom.hi - dom.lo;
+    if (METRIC === 'growth') return Math.max(0.0005, span / 100);
+    if (METRIC === 'ratio') return Math.max(0.1, Math.round(span / 100 * 10) / 10);
+    return Math.max(1, Math.round(span / 100));
+  }
+  // 拖动条的域：覆盖当年数据 min–max、自动色阶与已有自定义值；同一指标/年份内只扩不缩，
+  // 这样用户把把手拖到数据范围外之后，下一次拖动不会把把手弹回原域。
+  function sliderDomain(st) {
+    const auto = autoScale(st);
+    let lo, hi;
+    if (st.rows.length) {
+      lo = Math.min(st.rows[st.rows.length - 1].g, auto.lo);
+      hi = Math.max(st.rows[0].g, auto.hi);
+    } else {
+      lo = auto.lo; hi = auto.hi;
+    }
+    const pad = Math.max((hi - lo) * 0.08, Math.abs(hi || 1) * 0.0011);
+    lo -= pad; hi += pad;
+    if (isLevel()) lo = Math.max(0, lo);
+    if (S.cfg.lo != null) lo = Math.min(lo, S.cfg.lo);
+    if (S.cfg.mid != null) { lo = Math.min(lo, S.cfg.mid); hi = Math.max(hi, S.cfg.mid); }
+    if (S.cfg.hi != null) hi = Math.max(hi, S.cfg.hi);
+    if (!(hi > lo)) hi = lo + 1;
+    const key = METRIC + ':' + S.k;
+    if (SLIDE_KEY === key && SLIDE_DOM) {
+      lo = Math.min(lo, SLIDE_DOM.lo);
+      hi = Math.max(hi, SLIDE_DOM.hi);
+    }
+    SLIDE_KEY = key;
+    SLIDE_DOM = { lo, hi };
+    return SLIDE_DOM;
+  }
+  const cfgPos = (v, dom) => clamp((v - dom.lo) / (dom.hi - dom.lo), 0, 1) * 100;
+
+  function syncSliderUI() {
+    const track = document.getElementById('cfsTrack');
+    if (!track) return;
+    const st = stats || yearStats(S.k);
+    const dom = sliderDomain(st);
+    const disabled = !(dom.hi > dom.lo) || st.n === 0;
+    const unit = sliderUnit();
+    const vals = { lo: SCALE.lo, mid: SCALE.mid, hi: SCALE.hi };
+    const pLo = cfgPos(vals.lo, dom), pMid = cfgPos(vals.mid, dom), pHi = cfgPos(vals.hi, dom);
+    const band = document.getElementById('cfsBand');
+    if (band) {
+      band.style.background = 'linear-gradient(90deg,' + S.cfg.cLo + ' 0%,' + S.cfg.cLo + ' ' +
+        pLo.toFixed(2) + '%,#f7f7f7 ' + pMid.toFixed(2) + '%,' + S.cfg.cHi + ' ' + pHi.toFixed(2) + '%,' + S.cfg.cHi + ' 100%)';
+    }
+    for (const [key, id, outId] of CFG_THUMBS) {
+      const el = document.getElementById(id);
+      const out = document.getElementById(outId);
+      if (el) {
+        el.style.left = cfgPos(vals[key], dom).toFixed(2) + '%';
+        el.setAttribute('aria-valuemin', dom.lo.toFixed(4));
+        el.setAttribute('aria-valuemax', dom.hi.toFixed(4));
+        el.setAttribute('aria-valuenow', vals[key].toFixed(4));
+        el.setAttribute('aria-valuetext', fmtCfgValue(vals[key]) + unit);
+        el.setAttribute('aria-disabled', disabled ? 'true' : 'false');
+        el.classList.toggle('disabled', disabled);
+      }
+      if (out) out.textContent = disabled ? '—' : fmtCfgValue(vals[key]);
+    }
+    document.querySelectorAll('.cfgunit').forEach(u => { u.textContent = unit; });
+    const state = document.getElementById('cfgState');
+    if (state) state.textContent = S.cfg.on ? '自定义' : '自适应';
+    const empty = document.getElementById('cfsEmpty');
+    if (empty) empty.hidden = !disabled;
+    track.setAttribute('data-disabled', disabled ? '1' : '0');
+  }
+
+  function initCfgFromScale() {
+    if (S.cfg.lo == null || S.cfg.mid == null || S.cfg.hi == null) {
+      S.cfg.lo = SCALE.lo; S.cfg.mid = SCALE.mid; S.cfg.hi = SCALE.hi;
+      S.cfg.on = true;
+    }
+  }
+  function commitCfg(kind, target, dom, immediate) {
+    if (!(dom.hi > dom.lo)) return;
+    const gap = Math.max((dom.hi - dom.lo) * SLIDE_MIN_GAP_FRAC, cfgStep(dom) * 0.5);
+    let lo = S.cfg.lo, mid = S.cfg.mid, hi = S.cfg.hi;
+    if (kind === 'lo') lo = clamp(target, dom.lo, mid - gap);
+    else if (kind === 'mid') mid = clamp(target, lo + gap, hi - gap);
+    else hi = clamp(target, mid + gap, dom.hi);
+    if (isLevel()) {
+      lo = Math.max(0, lo);
+      if (mid <= lo) mid = lo + gap;
+      if (hi <= mid) hi = mid + gap;
+    }
+    S.cfg.lo = lo; S.cfg.mid = mid; S.cfg.hi = hi; S.cfg.on = true;
+    if (immediate) {
+      if (cfgRaf) { cancelAnimationFrame(cfgRaf); cfgRaf = 0; }
       render();
-    });
+    } else if (!cfgRaf) {
+      cfgRaf = requestAnimationFrame(() => { cfgRaf = 0; render(); });
+    }
+  }
+  function cfgTrackValue(clientX, dom) {
+    const track = document.getElementById('cfsTrack');
+    if (!track) return dom.mid;
+    const r = track.getBoundingClientRect();
+    const f = clamp((clientX - r.left) / Math.max(1, r.width), 0, 1);
+    return dom.lo + f * (dom.hi - dom.lo);
+  }
+  function onCfgPointerDown(kind, e) {
+    if (e.button != null && e.button !== 0) return;
+    const st = stats || yearStats(S.k);
+    if (st.n === 0) return;
+    e.preventDefault(); e.stopPropagation();
+    const dom = sliderDomain(st);
+    initCfgFromScale();
+    cfgDrag = { kind, dom, pointerId: e.pointerId };
+    try { e.currentTarget.setPointerCapture(e.pointerId); } catch (_) { /* 老浏览器忽略 */ }
+    document.body.classList.add('cfgdragging');
+    commitCfg(kind, cfgTrackValue(e.clientX, dom), dom, false);
+  }
+  function onCfgPointerMove(e) {
+    if (!cfgDrag) return;
+    if (e.pointerId != null && e.pointerId !== cfgDrag.pointerId) return;
+    e.preventDefault();
+    commitCfg(cfgDrag.kind, cfgTrackValue(e.clientX, cfgDrag.dom), cfgDrag.dom, false);
+  }
+  function onCfgPointerUp() {
+    if (!cfgDrag) return;
+    cfgDrag = null;
+    document.body.classList.remove('cfgdragging');
+  }
+  window.addEventListener('pointermove', onCfgPointerMove, { passive: false });
+  window.addEventListener('pointerup', onCfgPointerUp);
+  window.addEventListener('pointercancel', onCfgPointerUp);
+
+  function onCfgKey(kind, e) {
+    if (!['ArrowLeft', 'ArrowRight', 'ArrowDown', 'ArrowUp', 'Home', 'End'].includes(e.key)) return;
+    const st = stats || yearStats(S.k);
+    if (st.n === 0) return;
+    const dom = sliderDomain(st);
+    initCfgFromScale();
+    const step = cfgStep(dom) * (e.shiftKey ? 10 : 1);
+    const cur = S.cfg[kind];
+    let next = cur;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') next = cur - step;
+    else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') next = cur + step;
+    else if (e.key === 'Home') next = dom.lo;
+    else if (e.key === 'End') next = dom.hi;
+    e.preventDefault(); e.stopPropagation();
+    commitCfg(kind, next, dom, true);
+  }
+  for (const [kind, id] of CFG_THUMBS) {
+    const el = document.getElementById(id);
+    if (!el) continue;
+    el.addEventListener('pointerdown', e => onCfgPointerDown(kind, e));
+    el.addEventListener('keydown', e => onCfgKey(kind, e));
   }
   document.getElementById('cfgClo').addEventListener('input', e => { S.cfg.cLo = e.target.value; render(); });
   document.getElementById('cfgChi').addEventListener('input', e => { S.cfg.cHi = e.target.value; render(); });
   document.getElementById('cfgReset').addEventListener('click', () => {
     S.cfg = { lo: null, mid: null, hi: null, cLo: '#08306b', cHi: '#cb181d', on: false };
+    SLIDE_KEY = ''; SLIDE_DOM = null;
     S.zero = false; document.getElementById('zero').checked = false;
     render();
   });
@@ -1036,6 +1257,7 @@
   document.getElementById('zreset').addEventListener('click', zoomReset);
 
   document.addEventListener('keydown', e => {
+    if (e.target.closest && e.target.closest('[role=slider]')) return;
     if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
     if (e.code === 'Space') { e.preventDefault(); S.playing ? pause() : play(); }
     else if (e.code === 'ArrowRight') { pause(); setYear(S.k + 1); }
