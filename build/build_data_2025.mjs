@@ -2,7 +2,7 @@
  * build_data_2025.mjs —— 生成 data/cities.js（含 2025 年公报补录）
  *
  * 基础数据仍来自 CEIC 解析缓存；GDP / 人均 GDP 的缺口来自
- * build/supplement_2025.json：2025 年公报、面板补录，以及 2024 年面板补录。
+ * build/supplement_2025.json：2025 年公报、面板补录，2022 年 GDP 历史基期补缺，以及 2024 年面板补录。
  * 逐条附来源 URL；estimated=true 的人均 GDP 为 GDP÷年末常住人口推算值。
  * 可重复运行：node build/build_data_2025.mjs
  *
@@ -184,9 +184,13 @@ const payload = {
     gdp: suppGdp + (suppByYear[2025]?.gdp || 0),
     pgdp: suppPgdp + (suppByYear[2025]?.pgdp || 0),
     pgdpEstimated: cities.filter(c => c.pg[K2025] != null && (c.pgEst || []).includes(2025)).length,
-    byYear: { 2024: { gdp: suppByYear[2024]?.gdp || 0, pgdp: suppByYear[2024]?.pgdp || 0, pgdpEstimated: suppByYear[2024]?.pgdpEstimated || 0 }, 2025: suppByYear[2025] || { gdp: 0, pgdp: 0, pgdpEstimated: 0 } },
+    byYear: {
+      2022: { gdp: suppByYear[2022]?.gdp || 0, pgdp: suppByYear[2022]?.pgdp || 0, pgdpEstimated: suppByYear[2022]?.pgdpEstimated || 0 },
+      2024: { gdp: suppByYear[2024]?.gdp || 0, pgdp: suppByYear[2024]?.pgdp || 0, pgdpEstimated: suppByYear[2024]?.pgdpEstimated || 0 },
+      2025: suppByYear[2025] || { gdp: 0, pgdp: 0, pgdpEstimated: 0 },
+    },
     panelSource: PANEL_SOURCE,
-    note: '只补原文/面板可核验值，仅填空值、不覆盖已有历史值；estimated=true 的 pgdp 按当年 GDP÷年末常住人口推算。不插值、不回推。',
+    note: '只补原文/面板可核验值，仅填空值、不覆盖已有历史值；2022 年 5 城 GDP 为第一财经历史基期面板补缺（非新推算）；estimated=true 的 pgdp 按当年 GDP÷年末常住人口推算。不插值、不回推。',
   },
 };
 const js = '/* 自动生成，勿手改。构建脚本 build/build_data_2025.mjs */\nwindow.DATA=' + JSON.stringify(payload) + ';\n';

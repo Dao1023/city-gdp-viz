@@ -656,11 +656,14 @@
       const supp = D.supplement || {};
       const suppCounts = S.k === YEARS.length - 1
         ? { gdp: supp.gdp || 0, pgdp: supp.pgdp || 0, pgdpEstimated: supp.pgdpEstimated || 0 }
-        : (S.k === YEARS.indexOf(2024) ? (supp.byYear || {})[2024] : null);
-      const suppFoot = suppCounts && (METRIC === 'growth' || METRIC === 'gdp' || METRIC === 'pgdp')
+        : (supp.byYear || {})[YEARS[S.k]] || null;
+      const suppFoot = suppCounts && (suppCounts.gdp || suppCounts.pgdp) && (METRIC === 'growth' || METRIC === 'gdp' || METRIC === 'pgdp')
         ? '<div class="src">' + YEARS[S.k] + ' 年补录：GDP ' + suppCounts.gdp + ' 城 · 人均 GDP ' + suppCounts.pgdp + ' 城'
           + (suppCounts.pgdpEstimated ? '（其中 ' + suppCounts.pgdpEstimated + ' 城按 GDP÷常住人口推算）' : '')
           + '；来源为各市统计公报与第一财经城市研究所宏观面板，不插值、不回推。</div>'
+          + (METRIC === 'growth' && S.k === YEARS.length - 1 && (supp.byYear || {})[2022]
+            ? '<div class="src">另由同一面板补齐 5 城 2022 年 GDP 历史基期（非新推算）；2025 年 3 年复合增速覆盖 334 / 335，仅和田地区仍缺。</div>'
+            : '')
         : '';
       const foot = METRIC === 'price'
         ? '<div class="src">口径：年度二手房均价（当年价，观察值 2011–2024，不插值、不回推）。来源：' + houseLink() + '</div>'
@@ -735,6 +738,9 @@
             : sy + ' 年数据由统计公报补充';
         const linkLabel = panel ? '第一财经城市研究所宏观面板' : '查看公报原文';
         src = '<div class="src">' + lead + ' · <a href="' + suppUrl + '" target="_blank" rel="noopener">' + linkLabel + '</a></div>';
+      }
+      if (METRIC === 'growth' && sy === 2025 && c.gdpSrc && c.gdpSrc[2022]) {
+        src += '<div class="src">3 年复合增速的 2022 年 GDP 基期由第一财经城市研究所宏观面板补缺（非新推算） · <a href="' + c.gdpSrc[2022] + '" target="_blank" rel="noopener">逐城来源</a></div>';
       }
     }
     if (!src && METRIC === 'income' && incv != null) {
