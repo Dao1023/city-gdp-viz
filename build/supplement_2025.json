@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-23",
-  "note": "仅收录各市 2025 年国民经济和社会发展统计公报中可直接核验的数值；不做插值、不回推，不把 2024 年值冒充 2025。",
+  "note": "2025年统计公报（HTML + PDF）可核验值；PDF-only 城由嵌入公报 PDF 提取；无文字层或未公布的留空，不插值、不回推。",
   "gdp": {
     "130600": {
       "name": "保定市",
@@ -13,6 +13,12 @@
       "value": 1970.7,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76993.html",
       "note": ""
+    },
+    "131000": {
+      "name": "廊坊市",
+      "value": 4040.5,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73147.html",
+      "note": "2025年统计公报（PDF）地区生产总值；原文：“全市生产总值4040.5亿元”"
     },
     "220400": {
       "name": "辽源市",
@@ -38,17 +44,53 @@
       "url": "https://tjgb.hongheiku.com/djs/69827.html",
       "note": ""
     },
+    "231000": {
+      "name": "牡丹江市",
+      "value": 1094.8,
+      "url": "https://tjgb.hongheiku.com/djs/69727.html",
+      "note": "2025年统计公报（PDF）地区生产总值；原文：“全年地区生产总值1094.8亿元”"
+    },
+    "371400": {
+      "name": "德州市",
+      "value": 4214.6,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/77009.html",
+      "note": "2025年统计公报（PDF）地区生产总值；原文：“全年实现地区生产总值为4214.61亿元”"
+    },
+    "420200": {
+      "name": "黄石市",
+      "value": 2430.3,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74148.html",
+      "note": "2025年统计公报（PDF）地区生产总值；原文：“地区生产总值2430.28亿元”"
+    },
+    "433100": {
+      "name": "湘西土家族苗族自治州",
+      "value": 889.5,
+      "url": "https://tjgb.hongheiku.com/djs/69456.html",
+      "note": "2025年统计公报（PDF）地区生产总值；原文：“全州实现生产总值（GDP）889.5亿元”"
+    },
     "460400": {
       "name": "儋州市",
       "value": 1030.34,
       "url": "https://tjgb.hongheiku.com/djs/69410.html",
       "note": ""
     },
+    "522600": {
+      "name": "黔东南苗族侗族自治州",
+      "value": 1500.2,
+      "url": "https://tjgb.hongheiku.com/djs/70350.html",
+      "note": "2025年统计公报（PDF）地区生产总值；原文：“全州地区生产总值1500.24亿元”"
+    },
     "540100": {
       "name": "拉萨市",
       "value": 1090.99,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71274.html",
       "note": ""
+    },
+    "540300": {
+      "name": "昌都市",
+      "value": 424.9,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72381.html",
+      "note": "2025年统计公报（PDF）地区生产总值；原文：“全市实现地区生产总值424.86亿元”"
     },
     "540400": {
       "name": "林芝市",
@@ -74,11 +116,23 @@
       "url": "https://tjgb.hongheiku.com/djs/69656.html",
       "note": ""
     },
+    "611000": {
+      "name": "商洛市",
+      "value": 823.9,
+      "url": "https://tjgb.hongheiku.com/djs/69703.html",
+      "note": "2025年统计公报（PDF）地区生产总值；原文：“全市实现生产总值823.92亿元”"
+    },
     "650400": {
       "name": "吐鲁番市",
       "value": 668.1,
       "url": "https://tjgb.hongheiku.com/djs/69147.html",
       "note": ""
+    },
+    "654200": {
+      "name": "塔城地区",
+      "value": 1050.5,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/70902.html",
+      "note": "2025年统计公报（PDF）地区生产总值；原文：“全年地区生产总值（GDP）1050.47亿元”"
     }
   },
   "pgdp": {
@@ -87,6 +141,12 @@
       "value": 76926,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72628.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "130200": {
+      "name": "唐山市",
+      "value": 135406,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/80272.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全市人均地区生产总值135406元”"
     },
     "130400": {
       "name": "邯郸市",
@@ -111,6 +171,18 @@
       "value": 49000,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76993.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "130900": {
+      "name": "沧州市",
+      "value": 68450,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73768.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值68450元”"
+    },
+    "131000": {
+      "name": "廊坊市",
+      "value": 74030,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73147.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全市人均生产总值74030元”"
     },
     "140200": {
       "name": "大同市",
@@ -160,6 +232,12 @@
       "url": "https://tjgb.hongheiku.com/djs/69777.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "141100": {
+      "name": "吕梁市",
+      "value": 78070,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/77049.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值78070元”"
+    },
     "150100": {
       "name": "呼和浩特市",
       "value": 117212.9,
@@ -189,6 +267,12 @@
       "value": 272704,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/68884.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "150700": {
+      "name": "呼伦贝尔市",
+      "value": 82147,
+      "url": "https://tjgb.hongheiku.com/djs/68984.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值82147元”"
     },
     "150800": {
       "name": "巴彦淖尔市",
@@ -274,6 +358,18 @@
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75705.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "230600": {
+      "name": "大庆市",
+      "value": 101631,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/77007.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全市人均生产总值101631元”"
+    },
+    "231000": {
+      "name": "牡丹江市",
+      "value": 50567,
+      "url": "https://tjgb.hongheiku.com/djs/69727.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值50567元”"
+    },
     "231200": {
       "name": "绥化市",
       "value": 37522,
@@ -291,6 +387,12 @@
       "value": 110777,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74173.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "320700": {
+      "name": "连云港市",
+      "value": 105667,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72383.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全市人均地区生产总值105667元”"
     },
     "320800": {
       "name": "淮安市",
@@ -376,11 +478,35 @@
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74384.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "341300": {
+      "name": "宿州市",
+      "value": 48820,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76919.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值48820元”"
+    },
+    "341600": {
+      "name": "亳州市",
+      "value": 54182,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76917.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值54182元”"
+    },
+    "350300": {
+      "name": "莆田市",
+      "value": 112281,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74628.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值112281元”"
+    },
     "350400": {
       "name": "三明市",
       "value": 104232,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74141.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "350600": {
+      "name": "漳州市",
+      "value": 121144,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/68551.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值121144元”"
     },
     "350700": {
       "name": "南平市",
@@ -405,6 +531,12 @@
       "value": 71220,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76987.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "360400": {
+      "name": "九江市",
+      "value": 94544,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75210.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全市人均地区生产总值94544元”"
     },
     "360500": {
       "name": "新余市",
@@ -478,6 +610,12 @@
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72753.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "410800": {
+      "name": "焦作市",
+      "value": 71221,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76031.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值71221元”"
+    },
     "410900": {
       "name": "濮阳市",
       "value": 57294,
@@ -489,6 +627,12 @@
       "value": 82348,
       "url": "https://tjgb.hongheiku.com/djs/70401.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "411100": {
+      "name": "漯河市",
+      "value": 83538,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73864.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均生产总值83538元”"
     },
     "411200": {
       "name": "三门峡市",
@@ -532,6 +676,12 @@
       "url": "https://tjgb.hongheiku.com/djs/69469.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "420900": {
+      "name": "孝感市",
+      "value": 81723,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72755.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值为81723元”"
+    },
     "421000": {
       "name": "荆州市",
       "value": 72745,
@@ -561,6 +711,12 @@
       "value": 76944.04,
       "url": "https://tjgb.hongheiku.com/djs/69828.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "430300": {
+      "name": "湘潭市",
+      "value": 114779,
+      "url": "https://tjgb.hongheiku.com/djs/69668.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值114779元”"
     },
     "430400": {
       "name": "衡阳市",
@@ -622,11 +778,23 @@
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72654.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "440400": {
+      "name": "珠海市",
+      "value": 180700,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75807.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值18.07万元，比上年增长1.7%”（18.07万元=180700元）"
+    },
     "440500": {
       "name": "汕头市",
       "value": 54227,
       "url": "https://tjgb.hongheiku.com/djs/70119.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "440700": {
+      "name": "江门市",
+      "value": 88983,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72249.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值88983元”"
     },
     "440800": {
       "name": "湛江市",
@@ -645,6 +813,12 @@
       "value": 72107,
       "url": "https://tjgb.hongheiku.com/djs/76602.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "441300": {
+      "name": "惠州市",
+      "value": 103392,
+      "url": "https://tjgb.hongheiku.com/djs/70333.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值103392元”"
     },
     "441500": {
       "name": "汕尾市",
@@ -675,6 +849,18 @@
       "value": 93980,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72825.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "445200": {
+      "name": "揭阳市",
+      "value": 44924,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75011.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值44924元”"
+    },
+    "445300": {
+      "name": "云浮市",
+      "value": 56190,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/70512.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全市人均地区生产总值56190元”"
     },
     "450100": {
       "name": "南宁市",
@@ -832,6 +1018,12 @@
       "url": "https://tjgb.hongheiku.com/djs/70041.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "510500": {
+      "name": "泸州市",
+      "value": 70831,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72583.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值70831元”"
+    },
     "510900": {
       "name": "遂宁市",
       "value": 72871,
@@ -856,17 +1048,41 @@
       "url": "https://tjgb.hongheiku.com/djs/70079.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "511700": {
+      "name": "达州市",
+      "value": 56807,
+      "url": "https://tjgb.hongheiku.com/djs/70413.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值56807元”"
+    },
+    "511900": {
+      "name": "巴中市",
+      "value": 35316,
+      "url": "https://tjgb.hongheiku.com/djs/69211.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值35316元”"
+    },
     "520100": {
       "name": "贵阳市",
       "value": 90995,
       "url": "https://tjgb.hongheiku.com/djs/70165.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "520200": {
+      "name": "六盘水市",
+      "value": 58558,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71810.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值58558元”"
+    },
     "520400": {
       "name": "安顺市",
       "value": 49885,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72274.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "520500": {
+      "name": "毕节市",
+      "value": 38415,
+      "url": "https://tjgb.hongheiku.com/djs/69722.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均生产总值38415元”"
     },
     "520600": {
       "name": "铜仁市",
@@ -879,6 +1095,12 @@
       "value": 51657,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74168.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "522600": {
+      "name": "黔东南苗族侗族自治州",
+      "value": 40213,
+      "url": "https://tjgb.hongheiku.com/djs/70350.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全州人均生产总值40213元”"
     },
     "522700": {
       "name": "黔南布依族苗族自治州",
@@ -976,11 +1198,23 @@
       "url": "https://tjgb.hongheiku.com/djs/70012.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "540300": {
+      "name": "昌都市",
+      "value": 55138,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72381.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值55138元，同比增长5.9%”（清理 PDF 页码夹注）"
+    },
     "540500": {
       "name": "山南市",
       "value": 91975,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71854.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "610100": {
+      "name": "西安市",
+      "value": 105308,
+      "url": "https://tjgb.hongheiku.com/djs/70571.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值达到105308元”"
     },
     "610300": {
       "name": "宝鸡市",
@@ -1012,6 +1246,12 @@
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72641.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "611000": {
+      "name": "商洛市",
+      "value": 41025,
+      "url": "https://tjgb.hongheiku.com/djs/69703.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均生产总值41025元”"
+    },
     "620100": {
       "name": "兰州市",
       "value": 87841,
@@ -1042,17 +1282,35 @@
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76046.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "620600": {
+      "name": "武威市",
+      "value": 56766,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73126.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值56766元”"
+    },
     "620700": {
       "name": "张掖市",
       "value": 67033,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73062.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "620800": {
+      "name": "平凉市",
+      "value": 42820,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76542.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值42820元”"
+    },
     "620900": {
       "name": "酒泉市",
       "value": 105652,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76062.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "621000": {
+      "name": "庆阳市",
+      "value": 58436,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73103.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值58436元”"
     },
     "621100": {
       "name": "定西市",
@@ -1102,6 +1360,12 @@
       "url": "https://tjgb.hongheiku.com/djs/69491.html",
       "note": "2025年统计公报人均地区生产总值"
     },
+    "640200": {
+      "name": "石嘴山市",
+      "value": 78612,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/69208.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“人均地区生产总值78612元”"
+    },
     "640300": {
       "name": "吴忠市",
       "value": 67871,
@@ -1131,15 +1395,98 @@
       "value": 172160,
       "url": "https://tjgb.hongheiku.com/djs/69987.html",
       "note": "2025年统计公报人均地区生产总值"
+    },
+    "654200": {
+      "name": "塔城地区",
+      "value": 94073,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/70902.html",
+      "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全年人均地区生产总值94073元”"
     }
   },
   "income": {
+    "230600": {
+      "name": "大庆市",
+      "value": 44253,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/77007.html",
+      "note": "2025年统计公报（PDF）：城镇 49430 元、农村 21888 元，按同篇城镇化率 75.62% 加权，×1.036 口径校准；估算值"
+    },
+    "231000": {
+      "name": "牡丹江市",
+      "value": 37811.1,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/djs/69727.html",
+      "note": "2025年统计公报（PDF）：城镇 41757 元、农村 29381 元，按同篇城镇化率 57.5% 加权，×1.036 口径校准；估算值"
+    },
+    "360400": {
+      "name": "九江市",
+      "value": 43325.3,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75210.html",
+      "note": "2025年统计公报（PDF）：城镇 51298 元、农村 24171 元，按同篇城镇化率 65.06% 加权，×1.036 口径校准；估算值"
+    },
+    "510500": {
+      "name": "泸州市",
+      "value": 38755.8,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72583.html",
+      "note": "2025年统计公报（PDF）：城镇 49687 元、农村 22342 元，按同篇城镇化率 55.1% 加权，×1.036 口径校准；估算值"
+    },
+    "520200": {
+      "name": "六盘水市",
+      "value": 33333.2,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71810.html",
+      "note": "2025年统计公报（PDF）：城镇 44841 元、农村 17437 元，按同篇城镇常住人口163.2万占53.78%加权，×1.036 口径校准；估算值"
+    },
+    "520500": {
+      "name": "毕节市",
+      "value": 34550.1,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/djs/69722.html",
+      "note": "2025年统计公报（PDF）：城镇 43890 元、农村 16297 元，同篇未公布城镇化率，沿用现有估算的全国公报样本中位 61.8% 补全加权，×1.036 口径校准；估算值"
+    },
+    "522600": {
+      "name": "黔东南苗族侗族自治州",
+      "value": 31225.1,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/djs/70350.html",
+      "note": "2025年统计公报（PDF）：城镇 44151 元、农村 16213 元，按同篇城镇常住人口占比49.85%加权，×1.036 口径校准；估算值"
+    },
+    "540300": {
+      "name": "昌都市",
+      "value": 30134.7,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72381.html",
+      "note": "2025年统计公报（PDF）：城镇 51090 元、农村 20866 元，按同篇城镇常住人口21万/常住人口77.2万=27.20%加权，×1.036 口径校准；估算值"
+    },
     "620400": {
       "name": "白银市",
       "value": 34271.8,
       "estimated": true,
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72970.html",
       "note": "公报城镇 44040 元、农村 15700 元，按城镇化率 61.33% 加权，×1.036 口径校准；估算值"
+    },
+    "620600": {
+      "name": "武威市",
+      "value": 32864.3,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73126.html",
+      "note": "2025年统计公报（PDF）：城镇 41856 元、农村 19730 元，按同篇城镇化率 54.2% 加权，×1.036 口径校准；估算值"
+    },
+    "621000": {
+      "name": "庆阳市",
+      "value": 29927.5,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73103.html",
+      "note": "2025年统计公报（PDF）：城镇 43673 元、农村 15223 元，按同篇城镇化率 48.03% 加权，×1.036 口径校准；估算值"
+    },
+    "640200": {
+      "name": "石嘴山市",
+      "value": 42301.7,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/69208.html",
+      "note": "2025年统计公报（PDF）：城镇 44677 元、农村 23607 元，按同篇城镇化率 81.75% 加权，×1.036 口径校准；估算值"
     }
   }
 }

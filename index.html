@@ -47,7 +47,7 @@
     </button>
     <div class="yearbox">
       <div id="yearbig" class="yearbig">2025</div>
-      <div class="yearhint" id="yearhint">311 个城市有数据（2023–2025 复合）</div>
+      <div class="yearhint" id="yearhint">319 个城市有数据（2023–2025 复合）</div>
     </div>
     <div class="sliderwrap">
       <input id="slider" type="range" min="5" max="35" step="1" value="35" aria-label="年份">
@@ -70,7 +70,7 @@
       <div class="lg-title" id="lgtitle">2025 年 3 年复合增速</div>
       <svg id="lgbar" viewBox="0 0 240 12" preserveAspectRatio="none"></svg>
       <div class="lg-scale"><span id="lgleft">0%</span><span id="lgright">10%</span></div>
-      <div class="lg-note" id="lgnote">中点 4.8%（= 当年 311 城中位数，半幅自适应）</div>
+      <div class="lg-note" id="lgnote">中点 5%（= 当年 319 城中位数，半幅自适应）</div>
       <div class="lg-nodata"><i></i>阿里地区、三沙市：无公开年度序列</div>
     </div>
     <div class="tip" id="tip" hidden></div>
@@ -162,14 +162,14 @@
     <li><strong>异常值</strong>：两类观测按缺失处理——名义增速绝对值超过 60% 的跳变（21 个，如保定 1995 +315%、
       拉萨 1999 +320%）；以及与前后两年都衔接不上的单年数值（如宝鸡 2024 只有相邻年份的一半，会同时造出
       −53% 和 +114% 两个假信号）。地图留白、折线断开，绝不为了好看去补数。</li>
-    <li><strong>2025</strong>：GDP 总量 313 城、人均 GDP 164 城、人均可支配收入 307 城有数；其中部分为统计公报补录，均为当年公开值，不插值、不回推，仅作参考。</li>
+    <li><strong>2025</strong>：GDP 总量 322 城、人均 GDP 200 城、人均可支配收入 318 城有数；其中部分为统计公报补录（含嵌入 PDF 公报），均为当年公开值，不插值、不回推，仅作参考。</li>
     <li><strong>GDP 总量 / 人均 GDP</strong>：总量为当年价，1995–2025；人均 GDP 来自 CEIC《地级市人均GDP》面板，
-      2001 年起覆盖 261 城，2005–2024 多数年份为 262–289 城，2025 年另有 164 城由各市统计公报补录。两者均不插值，缺年留灰。</li>
+      2001 年起覆盖 261 城，2005–2024 多数年份为 262–289 城，2025 年另有 200 城由各市统计公报补录（含嵌入 PDF 公报）。两者均不插值，缺年留灰。</li>
     <li><strong>人均可支配收入</strong>：全体居民口径，2016–2025，当年价，单位元。主来源为第一财经城市研究所
       337 城宏观面板（与各市统计公报直报值核对一致）；面板缺年而公报有直报的，用各市统计公报补齐
       （2013–2023 抓取自 tjcn.org 地级市公报库，2024–2025 抓取自红黑统计公报库）；同一篇公报只有城镇、农村
       分口径的，按当年常住人口城镇化率加权估算，并以 1.036 校准系数对齐“全体居民”口径。直报与估算均在卡片
-      标注来源，未覆盖的年份留灰，不跨年插值。各年覆盖 297–323 / 335 城（2025 年 307 城）；2013–2015 年“全体居民”直报城市
+      标注来源，未覆盖的年份留灰，不跨年插值。各年覆盖 297–323 / 335 城（2025 年 318 城）；2013–2015 年“全体居民”直报城市
       过少（不足 120 城），未纳入本图层。</li>
     <li><strong>房价</strong>：年度二手房均价（元/㎡，当年价）的<strong>观察值</strong>，2011–2024，不插值、不回推。
       来源为 Lucewood/Git- 公开统计快照，原始汇编为聚汇数据年度二手房均价。2011–2015 年仅 20–63 城有观测，
@@ -184,8 +184,8 @@
   </ul>
 </footer>
 
-<script src="data/cities.js?v=15"></script>
-<script src="data/income.js?v=2"></script>
+<script src="data/cities.js?v=16"></script>
+<script src="data/income.js?v=3"></script>
 <script src="data/house.js?v=1"></script>
 <script src="data/y2026.js?v=1"></script>
 <script src="data/geo.js?v=14"></script>
