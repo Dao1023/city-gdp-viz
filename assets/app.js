@@ -99,6 +99,87 @@
   }
   const growthOf = (id, k) => (S.win === 1 ? gRaw : cagrSeries(S.win)).get(id)[k];
 
+  /* ---------- 指标 ---------- */
+  const INCOME = window.INCOME || { cities: {}, refs: [] };
+  const incomeArr = new Map(Object.entries(INCOME.cities || {}).map(([id, o]) => [id, o.v || []]));
+  const METRICS = {
+    growth: {
+      name: 'GDP 增速', short: '增速', level: false, chartTitle: '增速轨迹',
+      chartHint: '悬停任意城市即可加入对比；点击锁定，最多 6 条。黑线为全国样本增速。',
+      rankTitle: '当年增速', legendName: '名义增速', bigUnit: '',
+      span: [START, END],
+    },
+    gdp: {
+      name: 'GDP 总量', short: '总量', level: true, unit: '亿元',
+      chartTitle: 'GDP 总量轨迹',
+      chartHint: '悬停任意城市即可加入对比；点击锁定，最多 6 条。黑线为当年样本中位数。',
+      rankTitle: '当年总量', legendName: 'GDP 总量（亿元）', bigUnit: '亿元',
+      span: [START, END],
+    },
+    pgdp: {
+      name: '人均 GDP', short: '人均GDP', level: true, unit: '元/人',
+      chartTitle: '人均 GDP 轨迹',
+      chartHint: '悬停任意城市即可加入对比；点击锁定，最多 6 条。黑线为当年样本中位数。',
+      rankTitle: '当年人均 GDP', legendName: '人均 GDP（元）', bigUnit: '元',
+      span: [YEARS.indexOf(2001), YEARS.indexOf(2024)],
+    },
+    income: {
+      name: '人均可支配收入', short: '收入', level: true, unit: '元/人',
+      chartTitle: '人均可支配收入轨迹',
+      chartHint: '悬停任意城市即可加入对比；点击锁定，最多 6 条。黑线为当年样本中位数。',
+      rankTitle: '当年人均可支配收入', legendName: '人均可支配收入（元）', bigUnit: '元',
+      span: [YEARS.indexOf(2016), END],
+    },
+  };
+  const METRIC_ORDER = ['growth', 'gdp', 'pgdp', 'income'];
+  let METRIC = 'growth';
+  const metricMeta = () => METRICS[METRIC];
+  const isLevel = () => metricMeta().level;
+
+  function valOf(id, k) {
+    if (METRIC === 'growth') return growthOf(id, k);
+    if (METRIC === 'gdp') return byId.get(id).v[k];
+    if (METRIC === 'pgdp') return (pgArr.get(id) || [])[k];
+    return (incomeArr.get(id) || [])[k];
+  }
+  const fmtInt = v => Math.round(v).toLocaleString('zh-CN');
+  function fmtValue(v) {
+    if (v == null) return '—';
+    if (METRIC === 'growth') return pct(v);
+    if (METRIC === 'gdp') return gdpText(v);
+    return fmtInt(v) + ' 元';
+  }
+  function fmtShort(v) {
+    if (v == null) return '—';
+    if (METRIC === 'growth') return pct0(v);
+    if (METRIC === 'gdp') return gdpText(v).replace(' ', '');
+    return v >= 10000 ? (v / 10000).toFixed(1) + '万' : fmtInt(v);
+  }
+  function fmtLegend(v) {
+    if (v == null) return '—';
+    if (METRIC === 'growth') return pct0(v);
+    if (METRIC === 'gdp') return gdpText(v).replace(' ', '');
+    return fmtInt(v);
+  }
+  function fmtBig(v) {
+    if (v == null) return '—';
+    if (METRIC === 'growth') return pct(v);
+    return fmtInt(v);
+  }
+  function fmtAxis(v) {
+    if (METRIC === 'growth') return Math.round(v * 100) + '%';
+    if (METRIC === 'gdp') return v >= 10000 ? (v / 10000).toFixed(v % 10000 === 0 ? 0 : 1) + ' 万亿' : Math.round(v) + ' 亿';
+    return v >= 10000 ? (v / 10000).toFixed(1) + ' 万' : fmtInt(v);
+  }
+  function incomeInfo(id, k) {
+    const o = INCOME.cities && INCOME.cities[id];
+    return o ? { method: (o.m || [])[k] ?? 0, ref: (o.r || [])[k] } : { method: 0, ref: null };
+  }
+  function incomeNote(id, k) {
+    const m = incomeInfo(id, k).method;
+    return m === 1 ? '公报/数据库直报' : m === 2 ? '城乡加权估算' : '';
+  }
+
   /* ---------- 色阶（两端可配置） ---------- */
   const NODATA = '#e9e9e6';
   const MID = [247, 247, 247];
@@ -112,13 +193,25 @@
     const cfg = S.cfg;
     cfg.on = cfg.lo != null || cfg.mid != null || cfg.hi != null;
     const med = st.med == null ? 0 : st.med;
-    const mid = cfg.mid != null ? cfg.mid : (S.zero ? 0 : med);
-    // 自适应半幅：以当年 90 分位到中位数的距离为准，保证每一帧都能用满色阶
-    const auto = S.zero ? 0.15 : Math.max(0.02, Math.min(0.25, (st.q90 == null ? 0.1 : st.q90) - med));
-    let lo = cfg.lo != null ? cfg.lo : (S.zero ? -0.10 : mid - auto);
+    if (!isLevel()) {
+      const mid = cfg.mid != null ? cfg.mid : (S.zero ? 0 : med);
+      // 自适应半幅：以当年 90 分位到中位数的距离为准，保证每一帧都能用满色阶
+      const auto = S.zero ? 0.15 : Math.max(0.02, Math.min(0.25, (st.q90 == null ? 0.1 : st.q90) - med));
+      let lo = cfg.lo != null ? cfg.lo : (S.zero ? -0.10 : mid - auto);
+      let hi = cfg.hi != null ? cfg.hi : mid + auto;
+      if (!(lo < mid)) lo = mid - 0.002;   // 中点必须严格落在两端之间，否则色阶会反向
+      if (!(hi > mid)) hi = mid + 0.002;
+      SCALE = { lo, mid, hi };
+      return;
+    }
+    // 水平指标沿用同一套红蓝中位色阶，半幅按当年 90 分位与中位数之差（元/亿元）计算
+    const mid = cfg.mid != null ? cfg.mid : med;
+    const auto = Math.max(1, st.q90 == null ? Math.abs(mid) * 0.3 : Math.abs(st.q90 - med));
+    let lo = cfg.lo != null ? cfg.lo : Math.max(0, mid - auto);
     let hi = cfg.hi != null ? cfg.hi : mid + auto;
-    if (!(lo < mid)) lo = mid - 0.002;   // 中点必须严格落在两端之间，否则色阶会反向
-    if (!(hi > mid)) hi = mid + 0.002;
+    if (!(lo < mid)) lo = Math.max(0, mid - Math.max(1, mid * 0.02));
+    if (!(lo < mid)) lo = mid - 1;
+    if (!(hi > mid)) hi = mid + 1;
     SCALE = { lo, mid, hi };
   }
   function colorAt(v) {
@@ -137,7 +230,7 @@
   function yearStats(k) {
     const rows = [];
     for (const c of CITIES) {
-      const g = growthOf(c.i, k);
+      const g = valOf(c.i, k);
       if (g == null) continue;
       rows.push({ c, g });
     }
@@ -147,9 +240,9 @@
     // gs 是降序的：10 分位在尾部、90 分位在头部，用来给每年的色阶定自适应跨度
     const q10 = gs.length ? gs[Math.floor(0.90 * (gs.length - 1))] : null;
     const q90 = gs.length ? gs[Math.floor(0.10 * (gs.length - 1))] : null;
-    let sum = 0, n = 0;
-    for (const c of CITIES) { const v = c.v[k]; if (v != null) { sum += v; n++; } }
-    return { rows, med, q10, q90, n, sum, min: rows[rows.length - 1], max: rows[0] };
+    let sum = 0;
+    for (const c of CITIES) { const v = c.v[k]; if (v != null) sum += v; }
+    return { rows, med, q10, q90, n: rows.length, sum, min: rows[rows.length - 1], max: rows[0] };
   }
 
   /* ---------- 地图 ---------- */
@@ -264,11 +357,18 @@
 
   const tip = document.getElementById('tip');
   function showTip(id) {
-    const k = S.k, g = growthOf(id, k), c = byId.get(id);
+    const k = S.k, v = valOf(id, k), c = byId.get(id);
     if (!c) return;
-    const span = S.win > 1 ? YEARS[Math.max(0, k - S.win + 1)] + '–' + YEARS[k] + ' 复合' : YEARS[k] + ' 年';
-    tip.innerHTML = '<b>' + c.n + '</b><div class="tv">' + (g == null ? '无数据' : pct(g)) + '</div>' +
-      '<div class="tm">' + span + ' · GDP ' + gdpText(c.v[k]) + '</div>';
+    let sub;
+    if (!isLevel()) {
+      const span = S.win > 1 ? YEARS[Math.max(0, k - S.win + 1)] + '–' + YEARS[k] + ' 复合' : YEARS[k] + ' 年';
+      sub = span + ' · GDP ' + gdpText(c.v[k]);
+    } else {
+      const note = METRIC === 'income' ? incomeNote(id, k) : '';
+      sub = YEARS[k] + ' 年 · ' + metricMeta().name + (note ? ' · ' + note : '');
+    }
+    tip.innerHTML = '<b>' + c.n + '</b><div class="tv">' + (v == null ? '无数据' : fmtValue(v)) + '</div>' +
+      '<div class="tm">' + sub + '</div>';
     tip.hidden = false;
   }
   function hideTip() { tip.hidden = true; }
@@ -302,20 +402,35 @@
   function render() {
     stats = yearStats(S.k);
     resolveScale(stats);
+    const meta = metricMeta();
 
-    for (const [id, p] of pathOf) p.setAttribute('fill', colorAt(growthOf(id, S.k)));
+    for (const [id, p] of pathOf) p.setAttribute('fill', colorAt(valOf(id, S.k)));
     highlightMap();
 
     // 年份 / 窗口 UI
     const w0 = Math.max(0, S.k - S.win + 1);
     document.getElementById('yearbig').textContent = YEARS[S.k];
     document.getElementById('yearhint').textContent = stats.n + ' 个城市有数据' +
-      (S.win > 1 ? '（' + YEARS[w0] + '–' + YEARS[S.k] + ' 复合）' : '');
-    document.getElementById('slider').value = S.k;
+      (!meta.level && S.win > 1 ? '（' + YEARS[w0] + '–' + YEARS[S.k] + ' 复合）' : '');
+    const sliderEl = document.getElementById('slider');
+    sliderEl.min = meta.span[0];
+    sliderEl.max = meta.span[1];
+    sliderEl.value = S.k;
+    renderTicks();
     document.getElementById('winN').textContent = S.win;
-    document.getElementById('winrange').textContent = S.win > 1
+    document.getElementById('winrange').textContent = !meta.level && S.win > 1
       ? YEARS[w0] + '–' + YEARS[S.k] + ' · 复合'
       : '逐年';
+    // 窗口和“以 0 为中点”只对增速有意义
+    document.querySelector('.winctl').hidden = meta.level;
+    const zeroCtl = document.querySelector('.zeroctl');
+    if (zeroCtl) zeroCtl.hidden = meta.level;
+    for (const btn of document.querySelectorAll('.metricbtn')) {
+      const on = btn.dataset.metric === METRIC;
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    mapSvg.setAttribute('aria-label', YEARS[S.k] + ' 年各市' + meta.name + '地图');
 
     renderKPI();
     renderLegend();
@@ -330,12 +445,24 @@
     const el = document.getElementById('kpis');
     const med = stats.med, mx = stats.max;
     const w0 = Math.max(0, S.k - S.win + 1);
-    el.innerHTML = [
-      ['年份', YEARS[S.k], S.k === END ? '2025 为初核值，仅 263 城' : '口径：名义增速'],
-      ['覆盖', stats.n + ' / ' + CITIES.length, '样本合计 GDP ' + gdpText(stats.sum)],
-      ['中位增速', med == null ? '—' : pct(med), S.win > 1 ? S.win + ' 年复合 · ' + YEARS[w0] + '–' + YEARS[S.k] : '当年中位数'],
-      ['最快', mx ? pct(mx.g) : '—', mx ? mx.c.n + ' · ' + mx.c.p : ''],
-    ].map(([k, v, s]) => '<div class="kpi"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="s">' + s + '</div></div>').join('');
+    const meta = metricMeta();
+    let cells;
+    if (!meta.level) {
+      cells = [
+        ['年份', YEARS[S.k], S.k === END ? '2025 为初核值，仅 263 城' : '口径：名义增速'],
+        ['覆盖', stats.n + ' / ' + CITIES.length, '占全部地级单元 ' + Math.round(stats.n / CITIES.length * 100) + '%'],
+        ['中位增速', med == null ? '—' : pct(med), S.win > 1 ? S.win + ' 年复合 · ' + YEARS[w0] + '–' + YEARS[S.k] : '当年中位数'],
+        ['最快', mx ? pct(mx.g) : '—', mx ? mx.c.n + ' · ' + mx.c.p : ''],
+      ];
+    } else {
+      cells = [
+        ['年份', YEARS[S.k], METRIC === 'income' ? '全体居民 · 当年价' : '当年价 · ' + meta.unit],
+        ['覆盖', stats.n + ' / ' + CITIES.length, '占全部地级单元 ' + Math.round(stats.n / CITIES.length * 100) + '%'],
+        [meta.short + '中位数', med == null ? '—' : fmtValue(med), '当年中位数'],
+        [meta.short + '最高', mx ? fmtValue(mx.g) : '—', mx ? mx.c.n + ' · ' + mx.c.p : ''],
+      ];
+    }
+    el.innerHTML = cells.map(([k, v, s]) => '<div class="kpi"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="s">' + s + '</div></div>').join('');
   }
 
   function renderLegend() {
@@ -346,12 +473,25 @@
       const v = L.lo + (L.hi - L.lo) * (i / (N - 1));
       bar.appendChild(svgEl('rect', { x: (i * w).toFixed(2), y: 0, width: (w + .4).toFixed(2), height: 12, fill: colorAt(v) }));
     }
-    document.getElementById('lgtitle').textContent = YEARS[S.k] + ' 年' +
-      (S.win > 1 ? ' ' + S.win + ' 年复合增速' : '名义增速');
-    document.getElementById('lgleft').textContent = pct0(L.lo);
-    document.getElementById('lgright').textContent = pct0(L.hi);
-    document.getElementById('lgnote').textContent = '中点 ' + pct0(L.mid) +
+    const meta = metricMeta();
+    document.getElementById('lgtitle').textContent = !meta.level
+      ? YEARS[S.k] + ' 年' + (S.win > 1 ? ' ' + S.win + ' 年复合增速' : '名义增速')
+      : YEARS[S.k] + ' 年 ' + meta.legendName;
+    document.getElementById('lgleft').textContent = fmtLegend(L.lo);
+    document.getElementById('lgright').textContent = fmtLegend(L.hi);
+    document.getElementById('lgnote').textContent = '中点 ' + fmtLegend(L.mid) +
       (S.cfg.on ? '（自定义）' : '（= 当年 ' + stats.n + ' 城中位数，半幅自适应）');
+    const nodata = document.querySelector('.lg-nodata');
+    if (nodata) {
+      const label = METRIC === 'growth'
+        ? '阿里地区、三沙市：无公开年度序列'
+        : METRIC === 'pgdp'
+          ? (S.k > YEARS.indexOf(2024) ? '2025 年暂无数据 · 灰色为缺数据' : '灰色为当年无数据')
+          : METRIC === 'income'
+            ? '灰色：当年未发布或未覆盖（' + YEARS[S.k] + ' 年 ' + stats.n + ' 城）'
+            : '灰色为当年无数据';
+      nodata.innerHTML = '<i></i>' + label;
+    }
   }
 
   /* ---------- 排行 ---------- */
@@ -360,13 +500,17 @@
     const top = stats.rows.slice(0, 5);
     const bot = stats.rows.slice(-3).reverse();
     const maxAbs = Math.max(0.01, ...stats.rows.slice(0, 5).map(r => Math.abs(r.g)));
+    const meta = metricMeta();
+    const rankTitle = document.getElementById('rankTitle');
+    if (rankTitle) rankTitle.textContent = meta.rankTitle;
     const row = (r) => {
       const w = clamp(Math.abs(r.g) / maxAbs, 0, 1) * 100;
-      const col = r.g >= 0 ? '#cb181d' : '#2171b5';
-      return '<div class="rk' + (r.g < 0 ? ' neg' : '') + (S.pinned.includes(r.c.i) ? ' pin' : '') + '" data-id="' + r.c.i + '">' +
+      const above = meta.level ? (stats.med != null && r.g >= stats.med) : r.g >= 0;
+      const col = above ? '#cb181d' : '#2171b5';
+      return '<div class="rk' + (r.g < 0 ? ' neg' : '') + (S.pinned.includes(r.c.i) ? ' pin' : '') + '" data-id="' + r.c.i + '" title="' + fmtValue(r.g) + '">' +
         '<span class="nm" title="' + r.c.p + r.c.n + '">' + r.c.n + '</span>' +
         '<span class="bar"><i style="width:' + w + '%;background:' + col + '"></i></span>' +
-        '<span class="val">' + pct0(r.g) + '</span></div>';
+        '<span class="val">' + fmtShort(r.g) + '</span></div>';
     };
     box.innerHTML = top.map(row).join('') +
       '<div style="height:1px;background:#e2e2e2;margin:6px 0"></div>' +
@@ -382,35 +526,63 @@
   /* ---------- 卡片 ---------- */
   function renderCard(id) {
     const el = document.getElementById('card');
+    const meta = metricMeta();
     if (!id || !byId.has(id)) {
       const m = stats;
+      const rows = [
+        '<div class="row"><span>有数据城市</span><b>' + m.n + ' 个</b></div>',
+        meta.level
+          ? '<div class="row"><span>' + meta.short + '中位数</span><b>' + (m.med == null ? '—' : fmtValue(m.med)) + '</b></div>'
+          : '<div class="row"><span>增速中位数</span><b>' + (m.med == null ? '—' : pct(m.med)) + '</b></div>',
+        '<div class="row"><span>' + (meta.level ? '最高' : '最快') + '</span><b>' + (m.max ? m.max.c.n + ' ' + fmtShort(m.max.g) : '—') + '</b></div>',
+        '<div class="row"><span>' + (meta.level ? '最低' : '最慢') + '</span><b>' + (m.min ? m.min.c.n + ' ' + fmtShort(m.min.g) : '—') + '</b></div>',
+        meta.level
+          ? '<div class="row"><span>数据覆盖率</span><b>' + Math.round(m.n / CITIES.length * 100) + '%</b></div>'
+          : '<div class="row"><span>样本合计 GDP</span><b>' + gdpText(m.sum) + '</b></div>',
+      ].join('');
       el.innerHTML = '<div class="cn">' + YEARS[S.k] + ' 年的中国城市</div>' +
-        '<div class="cp">把鼠标移到地图上，或点右侧排行里的城市</div>' +
-        '<div class="rows">' +
-        '<div class="row"><span>有数据城市</span><b>' + m.n + ' 个</b></div>' +
-        '<div class="row"><span>增速中位数</span><b>' + (m.med == null ? '—' : pct(m.med)) + '</b></div>' +
-        '<div class="row"><span>最快</span><b>' + (m.max ? m.max.c.n + ' ' + pct0(m.max.g) : '—') + '</b></div>' +
-        '<div class="row"><span>最慢</span><b>' + (m.min ? m.min.c.n + ' ' + pct0(m.min.g) : '—') + '</b></div>' +
-        '<div class="row"><span>样本合计 GDP</span><b>' + gdpText(m.sum) + '</b></div>' +
-        '</div>';
+        '<div class="cp">' + meta.name + ' · 把鼠标移到地图上，或点右侧排行里的城市</div>' +
+        '<div class="rows">' + rows + '</div>';
       return;
     }
     const c = byId.get(id), k = S.k;
-    const g = growthOf(id, k), gPrev = growthOf(id, k - 1);
+    const v = valOf(id, k), vPrev = valOf(id, k - 1);
     const pgv = (pgArr.get(id) || [])[k];
+    const incv = (incomeArr.get(id) || [])[k];
+    const info = incomeInfo(id, k);
     const rank = stats.rows.findIndex(r => r.c.i === id) + 1;
-    const totRank = CITIES.filter(x => x.v[k] != null).sort((a, b) => b.v[k] - a.v[k]).findIndex(x => x.i === id) + 1;
+    const gdpRows = CITIES.filter(x => x.v[k] != null).sort((a, b) => b.v[k] - a.v[k]);
+    const totRank = gdpRows.findIndex(x => x.i === id) + 1;
+    const big = v == null ? '—' : (meta.level ? fmtBig(v) : pct(v));
+    const bigUnit = meta.level ? meta.unit : '较上年';
+    let rows;
+    if (!meta.level) {
+      rows = '<div class="row"><span>GDP 总量</span><b>' + (c.v[k] == null ? '—' : gdpText(c.v[k])) + '</b></div>' +
+        '<div class="row"><span>增速排名</span><b>' + (rank ? '第 ' + rank + ' / ' + stats.n : '—') + '</b></div>' +
+        '<div class="row"><span>总量排名</span><b>' + (totRank ? '第 ' + totRank + ' / ' + gdpRows.length : '—') + '</b></div>' +
+        '<div class="row"><span>上年增速</span><b>' + (vPrev == null ? '—' : pct(vPrev)) + '</b></div>' +
+        '<div class="row"><span>人均 GDP</span><b>' + (pgv == null ? '—' : fmtInt(pgv) + ' 元') + '</b></div>' +
+        '<div class="row"><span>人均可支配收入</span><b>' + (incv == null ? '—' : fmtInt(incv) + ' 元') + '</b></div>';
+    } else {
+      rows = '<div class="row"><span>GDP 总量</span><b>' + (c.v[k] == null ? '—' : gdpText(c.v[k])) + '</b></div>' +
+        '<div class="row"><span>' + meta.short + '排名</span><b>' + (rank ? '第 ' + rank + ' / ' + stats.n : '—') + '</b></div>' +
+        '<div class="row"><span>全国中位数</span><b>' + (stats.med == null ? '—' : fmtValue(stats.med)) + '</b></div>' +
+        '<div class="row"><span>较上年</span><b>' + (v == null || vPrev == null || vPrev <= 0 ? '—' : pct(v / vPrev - 1)) + '</b></div>' +
+        (METRIC === 'pgdp' ? '' : '<div class="row"><span>人均 GDP</span><b>' + (pgv == null ? '—' : fmtInt(pgv) + ' 元') + '</b></div>') +
+        (METRIC === 'income' ? '' : '<div class="row"><span>人均可支配收入</span><b>' + (incv == null ? '—' : fmtInt(incv) + ' 元') + '</b></div>');
+    }
+    const refUrl = INCOME.refs && INCOME.refs[info.ref];
+    const refLabel = refUrl && refUrl.indexOf('datayicai') >= 0 ? '第一财经城市数据库' : '统计公报原文';
+    const src = METRIC === 'income' && incv != null
+      ? '<div class="src">来源：' + (refUrl
+        ? '<a href="' + refUrl + '" target="_blank" rel="noopener">' + refLabel + '</a>'
+        : '各市统计公报') + (incomeNote(id, k) ? ' · ' + incomeNote(id, k) : '') + '</div>'
+      : '';
     el.innerHTML = '<div class="cn">' + c.n + '</div>' +
       '<div class="cp">' + c.p + (c.p !== c.n ? ' · ' : '') + YEARS[k] + ' 年</div>' +
-      '<div class="cbig"><div class="lab">GDP 增速</div><div class="num">' + (g == null ? '—' : pct(g)) +
-      (g == null ? '' : '<small>较上年</small>') + '</div></div>' +
-      '<div class="rows">' +
-      '<div class="row"><span>GDP 总量</span><b>' + gdpText(c.v[k]) + '</b></div>' +
-      '<div class="row"><span>增速排名</span><b>' + (rank ? '第 ' + rank + ' / ' + stats.n : '—') + '</b></div>' +
-      '<div class="row"><span>总量排名</span><b>' + (totRank ? '第 ' + totRank + ' / ' + stats.n : '—') + '</b></div>' +
-      '<div class="row"><span>上年增速</span><b>' + (gPrev == null ? '—' : pct(gPrev)) + '</b></div>' +
-      '<div class="row"><span>人均 GDP</span><b>' + (pgv == null ? '—' : pgv.toLocaleString('zh-CN') + ' 元') + '</b></div>' +
-      '</div>';
+      '<div class="cbig"><div class="lab">' + meta.name + '</div><div class="num">' + big +
+      (v == null ? '' : '<small>' + bigUnit + '</small>') + '</div></div>' +
+      '<div class="rows">' + rows + '</div>' + src;
   }
 
   /* ---------- 折线图 ---------- */
@@ -430,20 +602,64 @@
     return Math.pow(b / a, 1 / lag) - 1;
   }
 
+  function niceStep(range, count) {
+    const raw = range / (count || 5);
+    const p = Math.pow(10, Math.floor(Math.log10(raw || 1)));
+    const f = raw / p;
+    const n = f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10;
+    return n * p;
+  }
+
+  function medianAt(k) {
+    const a = [];
+    for (const c of CITIES) { const v = valOf(c.i, k); if (v != null) a.push(v); }
+    if (!a.length) return null;
+    a.sort((x, y) => x - y);
+    const i = a.length >> 1;
+    return a.length % 2 ? a[i] : (a[i - 1] + a[i]) / 2;
+  }
+
+  function referenceValue(k) {
+    return METRIC === 'growth' ? nationalGrowth(k) : medianAt(k);
+  }
+
   function renderChart() {
     chart.innerHTML = '';
-    const x0 = M.l, x1 = CW - M.r, y0 = M.t, y1 = CH - M.b;
-    const yrs = [];
-    for (let k = START; k <= END; k++) yrs.push(k);
-    const xs = k => x0 + (k - START) / (END - START) * (x1 - x0);
+    const meta = metricMeta();
+    const K0 = meta.span[0], K1 = meta.span[1];
+    const titleEl = document.getElementById('chartTitle');
+    const hintEl = document.getElementById('charthint');
+    if (titleEl) titleEl.textContent = meta.chartTitle;
+    if (hintEl) hintEl.textContent = meta.chartHint;
+    chart.setAttribute('aria-label', meta.chartTitle + '折线图');
 
-    // y 域：用 2%–98% 分位裁掉普查年极端值（如保定 1995 +315%），否则整张图会被压平
+    const x0 = M.l, x1 = CW - M.r, y0 = M.t, y1 = CH - M.b;
+    const xs = k => x0 + (k - K0) / (K1 - K0) * (x1 - x0);
+
+    // y 域
     const vals = [];
-    for (const c of CITIES) for (let k = START; k <= END; k++) { const g = growthOf(c.i, k); if (g != null) vals.push(g); }
+    for (const c of CITIES) for (let k = K0; k <= K1; k++) { const v = valOf(c.i, k); if (v != null) vals.push(v); }
+    if (!vals.length) {
+      const t = svgEl('text', { x: CW / 2, y: CH / 2, 'text-anchor': 'middle' });
+      t.setAttribute('style', 'font:13px var(--sans);fill:#9b9b9b');
+      t.textContent = '该指标在这一时段没有数据';
+      chart.appendChild(t);
+      return;
+    }
     vals.sort((a, b) => a - b);
-    const q = p => vals.length ? vals[Math.min(vals.length - 1, Math.max(0, Math.floor(p * (vals.length - 1))))] : 0;
-    let vmax = Math.max(0.12, q(0.98)), vmin = Math.min(0, q(0.02));
-    vmax = Math.ceil(vmax * 20) / 20; vmin = Math.floor(vmin * 20) / 20;
+    let vmin, vmax;
+    if (!meta.level) {
+      // 用 2%–98% 分位裁掉普查年极端值，否则整张图会被压平
+      const q = p => vals[Math.min(vals.length - 1, Math.max(0, Math.floor(p * (vals.length - 1))))];
+      vmax = Math.max(0.12, q(0.98)); vmin = Math.min(0, q(0.02));
+      vmax = Math.ceil(vmax * 20) / 20; vmin = Math.floor(vmin * 20) / 20;
+    } else {
+      vmin = vals[0]; vmax = vals[vals.length - 1];
+      const pad = (vmax - vmin || Math.abs(vmax) || 1) * 0.06;
+      vmin -= pad; vmax += pad;
+      if (vals[0] >= 0) vmin = Math.max(0, vmin);
+    }
+    const ys = v => y1 - (v - vmin) / (vmax - vmin) * (y1 - y0);
 
     // 裁剪：超出画布的折线不要画到标题里
     const defs = svgEl('defs', {});
@@ -453,41 +669,46 @@
     chart.appendChild(defs);
     const gLines = svgEl('g', { 'clip-path': 'url(#plotclip)' });
     chart.appendChild(gLines);
-    const ys = v => y1 - (v - vmin) / (vmax - vmin) * (y1 - y0);
 
-    // 修订年竖带（2015/2016 相邻，只画一条带、一个标签）
-    const gRev = svgEl('g', {});
-    chart.appendChild(gRev);
-    const BANDS = [[2004, '2004 一经普'], [2015.5, '2015–16 挤水分'], [2019, '2019 四经普']];
-    for (const [yy, label] of BANDS) {
-      const kk = YEARS.indexOf(Math.round(yy));   // 索引，不是年份
-      if (kk < START || kk > END) continue;
-      const cx = xs(kk);
-      const bw = yy === 2015.5 ? 22 : 14;
-      gRev.appendChild(svgEl('rect', { x: cx - bw / 2, y: y0, width: bw, height: y1 - y0, class: 'revband' }));
-      const t = svgEl('text', { x: cx, y: y0 + 9, class: 'revlabel', 'text-anchor': 'middle' });
-      t.textContent = label;
-      gRev.appendChild(t);
+    // 修订年竖带只对增速有意义
+    if (!meta.level) {
+      const gRev = svgEl('g', {});
+      chart.appendChild(gRev);
+      const BANDS = [[2004, '2004 一经普'], [2015.5, '2015–16 挤水分'], [2019, '2019 四经普']];
+      for (const [yy, label] of BANDS) {
+        const kk = YEARS.indexOf(Math.round(yy));
+        if (kk < K0 || kk > K1) continue;
+        const cx = xs(kk);
+        const bw = yy === 2015.5 ? 22 : 14;
+        gRev.appendChild(svgEl('rect', { x: cx - bw / 2, y: y0, width: bw, height: y1 - y0, class: 'revband' }));
+        const t = svgEl('text', { x: cx, y: y0 + 9, class: 'revlabel', 'text-anchor': 'middle' });
+        t.textContent = label;
+        gRev.appendChild(t);
+      }
     }
 
     // 网格 + y 轴
     const gGrid = svgEl('g', { class: 'grid' });
     chart.appendChild(gGrid);
-    const step = (vmax - vmin) > 0.3 ? 0.1 : 0.05;
-    for (let v = Math.ceil(vmin / step) * step; v <= vmax + 1e-9; v += step) {
+    const step = !meta.level
+      ? ((vmax - vmin) > 0.3 ? 0.1 : 0.05)
+      : niceStep(vmax - vmin);
+    for (let v = Math.ceil(vmin / step) * step; v <= vmax + step * 1e-6; v += step) {
       const y = ys(v);
       gGrid.appendChild(svgEl('line', { x1: x0, x2: x1, y1: y, y2: y }));
       const t = svgEl('text', { x: x0 - 8, y: y + 4, class: 'axis', 'text-anchor': 'end' });
       t.setAttribute('style', 'font:11px var(--sans);fill:#8a8a8a');
-      t.textContent = Math.round(v * 100) + '%';
+      t.textContent = fmtAxis(v);
       chart.appendChild(t);
     }
-    // 0 线
-    if (vmin < 0) chart.appendChild(svgEl('line', { x1: x0, x2: x1, y1: ys(0), y2: ys(0), stroke: '#bdbdbd', 'stroke-width': 1 }));
+    // 0 线只对增速有意义
+    if (!meta.level && vmin < 0) chart.appendChild(svgEl('line', { x1: x0, x2: x1, y1: ys(0), y2: ys(0), stroke: '#bdbdbd', 'stroke-width': 1 }));
 
     // x 轴
-    for (let k = START; k <= END; k++) {
-      if ((YEARS[k] - 1995) % 5 !== 0) continue;
+    const span = K1 - K0 + 1;
+    for (let k = K0; k <= K1; k++) {
+      const on = span <= 26 ? ((YEARS[k] - YEARS[K0]) % 2 === 0) : ((YEARS[k] - YEARS[K0]) % 5 === 0);
+      if (!on) continue;
       const x = xs(k);
       chart.appendChild(svgEl('line', { x1: x, x2: x, y1: y0, y2: y1, stroke: '#f4f4f4' }));
       const t = svgEl('text', { x: x, y: y1 + 18, class: 'axis', 'text-anchor': 'middle' });
@@ -510,27 +731,27 @@
     }
     const endLabels = [], lineEls = new Map(), labelEls = [];
     for (const s of drawn) {
-      const d = pathFromSeries(s.g, xs, ys, START, END);
+      const d = pathFromSeries(s.g, xs, ys, K0, K1);
       if (!d) continue;
       const p = svgEl('path', { d, class: 'cityline', stroke: s.color });
       if (s.dashed) p.setAttribute('stroke-dasharray', '4 4');
       gLines.appendChild(p);
       lineEls.set(s.id, p);
       const c = byId.get(s.id);
-      const last = lastValid(s.g);
+      const last = lastValid(s.g, K0);
       if (last) endLabels.push({ y: ys(last.v), t: c.n, color: s.color, id: s.id });
     }
 
-    // 全国线
+    // 参考线：增速用全国样本，水平指标用当年样本中位
     const nat = [];
-    for (let k = START; k <= END; k++) nat.push(nationalGrowth(k));
-    const natD = pathFromSeries(nat, xs, ys, START, END);
+    for (let k = K0; k <= K1; k++) nat.push(referenceValue(k));
+    const natD = pathFromSeries(nat, xs, ys, K0, K1);
     if (natD) {
       const np = svgEl('path', { d: natD, class: 'natline' });
       gLines.appendChild(np);
       lineEls.set('nat', np);
-      const nv = nat[nat.length - 1];
-      if (nv != null) endLabels.push({ y: ys(nv), t: '全国样本', color: '#1a1a1a', bold: true, id: 'nat' });
+      const lastNat = lastValid(nat, K0);
+      if (lastNat) endLabels.push({ y: ys(lastNat.v), t: meta.level ? '样本中位' : '全国样本', color: '#1a1a1a', bold: true, id: 'nat' });
     }
 
     // 右端标签：按 y 排序后推开，避免重叠
@@ -553,24 +774,23 @@
     chart.appendChild(hit);
     const hov = svgEl('g', { id: 'chartov', style: 'pointer-events:none' });
     chart.appendChild(hov);
-    // 轻触/悬停某条线时：该线保持原色加粗，其余线与标签变灰
     let emph = null;
     function setEmph(id) {
       if (id === emph) return;
       emph = id;
       for (const [sid, el] of lineEls) el.classList.toggle('dim', id != null && sid !== id);
       for (const L of labelEls) L.el.classList.toggle('dim', id != null && L.id !== id);
-      if (id != null && lineEls.has(id)) gLines.appendChild(lineEls.get(id));  // 抬高到最上层
+      if (id != null && lineEls.has(id)) gLines.appendChild(lineEls.get(id));
     }
     const pick = ev => {
       const r = chart.getBoundingClientRect();
       const px = (ev.clientX - r.left) / r.width * CW;
       const py = (ev.clientY - r.top) / r.height * CH;
-      let k = Math.round(START + (px - x0) / (x1 - x0) * (END - START));
-      k = clamp(k, START, END);
+      let k = Math.round(K0 + (px - x0) / (x1 - x0) * (K1 - K0));
+      k = clamp(k, K0, K1);
       let best = null, bd = 16;
       const probe = (id, arr) => {
-        const v = arr[k - START];
+        const v = arr[k - K0];
         if (v == null) return;
         const d = Math.abs(py - ys(v));
         if (d < bd) { bd = d; best = id; }
@@ -582,23 +802,24 @@
     hit.addEventListener('pointermove', ev => {
       const r = pick(ev);
       setEmph(r.best);
-      drawHover(hov, r.k, xs, ys, drawn, nat);
+      drawHover(hov, r.k, xs, ys, drawn, nat, false, K0);
     });
     hit.addEventListener('pointerleave', () => { hov.innerHTML = ''; setEmph(null); });
     hit.addEventListener('pointercancel', () => { hov.innerHTML = ''; setEmph(null); });
     hit.addEventListener('pointerup', ev => {
       if (ev.pointerType !== 'mouse') setTimeout(() => { hov.innerHTML = ''; setEmph(null); }, 900);
     });
-    if (S.k >= START) drawHover(hov, S.k, xs, ys, drawn, nat, true);
+    if (S.k >= K0 && S.k <= K1) drawHover(hov, S.k, xs, ys, drawn, nat, true, K0);
   }
 
   function id2series(id) {
     const arr = [];
-    for (let k = START; k <= END; k++) arr.push(growthOf(id, k));
+    const [K0, K1] = metricMeta().span;
+    for (let k = K0; k <= K1; k++) arr.push(valOf(id, k));
     return arr;
   }
-  function lastValid(arr) {
-    for (let i = arr.length - 1; i >= 0; i--) if (arr[i] != null) return { k: START + i, v: arr[i] };
+  function lastValid(arr, a) {
+    for (let i = arr.length - 1; i >= 0; i--) if (arr[i] != null) return { k: a + i, v: arr[i] };
     return null;
   }
   function pathFromSeries(arr, xs, ys, a, b) {
@@ -611,32 +832,30 @@
     }
     return d || null;
   }
-  function drawHover(g, k, xs, ys, drawn, nat, quiet) {
+  function drawHover(g, k, xs, ys, drawn, nat, quiet, a) {
     g.innerHTML = '';
     const x = xs(k);
     g.appendChild(svgEl('line', { x1: x, x2: x, y1: M.t, y2: CH - M.b, class: 'hoverline' }));
     const rows = [];
-    const ng = nat[k - START];
-    if (ng != null) rows.push({ n: '全国样本', v: ng, c: '#1a1a1a' });
+    const ng = nat[k - a];
+    if (ng != null) rows.push({ n: metricMeta().level ? '样本中位' : '全国样本', v: ng, c: '#1a1a1a' });
     for (const s of drawn) {
-      const v = s.g[k - START];
+      const v = s.g[k - a];
       if (v != null) rows.push({ n: byId.get(s.id).n, v, c: s.color });
     }
     if (rows.length) g.appendChild(svgEl('circle', { cx: x, cy: ys(rows[0].v), r: 4, class: 'dot', fill: '#1a1a1a' }));
     for (const s of drawn) {
-      const v = s.g[k - START];
+      const v = s.g[k - a];
       if (v != null) g.appendChild(svgEl('circle', { cx: x, cy: ys(v), r: 3.5, class: 'dot', fill: s.color }));
     }
-    // 年份小标签（首帧不画，避免与 x 轴刻度重叠）
     if (!quiet) {
       const yl = svgEl('text', { x: x, y: CH - M.b + 18, 'text-anchor': 'middle' });
       yl.setAttribute('style', 'font:600 11px var(--sans);fill:#1a1a1a');
       yl.textContent = YEARS[k];
       g.appendChild(yl);
     }
-    // 数据框（仅鼠标悬停时显示，首帧只留一条定位线）
     if (quiet) return;
-    const w = 132, h = 20 + rows.length * 17;
+    const w = 150, h = 20 + rows.length * 17;
     const bx = clamp(x + 10, M.l, CW - M.r - w);
     g.appendChild(svgEl('rect', { x: bx, y: M.t + 2, width: w, height: h, rx: 4, class: 'tipbg' }));
     rows.forEach((r, i) => {
@@ -644,11 +863,11 @@
       g.appendChild(svgEl('circle', { cx: bx + 10, cy: ty - 3.5, r: 3.5, fill: r.c }));
       const t1 = svgEl('text', { x: bx + 19, y: ty });
       t1.setAttribute('style', 'font:11px var(--sans);fill:#3d3d3d');
-      t1.textContent = r.n.length > 6 ? r.n.slice(0, 6) : r.n;
+      t1.textContent = r.n.length > 8 ? r.n.slice(0, 8) : r.n;
       g.appendChild(t1);
       const t2 = svgEl('text', { x: bx + w - 9, y: ty, 'text-anchor': 'end' });
       t2.setAttribute('style', 'font:600 11px var(--sans);fill:#1a1a1a');
-      t2.textContent = pct(r.v);
+      t2.textContent = fmtValue(r.v);
       g.appendChild(t2);
     });
   }
@@ -677,7 +896,8 @@
   }
 
   function setYear(k) {
-    S.k = clamp(k, START, END);
+    const [a, b] = metricMeta().span;
+    S.k = clamp(k, a, b);
     render();
   }
 
@@ -685,14 +905,25 @@
   slider.min = START; slider.max = END; slider.value = S.k;
   slider.addEventListener('input', () => { pause(); setYear(+slider.value); });
 
-  // 刻度
+  // 刻度：随指标的时间范围重建
   const ticks = document.getElementById('ticks');
-  for (let k = START; k <= END; k++) {
-    if ((YEARS[k] - 1995) % 5 !== 0) continue;
-    const s = document.createElement('span');
-    s.style.left = ((k - START) / (END - START) * 100) + '%';
-    s.textContent = YEARS[k];
-    ticks.appendChild(s);
+  let tickMetric = null;
+  function renderTicks() {
+    if (tickMetric === METRIC) return;
+    tickMetric = METRIC;
+    const [a, b] = metricMeta().span;
+    const span = b - a;
+    ticks.innerHTML = '';
+    for (let k = a; k <= b; k++) {
+      if (k !== b) {
+        if (span > 15 && (YEARS[k] - YEARS[a]) % 5 !== 0) continue;
+        if (span <= 15 && (YEARS[k] - YEARS[a]) % 2 !== 0) continue;
+      }
+      const s = document.createElement('span');
+      s.style.left = ((k - a) / (b - a) * 100) + '%';
+      s.textContent = YEARS[k];
+      ticks.appendChild(s);
+    }
   }
 
   const playBtn = document.getElementById('play');
@@ -707,7 +938,8 @@
     clearTimeout(S.timer);
     S.timer = setTimeout(() => {
       if (!S.playing) return;
-      const next = S.k >= END ? START : S.k + 1;
+      const [a, b] = metricMeta().span;
+      const next = S.k >= b ? a : S.k + 1;
       setYear(next);
       tick();
     }, 820);
@@ -717,7 +949,33 @@
     clearTimeout(S.timer);
     playIcon.setAttribute('d', 'M8 5v14l11-7z');
   }
+  function switchMetric(m) {
+    if (!METRICS[m] || m === METRIC) return;
+    pause();
+    // 数值色阶按指标重置，自动重新适配；两端颜色保留用户选择
+    S.cfg.lo = S.cfg.mid = S.cfg.hi = null;
+    S.cfg.on = false;
+    METRIC = m;
+    const [a, b] = metricMeta().span;
+    if (S.k < a || S.k > b || yearStats(S.k).n === 0) {
+      let target = clamp(S.k, a, b);
+      if (yearStats(target).n === 0) {
+        let best = null;
+        for (let d = 1; d <= YEARS.length && best == null; d++) {
+          for (const cand of [target + d, target - d]) {
+            if (cand >= a && cand <= b && yearStats(cand).n > 0) { best = cand; break; }
+          }
+        }
+        if (best != null) target = best;
+      }
+      S.k = target;
+    }
+    render();
+  }
   playBtn.addEventListener('click', () => S.playing ? pause() : play());
+  document.querySelectorAll('.metricbtn').forEach(btn => {
+    btn.addEventListener('click', () => switchMetric(btn.dataset.metric));
+  });
   document.getElementById('clear').addEventListener('click', () => {
     S.pinned = []; S.card = null; highlightMap(); renderCard(null); renderChart(); renderPicked();
   });
@@ -735,13 +993,18 @@
     for (const [id, key] of CFGF) {
       const el = document.getElementById(id);
       if (document.activeElement === el) continue;
-      el.value = S.cfg[key] == null ? '' : (S.cfg[key] * 100).toFixed(1);
+      el.step = METRIC === 'growth' ? '0.1' : METRIC === 'gdp' ? '10' : '100';
+      el.placeholder = key === 'mid' ? '中位数' : '自动';
+      el.value = S.cfg[key] == null ? '' : METRIC === 'growth' ? (S.cfg[key] * 100).toFixed(1) : String(Math.round(S.cfg[key]));
       const invalid = key === 'lo' ? !(S.cfg[key] == null || S.cfg[key] < SCALE.mid)
         : key === 'hi' ? !(S.cfg[key] == null || S.cfg[key] > SCALE.mid) : false;
       el.classList.toggle('bad', invalid);
     }
     document.getElementById('cfgClo').value = S.cfg.cLo;
     document.getElementById('cfgChi').value = S.cfg.cHi;
+    document.querySelectorAll('.cfgunit').forEach(u => {
+      u.textContent = METRIC === 'growth' ? '%' : METRIC === 'gdp' ? '亿元' : '元';
+    });
     document.getElementById('cfgState').textContent = S.cfg.on ? '自定义' : '自适应';
   }
   for (const [id, key] of CFGF) {
@@ -750,7 +1013,7 @@
       if (v === '') { S.cfg[key] = null; render(); return; }
       const num = parseFloat(v);
       if (!isFinite(num)) return;
-      S.cfg[key] = num / 100;
+      S.cfg[key] = METRIC === 'growth' ? num / 100 : num;
       render();
     });
   }

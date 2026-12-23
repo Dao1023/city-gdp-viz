@@ -3,27 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>中国城市 GDP 增速 · 1995–2025</title>
-<meta name="description" content="335 个地级单元 1995–2025 年 GDP 增速的逐年地图与折线图，数据来自 CEIC 汇编面板与各地统计公报。">
-<meta property="og:title" content="中国城市 GDP 增速 1995–2025">
-<meta property="og:description" content="335 个地级单元逐年名义增速地图与对比折线。">
-<link rel="stylesheet" href="assets/style.css?v=11">
+<title>中国城市经济地图 · 1995–2025</title>
+<meta name="description" content="335 个地级单元 1995–2025 年 GDP 增速、GDP 总量、人均 GDP 与人均可支配收入的逐年地图与折线图，数据来自 CEIC 汇编面板与各地统计公报。">
+<meta property="og:title" content="中国城市经济地图 1995–2025">
+<meta property="og:description" content="335 个地级单元逐年经济指标地图与对比折线：增速、总量、人均 GDP、人均可支配收入。">
+<link rel="stylesheet" href="assets/style.css?v=12">
 </head>
 <body>
 
 <header class="hd">
   <div class="hd-in">
     <p class="kicker">数据可视化 · 1995–2025</p>
-    <h1>中国城市 GDP 增速</h1>
-    <p class="dek">335 个地级及以上单元，逐年看谁在跑、谁在停。<strong>口径为名义增速（当年价）</strong>，
-      地图颜色按当年全国中位数分色，越红越高于典型城市。</p>
+    <h1>中国城市经济地图</h1>
+    <p class="dek">335 个地级及以上单元，看增速、总量、人均 GDP 与人均可支配收入。地图颜色一律按<strong>当年全国中位数</strong>分色，
+      越红越高于典型城市；顶部按钮切换指标，同一把尺子贯穿全部图层。</p>
     <div class="hd-meta">
-      <span>数据：各地统计局 / CEIC 汇编，经 <code>dachuang</code> 整理</span>
+      <span>数据：各地统计局 / CEIC 汇编，经 <code>dachuang</code> 整理；收入来自第一财经城市研究所 337 城面板与各市统计公报</span>
       <span>边界：阿里 DataV</span>
       <span>仅供研究，不得商用</span>
     </div>
   </div>
 </header>
+
+<nav class="metricbar" aria-label="指标切换">
+  <div class="metric-in">
+    <span class="metric-lab">指标</span>
+    <div class="metricbtns">
+      <button class="metricbtn on" data-metric="growth" aria-pressed="true">GDP 增速</button>
+      <button class="metricbtn" data-metric="gdp" aria-pressed="false">GDP 总量</button>
+      <button class="metricbtn" data-metric="pgdp" aria-pressed="false">人均 GDP</button>
+      <button class="metricbtn" data-metric="income" aria-pressed="false">人均可支配收入</button>
+    </div>
+    <span class="metric-note">同一套红蓝中位色阶 · 缺口不补</span>
+  </div>
+</nav>
 
 <div class="controls">
   <div class="ctl-in">
@@ -42,7 +55,7 @@
       <div class="winhd">窗口 <b id="winN">3</b> 年<span id="winrange">2022–2024 · 复合</span></div>
       <input id="win" type="range" min="1" max="10" step="1" value="3" aria-label="滑动窗口年数">
     </div>
-    <label class="switch"><input type="checkbox" id="zero"><span>以 0 为中点</span></label>
+    <label class="switch zeroctl"><input type="checkbox" id="zero"><span>以 0 为中点</span></label>
   </div>
 </div>
 
@@ -50,7 +63,7 @@
 
 <main class="grid">
   <section class="mapwrap">
-    <svg id="map" viewBox="0 0 1000 780" role="img" aria-label="中国地级市 GDP 增速地图"></svg>
+    <svg id="map" viewBox="0 0 1000 780" role="img" aria-label="中国地级市经济指标地图"></svg>
     <div class="legend" id="legend">
       <div class="lg-title" id="lgtitle">2024 年名义增速</div>
       <svg id="lgbar" viewBox="0 0 240 12" preserveAspectRatio="none"></svg>
@@ -62,10 +75,10 @@
     <button class="cfgbtn" id="cfgbtn">配色 <em id="cfgState">自适应</em></button>
     <div class="cfgpanel" id="cfgpanel" hidden>
       <div class="cfgt">色阶设置</div>
-      <div class="cfgr"><label>低端</label><input id="cfgLo" type="number" step="0.1" placeholder="自动"><span>%</span><input id="cfgClo" type="color" value="#08306b"></div>
-      <div class="cfgr"><label>中点</label><input id="cfgMid" type="number" step="0.1" placeholder="中位数"><span>%</span><i></i></div>
-      <div class="cfgr"><label>高端</label><input id="cfgHi" type="number" step="0.1" placeholder="自动"><span>%</span><input id="cfgChi" type="color" value="#cb181d"></div>
-      <div class="cfgnote">中点必须落在两端之间；留空 = 自动（当年中位数 ± 自适应半幅）。</div>
+      <div class="cfgr"><label>低端</label><input id="cfgLo" type="number" step="0.1" placeholder="自动"><span class="cfgunit">%</span><input id="cfgClo" type="color" value="#08306b"></div>
+      <div class="cfgr"><label>中点</label><input id="cfgMid" type="number" step="0.1" placeholder="中位数"><span class="cfgunit">%</span><i></i></div>
+      <div class="cfgr"><label>高端</label><input id="cfgHi" type="number" step="0.1" placeholder="自动"><span class="cfgunit">%</span><input id="cfgChi" type="color" value="#cb181d"></div>
+      <div class="cfgnote">中点必须落在两端之间；留空 = 自动（当年中位数 ± 自适应半幅）。单位随指标变为 % / 亿元 / 元。</div>
       <div class="cfgbtns"><button id="cfgReset">重置为自适应</button><button id="cfgClose">收起</button></div>
     </div>
     <div class="zoombox">
@@ -79,7 +92,7 @@
   <aside class="side">
     <div class="card" id="card"></div>
     <div class="rank">
-      <div class="rank-hd"><span>当年增速</span><span class="rank-sub">点击可锁定到折线图</span></div>
+      <div class="rank-hd"><span id="rankTitle">当年增速</span><span class="rank-sub">点击可锁定到折线图</span></div>
       <div id="ranklist"></div>
     </div>
   </aside>
@@ -87,10 +100,10 @@
 
 <section class="chartwrap">
   <div class="chart-hd">
-    <h2>增速轨迹</h2>
+    <h2 id="chartTitle">增速轨迹</h2>
     <div class="chart-hint" id="charthint">悬停任意城市即可加入对比；点击锁定，最多 6 条。</div>
   </div>
-  <svg id="chart" viewBox="0 0 1000 300" role="img" aria-label="城市 GDP 增速折线图"></svg>
+  <svg id="chart" viewBox="0 0 1000 300" role="img" aria-label="城市经济指标折线图"></svg>
   <div class="chart-foot">
     <span class="picked" id="picked"></span>
     <button id="clear" class="clear">清空对比</button>
@@ -117,6 +130,9 @@
   <ul>
     <li><strong>名义增速</strong>：当年价 GDP 相对上一年的变化率，包含价格因素。官方发布的“实际增速”为不变价，
       地级市层面没有全国统一的可机读面板，故本图一律使用名义增速，<em>不要</em>与新闻里的 5% 直接对比。</li>
+    <li><strong>指标切换</strong>：顶部四个按钮切换 GDP 增速、GDP 总量、人均 GDP 与人均可支配收入。四个指标共用同一套
+      红蓝中位色阶，颜色只表达“相对同年典型城市”，不是绝对高低；水平指标以当年中位数为色彩中点，
+      “窗口”和“以 0 为中点”只对增速有效。切换指标时，年份会自动落到该指标最近的有数据年份。</li>
     <li><strong>普查修订年</strong>：2004（第一次经济普查）、2015–2016（辽宁挤水分）、2019（第四次经济普查）
       的基数被系统性上调或下调，地图上会出现成片的深红或深蓝，<strong>那不是真实增速</strong>。折线图中的竖带即为此标出。</li>
     <li><strong>覆盖</strong>：337 个地级及以上单元里的 335 个（99.4%）。其中 296 个来自 CEIC 导出面板（1991–2025），
@@ -130,14 +146,23 @@
       拉萨 1999 +320%）；以及与前后两年都衔接不上的单年数值（如宝鸡 2024 只有相邻年份的一半，会同时造出
       −53% 和 +114% 两个假信号）。地图留白、折线断开，绝不为了好看去补数。</li>
     <li><strong>2025</strong>：仅 288 城有数且多为初核，仅作参考。</li>
+    <li><strong>GDP 总量 / 人均 GDP</strong>：总量为当年价，1995–2025；人均 GDP 来自 CEIC《地级市人均GDP》面板，
+      2001 年起覆盖 261 城，2005–2024 多数年份为 285–289 城，2025 年暂无。两者均不插值，缺年留灰。</li>
+    <li><strong>人均可支配收入</strong>：全体居民口径，2016–2025，当年价，单位元。主来源为第一财经城市研究所
+      337 城宏观面板（与各市统计公报直报值核对一致）；面板缺年而公报有直报的，用各市统计公报补齐
+      （2013–2023 抓取自 tjcn.org 地级市公报库，2024–2025 抓取自红黑统计公报库）；同一篇公报只有城镇、农村
+      分口径的，按当年常住人口城镇化率加权估算，并以 1.036 校准系数对齐“全体居民”口径。直报与估算均在卡片
+      标注来源，未覆盖的年份留灰，不跨年插值。各年覆盖 297–323 / 335 城；2013–2015 年“全体居民”直报城市
+      过少（不足 120 城），未纳入本图层。</li>
     <li><strong>已知口径切换</strong>：阿克苏地区 2016 年水平值由"全口径含石油作业区"改为"含一师不含石油"
       （1199.9 → 792.7 亿元），该年增速按缺失处理，不参与排行与折线。</li>
   </ul>
 </footer>
 
 <script src="data/cities.js?v=14"></script>
+<script src="data/income.js?v=1"></script>
 <script src="data/y2026.js?v=1"></script>
 <script src="data/geo.js?v=14"></script>
-<script src="assets/app.js?v=16"></script>
+<script src="assets/app.js?v=19"></script>
 </body>
 </html>
