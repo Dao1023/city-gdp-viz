@@ -211,6 +211,15 @@
     const m = incomeInfo(id, k).method;
     return m === 1 ? '公报/数据库直报' : m === 2 ? '城乡加权估算' : '';
   }
+  function sourceUrlFor(c, metric, year) {
+    if (!c) return null;
+    if (metric === 'pgdp') return (c.pgSrc && c.pgSrc[year]) || (year === 2025 && c.s && c.s.pgdp) || null;
+    if (metric === 'growth' || metric === 'gdp') return (c.gdpSrc && c.gdpSrc[year]) || (year === 2025 && c.s && c.s.gdp) || null;
+    return null;
+  }
+  function isPgEstimate(c, year) {
+    return !!(c && Array.isArray(c.pgEst) && c.pgEst.indexOf(year) >= 0);
+  }
   function houseLink() {
     const label = HOUSE.sourceName || '聚汇数据年度二手房均价 · Lucewood 公开快照';
     return HOUSE.sourceUrl
@@ -410,7 +419,8 @@
       sub = span + ' · GDP ' + gdpText(c.v[k]);
     } else {
       const note = METRIC === 'income' ? incomeNote(id, k)
-        : METRIC === 'ratio' ? '100㎡ 总价 ÷ 年人均收入' : '';
+        : METRIC === 'ratio' ? '100㎡ 总价 ÷ 年人均收入'
+          : METRIC === 'pgdp' && isPgEstimate(c, YEARS[k]) ? '按 GDP÷常住人口推算' : '';
       sub = YEARS[k] + ' 年 · ' + metricMeta().name + (note ? ' · ' + note : '');
     }
     tip.innerHTML = '<b>' + c.n + '</b><div class="tv">' + (v == null ? '无数据' : fmtValue(v)) + '</div>' +
@@ -495,7 +505,7 @@
     let cells;
     if (!meta.level) {
       cells = [
-        ['年份', YEARS[S.k], S.k === END ? '2025 为初核值，部分为统计公报补录' : '口径：名义增速'],
+        ['年份', YEARS[S.k], S.k === END ? '公报/面板补录，部分人均GDP为推算' : '口径：名义增速'],
         ['覆盖', stats.n + ' / ' + CITIES.length, '占全部地级单元 ' + Math.round(stats.n / CITIES.length * 100) + '%'],
         ['中位增速', med == null ? '—' : pct(med), S.win > 1 ? S.win + ' 年复合 · ' + YEARS[w0] + '–' + YEARS[S.k] : '当年中位数'],
         ['最快', mx ? pct(mx.g) : '—', mx ? mx.c.n + ' · ' + mx.c.p : ''],
@@ -596,8 +606,13 @@
           : '<div class="row"><span>样本合计 GDP</span><b>' + gdpText(m.sum) + '</b></div>',
       ].join('');
       const supp = D.supplement || {};
-      const suppFoot = S.k === YEARS.length - 1 && (METRIC === 'growth' || METRIC === 'gdp' || METRIC === 'pgdp')
-        ? '<div class="src">2025 年补录：GDP ' + (supp.gdp || 0) + ' 城 · 人均 GDP ' + (supp.pgdp || 0) + ' 城；仅采用各市统计公报可核验值，不插值、不回推。</div>'
+      const suppCounts = S.k === YEARS.length - 1
+        ? { gdp: supp.gdp || 0, pgdp: supp.pgdp || 0, pgdpEstimated: supp.pgdpEstimated || 0 }
+        : (S.k === YEARS.indexOf(2024) ? (supp.byYear || {})[2024] : null);
+      const suppFoot = suppCounts && (METRIC === 'growth' || METRIC === 'gdp' || METRIC === 'pgdp')
+        ? '<div class="src">' + YEARS[S.k] + ' 年补录：GDP ' + suppCounts.gdp + ' 城 · 人均 GDP ' + suppCounts.pgdp + ' 城'
+          + (suppCounts.pgdpEstimated ? '（其中 ' + suppCounts.pgdpEstimated + ' 城按 GDP÷常住人口推算）' : '')
+          + '；来源为各市统计公报与第一财经城市研究所宏观面板，不插值、不回推。</div>'
         : '';
       const foot = METRIC === 'price'
         ? '<div class="src">口径：年度二手房均价（当年价，观察值 2011–2024，不插值、不回推）。来源：' + houseLink() + '</div>'
@@ -647,9 +662,17 @@
     const refUrl = INCOME.refs && INCOME.refs[info.ref];
     const refLabel = refUrl && refUrl.indexOf('datayicai') >= 0 ? '第一财经城市数据库' : '统计公报原文';
     let src = '';
-    if ((METRIC === 'growth' || METRIC === 'gdp' || METRIC === 'pgdp') && S.k === YEARS.length - 1) {
-      const suppUrl = c.s && (METRIC === 'pgdp' ? c.s.pgdp : c.s.gdp);
-      if (suppUrl) src = '<div class="src">2025 年数据由统计公报补充 · <a href="' + suppUrl + '" target="_blank" rel="noopener">查看公报原文</a></div>';
+    if (METRIC === 'growth' || METRIC === 'gdp' || METRIC === 'pgdp') {
+      const sy = YEARS[k], suppUrl = sourceUrlFor(c, METRIC, sy);
+      if (suppUrl) {
+        const panel = suppUrl.indexOf('datayicai') >= 0;
+        const est = METRIC === 'pgdp' && isPgEstimate(c, sy);
+        const lead = est ? '按 GDP ÷ 年末常住人口推算（推算值，不是统计公报直报）'
+          : panel ? (METRIC === 'growth' ? 'GDP ' : '') + sy + ' 年数据为面板补充值'
+            : sy + ' 年数据由统计公报补充';
+        const linkLabel = panel ? '第一财经城市研究所宏观面板' : '查看公报原文';
+        src = '<div class="src">' + lead + ' · <a href="' + suppUrl + '" target="_blank" rel="noopener">' + linkLabel + '</a></div>';
+      }
     }
     if (!src && METRIC === 'income' && incv != null) {
       src = '<div class="src">来源：' + (refUrl

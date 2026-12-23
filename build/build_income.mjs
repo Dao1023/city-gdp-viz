@@ -4,6 +4,7 @@
  * 主来源：第一财经城市研究所「新一线城市数据库」337 城 2016–2025 宏观面板
  *         （RichardHuang0001/china-city-atlas 归档，数值与各市统计公报直报值核对一致）
  * 补充来源：tjcn.org（2013–2023 各市统计公报）、tjgb.hongheiku.com（2024–2025 各市统计公报）
+ * 缺口补录：build/supplement_2025.json 的 income（2025 公报/PDF 估算）及 byYear[*].income（2023–24 估算）
  * 缺失年：若公报同篇给出城镇/农村收入与常住人口城镇化率，按人口加权估算，并乘以 1.036 口径校准系数
  *
  * 输出：window.INCOME = { years, cities: {adcode:{n,p,v,m,r}}, refs, coverage }
@@ -35,6 +36,9 @@ const PANEL_SOURCE = 'https://www.datayicai.com/mcp/zhicheng';
 const CALIBRATION = 1.036;
 const SUPPLEMENT = fs.existsSync(SUPPLEMENT_FILE) ? JSON.parse(fs.readFileSync(SUPPLEMENT_FILE, 'utf8')) : {};
 const supplementIncome = new Map(Object.entries(SUPPLEMENT.income || {}));
+const supplementIncomeByYear = SUPPLEMENT.byYear || {};
+const supplementIncomeCount = supplementIncome.size
+  + Object.values(supplementIncomeByYear).reduce((n, row) => n + Object.keys(row.income || {}).length, 0);
 
 function parseCsv(text) {
   const src = text.replace(/^\uFEFF/, '');
@@ -166,8 +170,9 @@ for (const c of DATA.cities) {
   const r = new Array(YEARS.length).fill(0);
   for (let k = K0; k <= K1; k++) {
     const y = YEARS[k];
-    const sup = supplementIncome.get(ad);
-    if (sup && Number(sup.year || 2025) === y && Number.isFinite(Number(sup.value)) && Number(sup.value) > 0) {
+    // 顶层 income 为 2025 年第一批公报补录；byYear[*].income 为后续按年补录。两者只填空值。
+    const sup = (y === 2025 ? supplementIncome.get(ad) : null) || supplementIncomeByYear[y]?.income?.[ad];
+    if (sup && Number.isFinite(Number(sup.value)) && Number(sup.value) > 0) {
       v[k] = Math.round(Number(sup.value) * 10) / 10;
       m[k] = sup.estimated ? 2 : 1;
       r[k] = ref(sup.url);
@@ -223,7 +228,7 @@ const out = {
   method: '2016–2025 优先采用第一财经城市研究所 337 城宏观面板（与各市统计公报直报值核对一致）；缺失年用同篇公报城镇/农村收入按常住人口城镇化率加权（×1.036 口径校准）；2016 年前不展示',
   range: [2016, 2025],
   panelSource: PANEL_SOURCE,
-  supplement: { file: 'build/supplement_2025.json', income: supplementIncome.size },
+  supplement: { file: 'build/supplement_2025.json', income: supplementIncomeCount },
   refs,
   coverage,
   cities,

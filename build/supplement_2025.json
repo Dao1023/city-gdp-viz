@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-23",
-  "note": "2025年统计公报（HTML + PDF）可核验值；PDF-only 城由嵌入公报 PDF 提取；无文字层或未公布的留空，不插值、不回推。",
+  "note": "2025 年补录含各市统计公报及第一财经城市研究所宏观面板补充；byYear 另含 2024 年面板补齐及 2023–24 收入估算。只填空值，不覆盖已有历史值，不插值、不回推；estimated=true 的单城记录为按明确公式计算的推算/估算值。",
   "gdp": {
     "130600": {
       "name": "保定市",
@@ -1488,5 +1488,1349 @@
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/69208.html",
       "note": "2025年统计公报（PDF）：城镇 44677 元、农村 23607 元，按同篇城镇化率 81.75% 加权，×1.036 口径校准；估算值"
     }
-  }
+  },
+  "byYear": {
+    "2023": {
+      "income": {
+        "540300": {
+          "name": "昌都",
+          "value": 27055.9,
+          "estimated": true,
+          "url": "http://www.tjcn.org/tjgb/26xz/37895.html",
+          "note": "2023 年统计公报：城镇 45190 元、农村 17941 元，按第一财经宏观面板同年城镇化率 30% 加权，×1.036 口径校准；估算值"
+        },
+        "620400": {
+          "name": "白银",
+          "value": 30085.6,
+          "estimated": true,
+          "url": "http://www.tjcn.org/tjgb/28gs/37904.html",
+          "note": "2023 年统计公报：城镇 39455 元、农村 13752 元，按同篇公报城镇化率 59.48% 加权，×1.036 口径校准；估算值"
+        }
+      }
+    },
+    "2024": {
+      "pgdp": {
+        "130800": {
+          "name": "承德",
+          "value": 59583,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "152200": {
+          "name": "兴安盟",
+          "value": 58742,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "152500": {
+          "name": "锡林郭勒盟",
+          "value": 110848,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "152900": {
+          "name": "阿拉善盟",
+          "value": 153185,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "210300": {
+          "name": "鞍山",
+          "value": 67238,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "210600": {
+          "name": "丹东",
+          "value": 48439,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "210900": {
+          "name": "阜新",
+          "value": 41861,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "220300": {
+          "name": "四平",
+          "value": 35040,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "220500": {
+          "name": "通化",
+          "value": 48672,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "220600": {
+          "name": "白山",
+          "value": 63632,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "222400": {
+          "name": "延边州",
+          "value": 53852,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "232700": {
+          "name": "大兴安岭",
+          "value": 56741,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "310000": {
+          "name": "上海",
+          "value": 216467,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "340600": {
+          "name": "淮北",
+          "value": 72543,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "420200": {
+          "name": "黄石",
+          "value": 94601,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "420700": {
+          "name": "鄂州",
+          "value": 125063,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "421100": {
+          "name": "黄冈",
+          "value": 55533,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "422800": {
+          "name": "恩施州",
+          "value": 49098,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "433100": {
+          "name": "湘西州",
+          "value": 35492,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "460100": {
+          "name": "海口",
+          "value": 81904,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "460200": {
+          "name": "三亚",
+          "value": 90428,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "510300": {
+          "name": "自贡",
+          "value": 77531,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "510400": {
+          "name": "攀枝花",
+          "value": 114317,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "510600": {
+          "name": "德阳",
+          "value": 94553,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "510700": {
+          "name": "绵阳",
+          "value": 87000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "511100": {
+          "name": "乐山",
+          "value": 80423,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "511600": {
+          "name": "广安",
+          "value": 50070,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "511800": {
+          "name": "雅安",
+          "value": 75680,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "511900": {
+          "name": "巴中",
+          "value": 33213,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "512000": {
+          "name": "资阳",
+          "value": 48758,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "513200": {
+          "name": "阿坝州",
+          "value": 68979,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "513300": {
+          "name": "甘孜州",
+          "value": 52370,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "513400": {
+          "name": "凉山州",
+          "value": 50421,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "522300": {
+          "name": "黔西南州",
+          "value": 49607,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "522600": {
+          "name": "黔东南州",
+          "value": 38209,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "522700": {
+          "name": "黔南州",
+          "value": 55706,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "530700": {
+          "name": "丽江",
+          "value": 56802,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "532300": {
+          "name": "楚雄州",
+          "value": 86483,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "532500": {
+          "name": "红河州",
+          "value": 68616,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "532600": {
+          "name": "文山州",
+          "value": 45771,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "532800": {
+          "name": "西双版纳州",
+          "value": 67576,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "532900": {
+          "name": "大理州",
+          "value": 60189,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "533100": {
+          "name": "德宏州",
+          "value": 46382,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "533300": {
+          "name": "怒江州",
+          "value": 52275,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "533400": {
+          "name": "迪庆州",
+          "value": 77725,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "540200": {
+          "name": "日喀则",
+          "value": 57531,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "540400": {
+          "name": "林芝",
+          "value": 111261,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "540600": {
+          "name": "那曲",
+          "value": 47898,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：246.34 亿元 × 10000 ÷ 51.43 万人 = 47898 元；GDP、人口均取第一财经城市研究所 2024 年宏观面板，非统计公报直报"
+        },
+        "610300": {
+          "name": "宝鸡",
+          "value": 78267,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "610700": {
+          "name": "汉中",
+          "value": 60391,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "610800": {
+          "name": "榆林",
+          "value": 208995,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "610900": {
+          "name": "安康",
+          "value": 46470,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "622900": {
+          "name": "临夏州",
+          "value": 24091,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "623000": {
+          "name": "甘南州",
+          "value": 38425,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "630100": {
+          "name": "西宁",
+          "value": 75116,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "630200": {
+          "name": "海东",
+          "value": 45411,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "632200": {
+          "name": "海北州",
+          "value": 44312,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "632300": {
+          "name": "黄南州",
+          "value": 43615,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "632500": {
+          "name": "海南州",
+          "value": 47220,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "632600": {
+          "name": "果洛州",
+          "value": 31197,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "632700": {
+          "name": "玉树州",
+          "value": 21280,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：92.42 亿元 × 10000 ÷ 43.43 万人 = 21280 元；GDP、人口均取第一财经城市研究所 2024 年宏观面板，非统计公报直报"
+        },
+        "632800": {
+          "name": "海西州",
+          "value": 179598,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "650200": {
+          "name": "克拉玛依",
+          "value": 255116,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "652300": {
+          "name": "昌吉州",
+          "value": 143648,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "652700": {
+          "name": "博尔塔拉州",
+          "value": 110658,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：540.23 亿元 × 10000 ÷ 48.82 万人 = 110658 元；GDP、人口均取第一财经城市研究所 2024 年宏观面板，非统计公报直报"
+        },
+        "652800": {
+          "name": "巴音郭楞州",
+          "value": 111809,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1692.45 亿元 × 10000 ÷ 151.37 万人 = 111809 元；GDP、人口均取第一财经城市研究所 2024 年宏观面板，非统计公报直报"
+        },
+        "652900": {
+          "name": "阿克苏地区",
+          "value": 71687,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1953.98 亿元 × 10000 ÷ 272.57 万人 = 71687 元；GDP、人口均取第一财经城市研究所 2024 年宏观面板，非统计公报直报"
+        },
+        "653000": {
+          "name": "克孜勒苏州",
+          "value": 40034,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：256.66 亿元 × 10000 ÷ 64.11 万人 = 40034 元；GDP、人口均取第一财经城市研究所 2024 年宏观面板，非统计公报直报"
+        },
+        "653100": {
+          "name": "喀什地区",
+          "value": 33696,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "653200": {
+          "name": "和田地区",
+          "value": 23550,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "654000": {
+          "name": "伊犁州",
+          "value": 70324,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "654200": {
+          "name": "塔城地区",
+          "value": 89756,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "654300": {
+          "name": "阿勒泰地区",
+          "value": 68861,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        }
+      },
+      "gdp": {
+        "513300": {
+          "name": "甘孜州",
+          "value": 580.5,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "610700": {
+          "name": "汉中",
+          "value": 1909.9,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "610900": {
+          "name": "安康",
+          "value": 1140.7,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "611000": {
+          "name": "商洛",
+          "value": 780.1,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "632500": {
+          "name": "海南州",
+          "value": 234.7,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "632700": {
+          "name": "玉树州",
+          "value": 92.4,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "632800": {
+          "name": "海西州",
+          "value": 847.9,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "653000": {
+          "name": "克孜勒苏州",
+          "value": 256.7,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "653100": {
+          "name": "喀什地区",
+          "value": 1626.9,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "653200": {
+          "name": "和田地区",
+          "value": 598.4,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "654200": {
+          "name": "塔城地区",
+          "value": 998.7,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2024 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        }
+      },
+      "income": {
+        "540300": {
+          "name": "昌都",
+          "value": 28235.9,
+          "estimated": true,
+          "url": "https://tjgb.hongheiku.com/djs/62665.html",
+          "note": "2024 年统计公报：城镇 48242 元、农村 19441 元，按第一财经宏观面板同年城镇化率 27.13% 加权，×1.036 口径校准；估算值"
+        },
+        "620400": {
+          "name": "白银",
+          "value": 32200.9,
+          "estimated": true,
+          "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57467.html",
+          "note": "2024 年统计公报：城镇 41586 元、农村 14783 元，按同篇公报城镇化率 60.81% 加权，×1.036 口径校准；估算值"
+        }
+      }
+    },
+    "2025": {
+      "pgdp": {
+        "110000": {
+          "name": "北京",
+          "value": 238705,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "120000": {
+          "name": "天津",
+          "value": 135972,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "130300": {
+          "name": "秦皇岛",
+          "value": 70965,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2200.4 亿元 × 10000 ÷ 310.07 万人 = 70965 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "130800": {
+          "name": "承德",
+          "value": 61400,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2001.7 亿元 × 10000 ÷ 326.01 万人 = 61400 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "140100": {
+          "name": "太原",
+          "value": 97502,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "140300": {
+          "name": "阳泉",
+          "value": 67885,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "150300": {
+          "name": "乌海",
+          "value": 97432,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "210200": {
+          "name": "大连",
+          "value": 132355,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：10002.1 亿元 × 10000 ÷ 755.7 万人 = 132355 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "210400": {
+          "name": "抚顺",
+          "value": 59714,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1003.8 亿元 × 10000 ÷ 168.1 万人 = 59714 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "210500": {
+          "name": "本溪",
+          "value": 82562,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "210700": {
+          "name": "锦州",
+          "value": 53017,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1365.3 亿元 × 10000 ÷ 257.52 万人 = 53017 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "211000": {
+          "name": "辽阳",
+          "value": 66772,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "211200": {
+          "name": "铁岭",
+          "value": 35703,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "220100": {
+          "name": "长春",
+          "value": 87925,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：8005.59 亿元 × 10000 ÷ 910.5 万人 = 87925 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "220200": {
+          "name": "吉林",
+          "value": 48982,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "220300": {
+          "name": "四平",
+          "value": 37369,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：601.57 亿元 × 10000 ÷ 160.98 万人 = 37369 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "220500": {
+          "name": "通化",
+          "value": 51625,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：592.14 亿元 × 10000 ÷ 114.7 万人 = 51625 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "220600": {
+          "name": "白山",
+          "value": 67425,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：590.17 亿元 × 10000 ÷ 87.53 万人 = 67425 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "230100": {
+          "name": "哈尔滨",
+          "value": 62592,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：6188.5 亿元 × 10000 ÷ 988.7 万人 = 62592 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "230700": {
+          "name": "伊春",
+          "value": 47316,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "231100": {
+          "name": "黑河",
+          "value": 62378,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：742.3 亿元 × 10000 ÷ 119 万人 = 62378 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "310000": {
+          "name": "上海",
+          "value": 228434,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "320200": {
+          "name": "无锡",
+          "value": 223000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "320400": {
+          "name": "常州",
+          "value": 207000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "320500": {
+          "name": "苏州",
+          "value": 213000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "320600": {
+          "name": "南通",
+          "value": 166000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "320900": {
+          "name": "盐城",
+          "value": 121000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "321000": {
+          "name": "扬州",
+          "value": 176493,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：8056.75 亿元 × 10000 ÷ 456.49 万人 = 176493 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "321300": {
+          "name": "宿迁",
+          "value": 101166,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "330100": {
+          "name": "杭州",
+          "value": 181732,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "330400": {
+          "name": "嘉兴",
+          "value": 139935,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "330500": {
+          "name": "湖州",
+          "value": 128249,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：4452.8 亿元 × 10000 ÷ 347.2 万人 = 128249 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "330900": {
+          "name": "舟山",
+          "value": 199000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "331000": {
+          "name": "台州",
+          "value": 103875,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "340100": {
+          "name": "合肥",
+          "value": 142029,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：14210 亿元 × 10000 ÷ 1000.5 万人 = 142029 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "340500": {
+          "name": "马鞍山",
+          "value": 133251,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "341500": {
+          "name": "六安",
+          "value": 56549,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2407.3 亿元 × 10000 ÷ 425.7 万人 = 56549 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "341700": {
+          "name": "池州",
+          "value": 93000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "341800": {
+          "name": "宣城",
+          "value": 87235,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2148.6 亿元 × 10000 ÷ 246.3 万人 = 87235 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "350100": {
+          "name": "福州",
+          "value": 177354,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：15112.32 亿元 × 10000 ÷ 852.1 万人 = 177354 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "350200": {
+          "name": "厦门",
+          "value": 167388,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：8980.37 亿元 × 10000 ÷ 536.5 万人 = 167388 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "350500": {
+          "name": "泉州",
+          "value": 150000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "360100": {
+          "name": "南昌",
+          "value": 120000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "360200": {
+          "name": "景德镇",
+          "value": 73535,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "360800": {
+          "name": "吉安",
+          "value": 72040,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "370100": {
+          "name": "济南",
+          "value": 147775,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：14210 亿元 × 10000 ÷ 961.6 万人 = 147775 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "370200": {
+          "name": "青岛",
+          "value": 166998,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：17560.67 亿元 × 10000 ÷ 1051.55 万人 = 166998 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "370300": {
+          "name": "淄博",
+          "value": 108000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "370400": {
+          "name": "枣庄",
+          "value": 65849,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2502.52 亿元 × 10000 ÷ 380.04 万人 = 65849 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "370500": {
+          "name": "东营",
+          "value": 203670,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：4502.73 亿元 × 10000 ÷ 221.08 万人 = 203670 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "370600": {
+          "name": "烟台",
+          "value": 162145,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：11350.98 亿元 × 10000 ÷ 700.05 万人 = 162145 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "370700": {
+          "name": "潍坊",
+          "value": 92624,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：8587.36 亿元 × 10000 ÷ 927.12 万人 = 92624 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "370800": {
+          "name": "济宁",
+          "value": 75383,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：6128.1 亿元 × 10000 ÷ 812.93 万人 = 75383 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "370900": {
+          "name": "泰安",
+          "value": 72700,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：3803.5 亿元 × 10000 ÷ 523.18 万人 = 72700 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "371000": {
+          "name": "威海",
+          "value": 133813,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：3896.09 亿元 × 10000 ÷ 291.16 万人 = 133813 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "371100": {
+          "name": "日照",
+          "value": 92423,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2689.96 亿元 × 10000 ÷ 291.05 万人 = 92423 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "371300": {
+          "name": "临沂",
+          "value": 63777,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：6862.2 亿元 × 10000 ÷ 1075.96 万人 = 63777 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "371400": {
+          "name": "德州",
+          "value": 77666,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：4214.61 亿元 × 10000 ÷ 542.66 万人 = 77666 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "371500": {
+          "name": "聊城",
+          "value": 57378,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：3304.15 亿元 × 10000 ÷ 575.86 万人 = 57378 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "371600": {
+          "name": "滨州",
+          "value": 92475,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：3558.17 亿元 × 10000 ÷ 384.77 万人 = 92475 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "371700": {
+          "name": "菏泽",
+          "value": 58542,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：4937.4 亿元 × 10000 ÷ 843.4 万人 = 58542 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "410300": {
+          "name": "洛阳",
+          "value": 87033,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：6164.52 亿元 × 10000 ÷ 708.3 万人 = 87033 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "411300": {
+          "name": "南阳",
+          "value": 55006,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：5167.86 亿元 × 10000 ÷ 939.5 万人 = 55006 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "411700": {
+          "name": "驻马店",
+          "value": 52585,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：3501.64 亿元 × 10000 ÷ 665.9 万人 = 52585 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "420100": {
+          "name": "武汉",
+          "value": 159771,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：22147.35 亿元 × 10000 ÷ 1386.19 万人 = 159771 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "420200": {
+          "name": "黄石",
+          "value": 100086,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2430.28 亿元 × 10000 ÷ 242.82 万人 = 100086 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "420600": {
+          "name": "襄阳",
+          "value": 116000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "420700": {
+          "name": "鄂州",
+          "value": 132487,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1416.02 亿元 × 10000 ÷ 106.88 万人 = 132487 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "421100": {
+          "name": "黄冈",
+          "value": 57454,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：3303.59 亿元 × 10000 ÷ 575 万人 = 57454 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "422800": {
+          "name": "恩施州",
+          "value": 51772,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "430100": {
+          "name": "长沙",
+          "value": 146789,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：15737.82 亿元 × 10000 ÷ 1072.14 万人 = 146789 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "430200": {
+          "name": "株洲",
+          "value": 106120,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "430700": {
+          "name": "常德",
+          "value": 93428,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：4770.9 亿元 × 10000 ÷ 510.65 万人 = 93428 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "430800": {
+          "name": "张家界",
+          "value": 45274,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "431200": {
+          "name": "怀化",
+          "value": 49809,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "433100": {
+          "name": "湘西州",
+          "value": 37434,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "440600": {
+          "name": "佛山",
+          "value": 134370,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：13157.35 亿元 × 10000 ÷ 979.19 万人 = 134370 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "441400": {
+          "name": "梅州",
+          "value": 41353,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "441700": {
+          "name": "阳江",
+          "value": 63800,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "445100": {
+          "name": "潮州",
+          "value": 56327,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "460100": {
+          "name": "海口",
+          "value": 83855,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2562.85 亿元 × 10000 ÷ 305.63 万人 = 83855 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "460200": {
+          "name": "三亚",
+          "value": 91011,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1033.88 亿元 × 10000 ÷ 113.6 万人 = 91011 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "500000": {
+          "name": "重庆",
+          "value": 105874,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "510400": {
+          "name": "攀枝花",
+          "value": 115349,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1409.57 亿元 × 10000 ÷ 122.2 万人 = 115349 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "510600": {
+          "name": "德阳",
+          "value": 99039,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：3387.12 亿元 × 10000 ÷ 342 万人 = 99039 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "511100": {
+          "name": "乐山",
+          "value": 80203,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2501.54 亿元 × 10000 ÷ 311.9 万人 = 80203 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "511800": {
+          "name": "雅安",
+          "value": 80028,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1131.6 亿元 × 10000 ÷ 141.4 万人 = 80028 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "512000": {
+          "name": "资阳",
+          "value": 52429,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1150.81 亿元 × 10000 ÷ 219.5 万人 = 52429 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "513200": {
+          "name": "阿坝州",
+          "value": 72607,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：601.19 亿元 × 10000 ÷ 82.8 万人 = 72607 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "513300": {
+          "name": "甘孜州",
+          "value": 54987,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "513400": {
+          "name": "凉山州",
+          "value": 52962,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：2605.75 亿元 × 10000 ÷ 492 万人 = 52962 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "520300": {
+          "name": "遵义",
+          "value": 80333,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "530700": {
+          "name": "丽江",
+          "value": 59911,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：744.27 亿元 × 10000 ÷ 124.23 万人 = 59911 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "532300": {
+          "name": "楚雄州",
+          "value": 87730,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "533400": {
+          "name": "迪庆州",
+          "value": 80164,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "540600": {
+          "name": "那曲",
+          "value": 51795,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：267.83 亿元 × 10000 ÷ 51.71 万人 = 51795 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "610200": {
+          "name": "铜川",
+          "value": 86267,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "610600": {
+          "name": "延安",
+          "value": 106200,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "610700": {
+          "name": "汉中",
+          "value": 63747,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "630100": {
+          "name": "西宁",
+          "value": 77347,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1914.8 亿元 × 10000 ÷ 247.56 万人 = 77347 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "632300": {
+          "name": "黄南州",
+          "value": 44078,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "632500": {
+          "name": "海南州",
+          "value": 54644,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "632700": {
+          "name": "玉树州",
+          "value": 22234,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：97.43 亿元 × 10000 ÷ 43.82 万人 = 22234 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "632800": {
+          "name": "海西州",
+          "value": 193031,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "640500": {
+          "name": "中卫",
+          "value": 58398,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "650200": {
+          "name": "克拉玛依",
+          "value": 262948,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1303.96 亿元 × 10000 ÷ 49.59 万人 = 262948 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "652700": {
+          "name": "博尔塔拉州",
+          "value": 110000,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：人均地区生产总值（元，公报/面板直报）；仅补当年空缺，不覆盖已有值"
+        },
+        "652800": {
+          "name": "巴音郭楞州",
+          "value": 117503,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：1723.53 亿元 × 10000 ÷ 146.68 万人 = 117503 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        },
+        "653000": {
+          "name": "克孜勒苏州",
+          "value": 42491,
+          "estimated": true,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "按 GDP÷年末常住人口推算：272.24 亿元 × 10000 ÷ 64.07 万人 = 42491 元；GDP、人口均取第一财经城市研究所 2025 年宏观面板，非统计公报直报"
+        }
+      },
+      "gdp": {
+        "130300": {
+          "name": "秦皇岛",
+          "value": 2200.4,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "220200": {
+          "name": "吉林",
+          "value": 1702.3,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "230900": {
+          "name": "七台河",
+          "value": 249.4,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "422800": {
+          "name": "恩施州",
+          "value": 1742,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "430800": {
+          "name": "张家界",
+          "value": 667.8,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "533400": {
+          "name": "迪庆州",
+          "value": 316.7,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "610700": {
+          "name": "汉中",
+          "value": 2003.9,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "632500": {
+          "name": "海南州",
+          "value": 246.3,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "632800": {
+          "name": "海西州",
+          "value": 917.3,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "652900": {
+          "name": "阿克苏地区",
+          "value": 2043,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "653000": {
+          "name": "克孜勒苏州",
+          "value": 272.2,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        },
+        "653100": {
+          "name": "喀什地区",
+          "value": 1752.1,
+          "url": "https://www.datayicai.com/mcp/zhicheng",
+          "note": "第一财经城市研究所 337 城宏观面板（2025 年）：地区生产总值（亿元，当年价）；仅补当年空缺，不覆盖已有值"
+        }
+      }
+    }
+  },
+  "panelSource": "https://www.datayicai.com/mcp/zhicheng"
 }

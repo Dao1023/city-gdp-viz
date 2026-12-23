@@ -1,15 +1,16 @@
 /**
  * build_data_2025.mjs —— 生成 data/cities.js（含 2025 年公报补录）
  *
- * 基础数据仍来自 CEIC 解析缓存；2025 年部分城市的 GDP / 人均 GDP
- * 来自 build/supplement_2025.json（逐条附统计公报 URL）。
+ * 基础数据仍来自 CEIC 解析缓存；GDP / 人均 GDP 的缺口来自
+ * build/supplement_2025.json：2025 年公报、面板补录，以及 2024 年面板补录。
+ * 逐条附来源 URL；estimated=true 的人均 GDP 为 GDP÷年末常住人口推算值。
  * 可重复运行：node build/build_data_2025.mjs
  *
  * 输入：
  *   recon/cache/gdp.json、match.json、pgdp.csv
  *   build/supplement_2025.json
  * 输出：
- *   data/cities.js  window.DATA={years,cities:[{i,n,p,dv,v,pg,s}],nat,natN,supplement}
+ *   data/cities.js  window.DATA={years,cities:[{i,n,p,dv,v,pg,s,pgSrc,gdpSrc,pgEst}],nat,natN,supplement}
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -107,23 +108,56 @@ for (const full of gdp.names) {
 }
 cities.sort((a, b) => a.i.localeCompare(b.i));
 
-/* ---------------- 4. 2025 公报补录 ---------------- */
+/* ---------------- 4. 成果补录：只填空值，不覆盖已有历史值 ---------------- */
 const supplement = JSON.parse(fs.readFileSync(SUPPLEMENT_FILE, 'utf8'));
+const PANEL_SOURCE = supplement.panelSource || 'https://www.datayicai.com/mcp/zhicheng';
 const byAd = new Map(cities.map(c => [c.i, c]));
 let suppGdp = 0, suppPgdp = 0, skipped = [];
 for (const [ad, rec] of Object.entries(supplement.gdp || {})) {
   const c = byAd.get(ad);
   if (!c) { skipped.push('gdp ' + ad); continue; }
+  if (c.v[K2025] != null) continue;
   c.v[K2025] = Math.round(rec.value * 10) / 10;
   (c.s ||= {}).gdp = rec.url;
+  (c.gdpSrc ||= {})[2025] = rec.url;
   suppGdp++;
 }
 for (const [ad, rec] of Object.entries(supplement.pgdp || {})) {
   const c = byAd.get(ad);
   if (!c) { skipped.push('pgdp ' + ad); continue; }
+  if (c.pg[K2025] != null) continue;
   c.pg[K2025] = Math.round(rec.value);
   (c.s ||= {}).pgdp = rec.url;
+  (c.pgSrc ||= {})[2025] = rec.url;
+  if (rec.estimated) (c.pgEst ||= []).push(2025);
   suppPgdp++;
+}
+const suppByYear = {};
+let byGdp = 0, byPgdp = 0, byPgEst = 0;
+for (const [ys, recs] of Object.entries(supplement.byYear || {})) {
+  const y = Number(ys), k = years.indexOf(y);
+  if (k < 0) { skipped.push('year ' + ys); continue; }
+  suppByYear[y] = { gdp: 0, pgdp: 0, pgdpEstimated: 0 };
+  for (const [ad, rec] of Object.entries(recs.gdp || {})) {
+    const c = byAd.get(ad);
+    if (!c) { skipped.push('gdp ' + y + ' ' + ad); continue; }
+    if (c.v[k] != null || !(rec.value > 0)) continue;
+    c.v[k] = Math.round(rec.value * 10) / 10;
+    (c.gdpSrc ||= {})[y] = rec.url || PANEL_SOURCE;
+    suppByYear[y].gdp++; byGdp++;
+  }
+  for (const [ad, rec] of Object.entries(recs.pgdp || {})) {
+    const c = byAd.get(ad);
+    if (!c) { skipped.push('pgdp ' + y + ' ' + ad); continue; }
+    if (c.pg[k] != null || !(rec.value > 0)) continue;
+    c.pg[k] = Math.round(rec.value);
+    (c.pgSrc ||= {})[y] = rec.url || PANEL_SOURCE;
+    if (rec.estimated) {
+      (c.pgEst ||= []).push(y);
+      suppByYear[y].pgdpEstimated++; byPgEst++;
+    }
+    suppByYear[y].pgdp++; byPgdp++;
+  }
 }
 
 /* ---------------- 5. 全国汇总（本样本合计） ---------------- */
@@ -139,7 +173,7 @@ const nanCount = cities.reduce((a, c) => a + c.v.filter(x => x !== null && !isFi
 const pg2025 = cities.filter(c => c.pg[K2025] != null).length;
 const payload = {
   generated: new Date().toISOString().slice(0, 19),
-  source: 'CEIC 导出（经 vegetarianwolf/dachuang 汇编），当年价，单位亿元；2025 部分城市由各市统计公报补录',
+  source: 'CEIC 导出（经 vegetarianwolf/dachuang 汇编），当年价，单位亿元；2025 年 GDP / 人均 GDP 另由各市统计公报与第一财经城市研究所宏观面板补充，部分人均 GDP 为 GDP÷常住人口推算值',
   years,
   cities,
   nat: nat.map(x => x[0]),
@@ -147,15 +181,23 @@ const payload = {
   supplement: {
     year: 2025,
     file: 'build/supplement_2025.json',
-    gdp: suppGdp,
-    pgdp: suppPgdp,
-    note: '仅补录统计公报可核验值；未插值、未回推。',
+    gdp: suppGdp + (suppByYear[2025]?.gdp || 0),
+    pgdp: suppPgdp + (suppByYear[2025]?.pgdp || 0),
+    pgdpEstimated: suppByYear[2025]?.pgdpEstimated || 0,
+    byYear: { 2024: { gdp: suppByYear[2024]?.gdp || 0, pgdp: suppByYear[2024]?.pgdp || 0, pgdpEstimated: suppByYear[2024]?.pgdpEstimated || 0 }, 2025: suppByYear[2025] || { gdp: 0, pgdp: 0, pgdpEstimated: 0 } },
+    panelSource: PANEL_SOURCE,
+    note: '只补原文/面板可核验值，仅填空值、不覆盖已有历史值；estimated=true 的 pgdp 按当年 GDP÷年末常住人口推算。不插值、不回推。',
   },
 };
 const js = '/* 自动生成，勿手改。构建脚本 build/build_data_2025.mjs */\nwindow.DATA=' + JSON.stringify(payload) + ';\n';
 fs.writeFileSync(path.join(OUT, 'cities.js'), js);
 console.log('写出 data/cities.js', (Buffer.byteLength(js) / 1024).toFixed(1) + ' KB');
 console.log('城市数', cities.length, '缺 adcode', missingAdcode.length);
-console.log('2025 GDP 补录', suppGdp, '2025 人均GDP 补录', suppPgdp, '2025 人均GDP 覆盖', pg2025);
+console.log('2025 公报补录：GDP', suppGdp, '人均GDP', suppPgdp);
+console.log('byYear 补录：GDP', byGdp, '人均GDP', byPgdp, '其中推算', byPgEst);
+console.log('2025 人均GDP 覆盖', pg2025, '（含推算）');
 console.log('NaN 值', nanCount, '跳过', skipped.join(',') || '无');
-console.log('2025 GDP 覆盖', covByYear.find(([y]) => y === 2025)?.[1]);
+for (const y of [2024, 2025]) {
+  const k = years.indexOf(y);
+  console.log(y, 'GDP 覆盖', covByYear[k][1], '人均GDP 覆盖', cities.filter(c => c.pg[k] != null).length);
+}
