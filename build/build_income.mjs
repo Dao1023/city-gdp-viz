@@ -30,8 +30,11 @@ if (K0 < 0) throw new Error('cities.js 缺少 2016 年');
 
 const site = new Map(DATA.cities.map((c) => [String(c.i), c]));
 const PANEL_FILE = path.join(RECON, 'external/macro_panel_2016_2025_337.csv');
+const SUPPLEMENT_FILE = path.join(ROOT, 'build/supplement_2025.json');
 const PANEL_SOURCE = 'https://www.datayicai.com/mcp/zhicheng';
 const CALIBRATION = 1.036;
+const SUPPLEMENT = fs.existsSync(SUPPLEMENT_FILE) ? JSON.parse(fs.readFileSync(SUPPLEMENT_FILE, 'utf8')) : {};
+const supplementIncome = new Map(Object.entries(SUPPLEMENT.income || {}));
 
 function parseCsv(text) {
   const src = text.replace(/^\uFEFF/, '');
@@ -163,6 +166,16 @@ for (const c of DATA.cities) {
   const r = new Array(YEARS.length).fill(0);
   for (let k = K0; k <= K1; k++) {
     const y = YEARS[k];
+    const sup = supplementIncome.get(ad);
+    if (sup && Number(sup.year || 2025) === y && Number.isFinite(Number(sup.value)) && Number(sup.value) > 0) {
+      v[k] = Math.round(Number(sup.value) * 10) / 10;
+      m[k] = sup.estimated ? 2 : 1;
+      r[k] = ref(sup.url);
+      if (sup.estimated) coverage[y].estimated++;
+      else coverage[y].direct++;
+      coverage[y].total++;
+      continue;
+    }
     const p = panel.get(ad)?.get(y);
     if (p && p.v > 0) {
       v[k] = Math.round(p.v * 10) / 10;
@@ -210,6 +223,7 @@ const out = {
   method: '2016–2025 优先采用第一财经城市研究所 337 城宏观面板（与各市统计公报直报值核对一致）；缺失年用同篇公报城镇/农村收入按常住人口城镇化率加权（×1.036 口径校准）；2016 年前不展示',
   range: [2016, 2025],
   panelSource: PANEL_SOURCE,
+  supplement: { file: 'build/supplement_2025.json', income: supplementIncome.size },
   refs,
   coverage,
   cities,

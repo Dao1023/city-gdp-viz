@@ -1,0 +1,1145 @@
+{
+  "generated": "2026-12-23",
+  "note": "仅收录各市 2025 年国民经济和社会发展统计公报中可直接核验的数值；不做插值、不回推，不把 2024 年值冒充 2025。",
+  "gdp": {
+    "130600": {
+      "name": "保定市",
+      "value": 4540.3,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73717.html",
+      "note": "全市（不含定州）口径，与2024年同口径可比；公报含定州口径为5002.5亿元"
+    },
+    "130700": {
+      "name": "张家口市",
+      "value": 1970.7,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76993.html",
+      "note": ""
+    },
+    "220400": {
+      "name": "辽源市",
+      "value": 547.09,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74180.html",
+      "note": ""
+    },
+    "220600": {
+      "name": "白山市",
+      "value": 590.17,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75795.html",
+      "note": ""
+    },
+    "220700": {
+      "name": "松原市",
+      "value": 1030.6,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74411.html",
+      "note": ""
+    },
+    "230800": {
+      "name": "佳木斯市",
+      "value": 1052.3,
+      "url": "https://tjgb.hongheiku.com/djs/69827.html",
+      "note": ""
+    },
+    "460400": {
+      "name": "儋州市",
+      "value": 1030.34,
+      "url": "https://tjgb.hongheiku.com/djs/69410.html",
+      "note": ""
+    },
+    "540100": {
+      "name": "拉萨市",
+      "value": 1090.99,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71274.html",
+      "note": ""
+    },
+    "540400": {
+      "name": "林芝市",
+      "value": 292.34,
+      "url": "https://tjgb.hongheiku.com/djs/70211.html",
+      "note": ""
+    },
+    "540500": {
+      "name": "山南市",
+      "value": 331.8,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71854.html",
+      "note": ""
+    },
+    "540600": {
+      "name": "那曲市",
+      "value": 267.83,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74458.html",
+      "note": ""
+    },
+    "610200": {
+      "name": "铜川市",
+      "value": 607.15,
+      "url": "https://tjgb.hongheiku.com/djs/69656.html",
+      "note": ""
+    },
+    "650400": {
+      "name": "吐鲁番市",
+      "value": 668.1,
+      "url": "https://tjgb.hongheiku.com/djs/69147.html",
+      "note": ""
+    }
+  },
+  "pgdp": {
+    "130100": {
+      "name": "石家庄市",
+      "value": 76926,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72628.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "130400": {
+      "name": "邯郸市",
+      "value": 53628,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74122.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "130500": {
+      "name": "邢台市",
+      "value": 40879,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/79380.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "130600": {
+      "name": "保定市",
+      "value": 50317,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73717.html",
+      "note": "全市（不含定州）口径"
+    },
+    "130700": {
+      "name": "张家口市",
+      "value": 49000,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76993.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "140200": {
+      "name": "大同市",
+      "value": 59554,
+      "url": "https://tjgb.hongheiku.com/djs/69248.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "140400": {
+      "name": "长治市",
+      "value": 82892,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/77040.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "140500": {
+      "name": "晋城市",
+      "value": 112821,
+      "url": "https://tjgb.hongheiku.com/djs/71318.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "140600": {
+      "name": "朔州市",
+      "value": 83337,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/77050.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "140700": {
+      "name": "晋中市",
+      "value": 74252,
+      "url": "https://tjgb.hongheiku.com/djs/68770.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "140800": {
+      "name": "运城市",
+      "value": 48322,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/79133.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "140900": {
+      "name": "忻州市",
+      "value": 51474,
+      "url": "https://tjgb.hongheiku.com/djs/70097.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "141000": {
+      "name": "临汾市",
+      "value": 65406,
+      "url": "https://tjgb.hongheiku.com/djs/69777.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "150100": {
+      "name": "呼和浩特市",
+      "value": 117212.9,
+      "url": "https://tjgb.hongheiku.com/djs/68932.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "150200": {
+      "name": "包头市",
+      "value": 170105,
+      "url": "https://tjgb.hongheiku.com/djs/69271.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "150400": {
+      "name": "赤峰市",
+      "value": 61562,
+      "url": "https://tjgb.hongheiku.com/djs/69183.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "150500": {
+      "name": "通辽市",
+      "value": 62847,
+      "url": "https://tjgb.hongheiku.com/djs/69220.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "150600": {
+      "name": "鄂尔多斯市",
+      "value": 272704,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/68884.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "150800": {
+      "name": "巴彦淖尔市",
+      "value": 86322,
+      "url": "https://tjgb.hongheiku.com/djs/69618.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "150900": {
+      "name": "乌兰察布市",
+      "value": 80272,
+      "url": "https://tjgb.hongheiku.com/djs/68674.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "152200": {
+      "name": "兴安盟",
+      "value": 62278,
+      "url": "https://tjgb.hongheiku.com/djs/68632.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "152500": {
+      "name": "锡林郭勒盟",
+      "value": 116728,
+      "url": "https://tjgb.hongheiku.com/djs/68695.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "152900": {
+      "name": "阿拉善盟",
+      "value": 155110,
+      "url": "https://tjgb.hongheiku.com/djs/68611.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "210100": {
+      "name": "沈阳市",
+      "value": 98281,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72374.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "211400": {
+      "name": "葫芦岛市",
+      "value": 43963,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72768.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "220400": {
+      "name": "辽源市",
+      "value": 60619,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74180.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "220700": {
+      "name": "松原市",
+      "value": 49727,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74411.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "220800": {
+      "name": "白城市",
+      "value": 43672,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76637.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "222400": {
+      "name": "延边朝鲜族自治州",
+      "value": 56606,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/79120.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "230200": {
+      "name": "齐齐哈尔市",
+      "value": 37946,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74433.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "230300": {
+      "name": "鸡西市",
+      "value": 46655,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/80295.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "230500": {
+      "name": "双鸭山市",
+      "value": 51221,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75705.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "231200": {
+      "name": "绥化市",
+      "value": 37522,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72618.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "320100": {
+      "name": "南京市",
+      "value": 202220,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73718.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "320300": {
+      "name": "徐州市",
+      "value": 110777,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74173.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "320800": {
+      "name": "淮安市",
+      "value": 124879,
+      "url": "https://tjgb.hongheiku.com/djs/70353.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "321100": {
+      "name": "镇江市",
+      "value": 177849,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76615.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "321200": {
+      "name": "泰州市",
+      "value": 162583,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74874.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "330200": {
+      "name": "宁波市",
+      "value": 190879,
+      "url": "https://tjgb.hongheiku.com/djs/69232.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "330300": {
+      "name": "温州市",
+      "value": 103411,
+      "url": "https://tjgb.hongheiku.com/djs/69549.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "330600": {
+      "name": "绍兴市",
+      "value": 164314,
+      "url": "https://tjgb.hongheiku.com/djs/70144.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "330700": {
+      "name": "金华市",
+      "value": 101029,
+      "url": "https://tjgb.hongheiku.com/djs/69707.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "330800": {
+      "name": "衢州市",
+      "value": 104510,
+      "url": "https://tjgb.hongheiku.com/djs/70952.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "331100": {
+      "name": "丽水市",
+      "value": 90769,
+      "url": "https://tjgb.hongheiku.com/djs/70411.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "340400": {
+      "name": "淮南市",
+      "value": 58154,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75125.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "340700": {
+      "name": "铜陵市",
+      "value": 109215,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75108.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "340800": {
+      "name": "安庆市",
+      "value": 81121,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75589.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "341100": {
+      "name": "滁州市",
+      "value": 104380,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75890.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "341200": {
+      "name": "阜阳市",
+      "value": 47096,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74384.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "350400": {
+      "name": "三明市",
+      "value": 104232,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74141.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "350700": {
+      "name": "南平市",
+      "value": 83785,
+      "url": "https://tjgb.hongheiku.com/djs/69070.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "350800": {
+      "name": "龙岩市",
+      "value": 133628,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/68737.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "350900": {
+      "name": "宁德市",
+      "value": 134124,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/70415.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "360300": {
+      "name": "萍乡市",
+      "value": 71220,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76987.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "360500": {
+      "name": "新余市",
+      "value": 101997,
+      "url": "https://tjgb.hongheiku.com/djs/69914.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "360600": {
+      "name": "鹰潭市",
+      "value": 127413,
+      "url": "https://tjgb.hongheiku.com/djs/70467.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "360700": {
+      "name": "赣州市",
+      "value": 58284,
+      "url": "https://tjgb.hongheiku.com/djs/69655.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "360900": {
+      "name": "宜春市",
+      "value": 80871,
+      "url": "https://tjgb.hongheiku.com/djs/70424.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "361000": {
+      "name": "抚州市",
+      "value": 64914,
+      "url": "https://tjgb.hongheiku.com/djs/70164.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "361100": {
+      "name": "上饶市",
+      "value": 62366,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71249.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "410100": {
+      "name": "郑州市",
+      "value": 116264,
+      "url": "https://tjgb.hongheiku.com/djs/69360.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "410200": {
+      "name": "开封市",
+      "value": 60950,
+      "url": "https://tjgb.hongheiku.com/djs/70907.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "410400": {
+      "name": "平顶山市",
+      "value": 60276,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75808.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "410500": {
+      "name": "安阳市",
+      "value": 51485,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72689.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "410600": {
+      "name": "鹤壁市",
+      "value": 73506,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72286.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "410700": {
+      "name": "新乡市",
+      "value": 60424,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72753.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "410900": {
+      "name": "濮阳市",
+      "value": 57294,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74371.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "411000": {
+      "name": "许昌市",
+      "value": 82348,
+      "url": "https://tjgb.hongheiku.com/djs/70401.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "411200": {
+      "name": "三门峡市",
+      "value": 85088,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74494.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "411400": {
+      "name": "商丘市",
+      "value": 45753,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71808.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "411500": {
+      "name": "信阳市",
+      "value": 53461,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72155.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "411600": {
+      "name": "周口市",
+      "value": 44235,
+      "url": "https://tjgb.hongheiku.com/djs/70352.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "420300": {
+      "name": "十堰市",
+      "value": 86322,
+      "url": "https://tjgb.hongheiku.com/djs/71265.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "420500": {
+      "name": "宜昌市",
+      "value": 165180,
+      "url": "https://tjgb.hongheiku.com/djs/68694.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "420800": {
+      "name": "荆门市",
+      "value": 102350,
+      "url": "https://tjgb.hongheiku.com/djs/69469.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "421000": {
+      "name": "荆州市",
+      "value": 72745,
+      "url": "https://tjgb.hongheiku.com/djs/68606.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "421200": {
+      "name": "咸宁市",
+      "value": 78359,
+      "url": "https://tjgb.hongheiku.com/djs/70903.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "421300": {
+      "name": "随州市",
+      "value": 75287,
+      "url": "https://tjgb.hongheiku.com/djs/69103.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "429005": {
+      "name": "潜江市",
+      "value": 122576,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/77047.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "429006": {
+      "name": "天门市",
+      "value": 76944.04,
+      "url": "https://tjgb.hongheiku.com/djs/69828.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "430400": {
+      "name": "衡阳市",
+      "value": 73286,
+      "url": "https://tjgb.hongheiku.com/djs/70059.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "430500": {
+      "name": "邵阳市",
+      "value": 46075,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71491.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "430600": {
+      "name": "岳阳市",
+      "value": 108604,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76206.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "430900": {
+      "name": "益阳市",
+      "value": 64128,
+      "url": "https://tjgb.hongheiku.com/djs/69701.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "431000": {
+      "name": "郴州市",
+      "value": 76672,
+      "url": "https://tjgb.hongheiku.com/djs/68895.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "431100": {
+      "name": "永州市",
+      "value": 56778,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71833.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "431300": {
+      "name": "娄底市",
+      "value": 60381,
+      "url": "https://tjgb.hongheiku.com/djs/69522.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "440100": {
+      "name": "广州市",
+      "value": 168279,
+      "url": "https://tjgb.hongheiku.com/djs/69954.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "440200": {
+      "name": "韶关市",
+      "value": 59946,
+      "url": "https://tjgb.hongheiku.com/djs/69464.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "440300": {
+      "name": "深圳市",
+      "value": 213763,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72654.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "440500": {
+      "name": "汕头市",
+      "value": 54227,
+      "url": "https://tjgb.hongheiku.com/djs/70119.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "440800": {
+      "name": "湛江市",
+      "value": 55504,
+      "url": "https://tjgb.hongheiku.com/djs/69257.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "440900": {
+      "name": "茂名市",
+      "value": 65504,
+      "url": "https://tjgb.hongheiku.com/djs/72460.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "441200": {
+      "name": "肇庆市",
+      "value": 72107,
+      "url": "https://tjgb.hongheiku.com/djs/76602.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "441500": {
+      "name": "汕尾市",
+      "value": 57027,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73237.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "441600": {
+      "name": "河源市",
+      "value": 50770,
+      "url": "https://tjgb.hongheiku.com/djs/69381.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "441800": {
+      "name": "清远市",
+      "value": 58188,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76962.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "441900": {
+      "name": "东莞市",
+      "value": 119415,
+      "url": "https://tjgb.hongheiku.com/djs/69935.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "442000": {
+      "name": "中山市",
+      "value": 93980,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72825.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "450100": {
+      "name": "南宁市",
+      "value": 69071,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72266.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "450200": {
+      "name": "柳州市",
+      "value": 74878,
+      "url": "https://tjgb.hongheiku.com/djs/71063.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "450300": {
+      "name": "桂林市",
+      "value": 52392,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74429.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "450400": {
+      "name": "梧州市",
+      "value": 60873,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73701.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "450500": {
+      "name": "北海市",
+      "value": 103791,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75009.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "450600": {
+      "name": "防城港市",
+      "value": 111295,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73667.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "450700": {
+      "name": "钦州市",
+      "value": 57501,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74809.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "450800": {
+      "name": "贵港市",
+      "value": 38107,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74690.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "450900": {
+      "name": "玉林市",
+      "value": 42137,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74278.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "451000": {
+      "name": "百色市",
+      "value": 61004,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76122.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "451100": {
+      "name": "贺州市",
+      "value": 50647,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75240.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "451200": {
+      "name": "河池市",
+      "value": 44142,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74444.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "451300": {
+      "name": "来宾市",
+      "value": 52232,
+      "url": "https://tjgb.hongheiku.com/djs/70175.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "451400": {
+      "name": "崇左市",
+      "value": 66625,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76239.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "460400": {
+      "name": "儋州市",
+      "value": 100664,
+      "url": "https://tjgb.hongheiku.com/djs/69410.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "469001": {
+      "name": "五指山市",
+      "value": 45518,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71482.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "469007": {
+      "name": "东方市",
+      "value": 61795,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72836.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "469021": {
+      "name": "定安县",
+      "value": 48725,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72863.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "469022": {
+      "name": "屯昌县",
+      "value": 45677,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75315.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "469023": {
+      "name": "澄迈县",
+      "value": 110178,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/80288.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "469025": {
+      "name": "白沙黎族自治县",
+      "value": 43915,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72551.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "469026": {
+      "name": "昌江黎族自治县",
+      "value": 70119,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/70249.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "469027": {
+      "name": "乐东黎族自治县",
+      "value": 49478,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76614.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "469028": {
+      "name": "陵水黎族自治县",
+      "value": 74934,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75444.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "510100": {
+      "name": "成都市",
+      "value": 115155,
+      "url": "https://tjgb.hongheiku.com/djs/68696.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "510300": {
+      "name": "自贡市",
+      "value": 83209,
+      "url": "https://tjgb.hongheiku.com/djs/70041.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "510900": {
+      "name": "遂宁市",
+      "value": 72871,
+      "url": "https://tjgb.hongheiku.com/djs/70466.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "511000": {
+      "name": "内江市",
+      "value": 67511,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/69210.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "511300": {
+      "name": "南充市",
+      "value": 53224,
+      "url": "https://tjgb.hongheiku.com/djs/69619.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "511400": {
+      "name": "眉山市",
+      "value": 68348,
+      "url": "https://tjgb.hongheiku.com/djs/70079.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "520100": {
+      "name": "贵阳市",
+      "value": 90995,
+      "url": "https://tjgb.hongheiku.com/djs/70165.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "520400": {
+      "name": "安顺市",
+      "value": 49885,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72274.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "520600": {
+      "name": "铜仁市",
+      "value": 54703,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76972.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "522300": {
+      "name": "黔西南布依族苗族自治州",
+      "value": 51657,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74168.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "522700": {
+      "name": "黔南布依族苗族自治州",
+      "value": 57460,
+      "url": "https://tjgb.hongheiku.com/djs/69181.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "530100": {
+      "name": "昆明市",
+      "value": 98855,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72206.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "530300": {
+      "name": "曲靖市",
+      "value": 67355,
+      "url": "https://tjgb.hongheiku.com/djs/71295.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "530400": {
+      "name": "玉溪市",
+      "value": 118926,
+      "url": "https://tjgb.hongheiku.com/djs/70385.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "530500": {
+      "name": "保山市",
+      "value": 56443,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75878.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "530600": {
+      "name": "昭通市",
+      "value": 43839,
+      "url": "https://tjgb.hongheiku.com/djs/69149.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "530800": {
+      "name": "普洱市",
+      "value": 53936,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72028.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "530900": {
+      "name": "临沧市",
+      "value": 51660,
+      "url": "https://tjgb.hongheiku.com/djs/69646.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "532500": {
+      "name": "红河哈尼族彝族自治州",
+      "value": 72785,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73208.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "532600": {
+      "name": "文山壮族苗族自治州",
+      "value": 48547,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73498.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "532800": {
+      "name": "西双版纳傣族自治州",
+      "value": 69821,
+      "url": "https://tjgb.hongheiku.com/djs/70312.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "532900": {
+      "name": "大理白族自治州",
+      "value": 62678,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72529.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "533100": {
+      "name": "德宏傣族景颇族自治州",
+      "value": 48165,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73182.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "533300": {
+      "name": "怒江傈僳族自治州",
+      "value": 54472,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73865.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "540100": {
+      "name": "拉萨市",
+      "value": 124018,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71274.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "540200": {
+      "name": "日喀则市",
+      "value": 62348.3,
+      "url": "https://tjgb.hongheiku.com/djs/70012.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "540500": {
+      "name": "山南市",
+      "value": 91975,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71854.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "610300": {
+      "name": "宝鸡市",
+      "value": 81890,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73529.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "610400": {
+      "name": "咸阳市",
+      "value": 76482,
+      "url": "https://tjgb.hongheiku.com/djs/69662.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "610500": {
+      "name": "渭南市",
+      "value": 48956,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72250.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "610800": {
+      "name": "榆林市",
+      "value": 207849,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74748.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "610900": {
+      "name": "安康市",
+      "value": 48786,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72641.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "620100": {
+      "name": "兰州市",
+      "value": 87841,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76063.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "620200": {
+      "name": "嘉峪关市",
+      "value": 123907,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73207.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "620300": {
+      "name": "金昌市",
+      "value": 154561,
+      "url": "https://tjgb.hongheiku.com/djs/76920.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "620400": {
+      "name": "白银市",
+      "value": 53655,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72970.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "620500": {
+      "name": "天水市",
+      "value": 34100,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76046.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "620700": {
+      "name": "张掖市",
+      "value": 67033,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73062.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "620900": {
+      "name": "酒泉市",
+      "value": 105652,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76062.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "621100": {
+      "name": "定西市",
+      "value": 32226,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76052.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "621200": {
+      "name": "陇南市",
+      "value": 30868,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73272.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "622900": {
+      "name": "临夏回族自治州",
+      "value": 26209,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73620.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "623000": {
+      "name": "甘南藏族自治州",
+      "value": 41304,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/76047.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "630200": {
+      "name": "海东市",
+      "value": 46572,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73303.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "632200": {
+      "name": "海北藏族自治州",
+      "value": 47308,
+      "url": "https://tjgb.hongheiku.com/djs/70595.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "632600": {
+      "name": "果洛藏族自治州",
+      "value": 32679,
+      "url": "https://tjgb.hongheiku.com/djs/68868.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "640100": {
+      "name": "银川市",
+      "value": 103579,
+      "url": "https://tjgb.hongheiku.com/djs/69491.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "640300": {
+      "name": "吴忠市",
+      "value": 67871,
+      "url": "https://tjgb.hongheiku.com/djs/69993.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "640400": {
+      "name": "固原市",
+      "value": 42915,
+      "url": "https://tjgb.hongheiku.com/djs/71360.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "650100": {
+      "name": "乌鲁木齐市",
+      "value": 112485,
+      "url": "https://tjgb.hongheiku.com/djs/69110.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "650400": {
+      "name": "吐鲁番市",
+      "value": 95463,
+      "url": "https://tjgb.hongheiku.com/djs/69147.html",
+      "note": "2025年统计公报人均地区生产总值"
+    },
+    "650500": {
+      "name": "哈密市",
+      "value": 172160,
+      "url": "https://tjgb.hongheiku.com/djs/69987.html",
+      "note": "2025年统计公报人均地区生产总值"
+    }
+  },
+  "income": {
+    "620400": {
+      "name": "白银市",
+      "value": 34271.8,
+      "estimated": true,
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72970.html",
+      "note": "公报城镇 44040 元、农村 15700 元，按城镇化率 61.33% 加权，×1.036 口径校准；估算值"
+    }
+  }
+}

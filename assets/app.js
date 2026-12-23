@@ -127,7 +127,7 @@
       chartTitle: '人均 GDP 轨迹',
       chartHint: '悬停任意城市即可加入对比；点击锁定，最多 6 条。黑线为当年样本中位数。',
       rankTitle: '当年人均 GDP', legendName: '人均 GDP（元）', bigUnit: '元',
-      span: [YEARS.indexOf(2001), YEARS.indexOf(2024)],
+      span: [YEARS.indexOf(2001), END],
     },
     income: {
       name: '人均可支配收入', short: '收入', level: true, unit: '元/人',
@@ -495,7 +495,7 @@
     let cells;
     if (!meta.level) {
       cells = [
-        ['年份', YEARS[S.k], S.k === END ? '2025 为初核值，仅 263 城' : '口径：名义增速'],
+        ['年份', YEARS[S.k], S.k === END ? '2025 为初核值，部分为统计公报补录' : '口径：名义增速'],
         ['覆盖', stats.n + ' / ' + CITIES.length, '占全部地级单元 ' + Math.round(stats.n / CITIES.length * 100) + '%'],
         ['中位增速', med == null ? '—' : pct(med), S.win > 1 ? S.win + ' 年复合 · ' + YEARS[w0] + '–' + YEARS[S.k] : '当年中位数'],
         ['最快', mx ? pct(mx.g) : '—', mx ? mx.c.n + ' · ' + mx.c.p : ''],
@@ -595,11 +595,15 @@
           ? '<div class="row"><span>数据覆盖率</span><b>' + Math.round(m.n / CITIES.length * 100) + '%</b></div>'
           : '<div class="row"><span>样本合计 GDP</span><b>' + gdpText(m.sum) + '</b></div>',
       ].join('');
+      const supp = D.supplement || {};
+      const suppFoot = S.k === YEARS.length - 1 && (METRIC === 'growth' || METRIC === 'gdp' || METRIC === 'pgdp')
+        ? '<div class="src">2025 年补录：GDP ' + (supp.gdp || 0) + ' 城 · 人均 GDP ' + (supp.pgdp || 0) + ' 城；仅采用各市统计公报可核验值，不插值、不回推。</div>'
+        : '';
       const foot = METRIC === 'price'
         ? '<div class="src">口径：年度二手房均价（当年价，观察值 2011–2024，不插值、不回推）。来源：' + houseLink() + '</div>'
         : METRIC === 'ratio'
           ? '<div class="src">口径：100㎡ × 当年二手房均价 ÷ 当年全体居民人均可支配收入（人均口径，不是官方发布口径）；缺失不补。</div>'
-          : '';
+          : suppFoot;
       el.innerHTML = '<div class="cn">' + YEARS[S.k] + ' 年的中国城市</div>' +
         '<div class="cp">' + meta.name + ' · 把鼠标移到地图上，或点右侧排行里的城市</div>' +
         '<div class="rows">' + rows + '</div>' + foot;
@@ -643,7 +647,11 @@
     const refUrl = INCOME.refs && INCOME.refs[info.ref];
     const refLabel = refUrl && refUrl.indexOf('datayicai') >= 0 ? '第一财经城市数据库' : '统计公报原文';
     let src = '';
-    if (METRIC === 'income' && incv != null) {
+    if ((METRIC === 'growth' || METRIC === 'gdp' || METRIC === 'pgdp') && S.k === YEARS.length - 1) {
+      const suppUrl = c.s && (METRIC === 'pgdp' ? c.s.pgdp : c.s.gdp);
+      if (suppUrl) src = '<div class="src">2025 年数据由统计公报补充 · <a href="' + suppUrl + '" target="_blank" rel="noopener">查看公报原文</a></div>';
+    }
+    if (!src && METRIC === 'income' && incv != null) {
       src = '<div class="src">来源：' + (refUrl
         ? '<a href="' + refUrl + '" target="_blank" rel="noopener">' + refLabel + '</a>'
         : '各市统计公报') + (incomeNote(id, k) ? ' · ' + incomeNote(id, k) : '') + '</div>';
