@@ -46,15 +46,15 @@
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path id="playicon" d="M8 5v14l11-7z"/></svg>
     </button>
     <div class="yearbox">
-      <div id="yearbig" class="yearbig">2000</div>
-      <div class="yearhint" id="yearhint">219 个城市有数据</div>
+      <div id="yearbig" class="yearbig">2025</div>
+      <div class="yearhint" id="yearhint">298 个城市有数据（2023–2025 复合）</div>
     </div>
     <div class="sliderwrap">
-      <input id="slider" type="range" min="0" max="30" step="1" value="5" aria-label="年份">
+      <input id="slider" type="range" min="5" max="35" step="1" value="35" aria-label="年份">
       <div class="ticks" id="ticks"></div>
     </div>
     <div class="winctl">
-      <div class="winhd">窗口 <b id="winN">3</b> 年<span id="winrange">2022–2024 · 复合</span></div>
+      <div class="winhd">窗口 <b id="winN">3</b> 年<span id="winrange">2023–2025 · 复合</span></div>
       <input id="win" type="range" min="1" max="10" step="1" value="3" aria-label="滑动窗口年数">
     </div>
     <label class="switch zeroctl"><input type="checkbox" id="zero"><span>以 0 为中点</span></label>
@@ -67,10 +67,10 @@
   <section class="mapwrap">
     <svg id="map" viewBox="0 0 1000 780" role="img" aria-label="中国地级市经济指标地图"></svg>
     <div class="legend" id="legend">
-      <div class="lg-title" id="lgtitle">2024 年名义增速</div>
+      <div class="lg-title" id="lgtitle">2025 年 3 年复合增速</div>
       <svg id="lgbar" viewBox="0 0 240 12" preserveAspectRatio="none"></svg>
       <div class="lg-scale"><span id="lgleft">0%</span><span id="lgright">10%</span></div>
-      <div class="lg-note" id="lgnote">中点 = 当年 293 城增速中位数 5.2%</div>
+      <div class="lg-note" id="lgnote">中点 4.7%（= 当年 298 城中位数，半幅自适应）</div>
       <div class="lg-nodata"><i></i>阿里地区、三沙市：无公开年度序列</div>
     </div>
     <div class="tip" id="tip" hidden></div>
@@ -189,6 +189,6 @@
 <script src="data/house.js?v=1"></script>
 <script src="data/y2026.js?v=1"></script>
 <script src="data/geo.js?v=14"></script>
-<script src="assets/app.js?v=20"></script>
+<script src="assets/app.js?v=21"></script>
 </body>
 </html>
