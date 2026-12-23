@@ -183,7 +183,7 @@ const payload = {
     file: 'build/supplement_2025.json',
     gdp: suppGdp + (suppByYear[2025]?.gdp || 0),
     pgdp: suppPgdp + (suppByYear[2025]?.pgdp || 0),
-    pgdpEstimated: suppByYear[2025]?.pgdpEstimated || 0,
+    pgdpEstimated: cities.filter(c => c.pg[K2025] != null && (c.pgEst || []).includes(2025)).length,
     byYear: { 2024: { gdp: suppByYear[2024]?.gdp || 0, pgdp: suppByYear[2024]?.pgdp || 0, pgdpEstimated: suppByYear[2024]?.pgdpEstimated || 0 }, 2025: suppByYear[2025] || { gdp: 0, pgdp: 0, pgdpEstimated: 0 } },
     panelSource: PANEL_SOURCE,
     note: '只补原文/面板可核验值，仅填空值、不覆盖已有历史值；estimated=true 的 pgdp 按当年 GDP÷年末常住人口推算。不插值、不回推。',

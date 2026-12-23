@@ -184,6 +184,13 @@
       "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73147.html",
       "note": "2025年统计公报（PDF）人均地区生产总值；原文：“全市人均生产总值74030元”"
     },
+    "131100": {
+      "name": "衡水市",
+      "value": 44418,
+      "url": "http://www.hspeace.gov.cn/system/2026/01/30/030374468.shtml",
+      "note": "按2025年GDP 2011.8亿元 ÷ 2025年常住人口4529223人推算；人口来源：http://www.hengshui.gov.cn/col/col13/index.html",
+      "estimated": true
+    },
     "140200": {
       "name": "大同市",
       "value": 59554,
