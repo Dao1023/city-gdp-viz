@@ -108,6 +108,12 @@
   };
   const houseArr = new Map(Object.entries(HOUSE.cities || {}).map(([id, o]) => [id, o.v || []]));
   const ratioArr = new Map(Object.entries(HOUSE.cities || {}).map(([id, o]) => [id, o.ratio || []]));
+  const NEWHOUSE = window.NEWHOUSE || {
+    cities: {}, coverage: {}, area: 100, range: [2024, 2025], ratioRange: [2024, 2025],
+    sourceUrl: '', sourceName: '各市统计公报新房销售均价',
+  };
+  const newHouseArr = new Map(Object.entries(NEWHOUSE.cities || {}).map(([id, o]) => [id, o.v || []]));
+  const newRatioArr = new Map(Object.entries(NEWHOUSE.cities || {}).map(([id, o]) => [id, o.ratio || []]));
   const METRICS = {
     growth: {
       name: 'GDP 增速', short: '增速', level: false, chartTitle: '增速轨迹',
@@ -150,8 +156,22 @@
       rankTitle: '当年房价收入比', legendName: '房价收入比（年）', bigUnit: '年 · 100㎡',
       span: [YEARS.indexOf(2016), YEARS.indexOf(2024)],
     },
+    newhouse: {
+      name: '新房均价（官方公报）', short: '新房均价', level: true, unit: '元/㎡',
+      chartTitle: '新房均价轨迹（官方公报）',
+      chartHint: '悬停任意城市即可加入对比；点击锁定，最多 6 条。黑线为当年样本中位数；仅 2024–2025 年官方统计公报的新建商品房均价（非二手房）。',
+      rankTitle: '当年新房均价', legendName: '新房均价 · 官方公报（元/㎡）', bigUnit: '元/㎡ · 新房',
+      span: [YEARS.indexOf(2024), YEARS.indexOf(2025)],
+    },
+    newratio: {
+      name: '新房房价收入比（官方公报）', short: '新房房价收入比', level: true, unit: '年',
+      chartTitle: '新房房价收入比轨迹（官方公报）',
+      chartHint: '悬停任意城市即可加入对比；点击锁定，最多 6 条。黑线为当年样本中位数；100㎡ × 新房均价 ÷ 当年人均可支配收入，与二手房房价收入比不可比。',
+      rankTitle: '当年新房房价收入比', legendName: '新房房价收入比（年）', bigUnit: '年 · 100㎡ · 新房',
+      span: [YEARS.indexOf(2024), YEARS.indexOf(2025)],
+    },
   };
-  const METRIC_ORDER = ['growth', 'gdp', 'pgdp', 'income', 'price', 'ratio'];
+  const METRIC_ORDER = ['growth', 'gdp', 'pgdp', 'income', 'price', 'ratio', 'newhouse', 'newratio'];
   let METRIC = 'growth';
   const metricMeta = () => METRICS[METRIC];
   const isLevel = () => metricMeta().level;
@@ -162,45 +182,47 @@
     if (METRIC === 'pgdp') return (pgArr.get(id) || [])[k];
     if (METRIC === 'income') return (incomeArr.get(id) || [])[k];
     if (METRIC === 'price') return (houseArr.get(id) || [])[k];
-    return (ratioArr.get(id) || [])[k];
+    if (METRIC === 'ratio') return (ratioArr.get(id) || [])[k];
+    if (METRIC === 'newhouse') return (newHouseArr.get(id) || [])[k];
+    return (newRatioArr.get(id) || [])[k];
   }
   const fmtInt = v => Math.round(v).toLocaleString('zh-CN');
   function fmtValue(v) {
     if (v == null) return '—';
     if (METRIC === 'growth') return pct(v);
     if (METRIC === 'gdp') return gdpText(v);
-    if (METRIC === 'price') return fmtInt(v) + ' 元/㎡';
-    if (METRIC === 'ratio') return v.toFixed(1) + ' 年';
+    if (METRIC === 'price' || METRIC === 'newhouse') return fmtInt(v) + ' 元/㎡';
+    if (METRIC === 'ratio' || METRIC === 'newratio') return v.toFixed(1) + ' 年';
     return fmtInt(v) + ' 元';
   }
   function fmtShort(v) {
     if (v == null) return '—';
     if (METRIC === 'growth') return pct0(v);
     if (METRIC === 'gdp') return gdpText(v).replace(' ', '');
-    if (METRIC === 'price') return v >= 10000 ? (v / 10000).toFixed(1) + '万' : fmtInt(v);
-    if (METRIC === 'ratio') return v.toFixed(1) + '年';
+    if (METRIC === 'price' || METRIC === 'newhouse') return v >= 10000 ? (v / 10000).toFixed(1) + '万' : fmtInt(v);
+    if (METRIC === 'ratio' || METRIC === 'newratio') return v.toFixed(1) + '年';
     return v >= 10000 ? (v / 10000).toFixed(1) + '万' : fmtInt(v);
   }
   function fmtLegend(v) {
     if (v == null) return '—';
     if (METRIC === 'growth') return pct0(v);
     if (METRIC === 'gdp') return gdpText(v).replace(' ', '');
-    if (METRIC === 'price') return fmtInt(v);
-    if (METRIC === 'ratio') return v.toFixed(1);
+    if (METRIC === 'price' || METRIC === 'newhouse') return fmtInt(v);
+    if (METRIC === 'ratio' || METRIC === 'newratio') return v.toFixed(1);
     return fmtInt(v);
   }
   function fmtBig(v) {
     if (v == null) return '—';
     if (METRIC === 'growth') return pct(v);
-    if (METRIC === 'price') return fmtInt(v);
-    if (METRIC === 'ratio') return v.toFixed(1);
+    if (METRIC === 'price' || METRIC === 'newhouse') return fmtInt(v);
+    if (METRIC === 'ratio' || METRIC === 'newratio') return v.toFixed(1);
     return fmtInt(v);
   }
   function fmtAxis(v) {
     if (METRIC === 'growth') return Math.round(v * 100) + '%';
     if (METRIC === 'gdp') return v >= 10000 ? (v / 10000).toFixed(v % 10000 === 0 ? 0 : 1) + ' 万亿' : Math.round(v) + ' 亿';
-    if (METRIC === 'price') return v >= 10000 ? (v / 10000).toFixed(v % 10000 === 0 ? 0 : 1) + ' 万' : Math.round(v).toString();
-    if (METRIC === 'ratio') return (Math.round(v * 10) / 10) + ' 年';
+    if (METRIC === 'price' || METRIC === 'newhouse') return v >= 10000 ? (v / 10000).toFixed(v % 10000 === 0 ? 0 : 1) + ' 万' : Math.round(v).toString();
+    if (METRIC === 'ratio' || METRIC === 'newratio') return (Math.round(v * 10) / 10) + ' 年';
     return v >= 10000 ? (v / 10000).toFixed(1) + ' 万' : fmtInt(v);
   }
   function incomeInfo(id, k) {
@@ -225,6 +247,23 @@
     return HOUSE.sourceUrl
       ? '<a href="' + HOUSE.sourceUrl + '" target="_blank" rel="noopener">' + label + '</a>'
       : label;
+  }
+  function newHouseRec(id, k) {
+    const o = NEWHOUSE.cities && NEWHOUSE.cities[id];
+    return o && o.rec ? o.rec[YEARS[k]] || null : null;
+  }
+  function newHouseBasisLabel(rec) {
+    return rec && rec.basis === 'reported_direct' ? '公报直接报告' : '销售额÷销售面积推算';
+  }
+  function newHouseScopeLabel(rec) {
+    return rec && rec.scope === 'commodity_residential'
+      ? '新建商品住宅口径'
+      : '新建商品房全口径（含住宅、办公、商业）';
+  }
+  function newHouseLink(rec, year) {
+    if (!rec || !rec.url) return NEWHOUSE.sourceName || '各市统计公报';
+    return '<a href="' + rec.url + '" target="_blank" rel="noopener">' +
+      (rec.publisher || '市统计局') + ' ' + year + ' 年统计公报</a>';
   }
 
   /* ---------- 色阶（两端可配置） ---------- */
@@ -418,8 +457,11 @@
       const span = S.win > 1 ? YEARS[Math.max(0, k - S.win + 1)] + '–' + YEARS[k] + ' 复合' : YEARS[k] + ' 年';
       sub = span + ' · GDP ' + gdpText(c.v[k]);
     } else {
+      const rec = newHouseRec(id, k);
       const note = METRIC === 'income' ? incomeNote(id, k)
         : METRIC === 'ratio' ? '100㎡ 总价 ÷ 年人均收入'
+          : METRIC === 'newhouse' ? '新建商品房均价（非二手房） · ' + (rec ? newHouseBasisLabel(rec) : '')
+            : METRIC === 'newratio' ? '100㎡ × 新房均价 ÷ 年人均收入 · 与二手房不可比'
           : METRIC === 'pgdp' && isPgEstimate(c, YEARS[k]) ? '按 GDP÷常住人口推算' : '';
       sub = YEARS[k] + ' 年 · ' + metricMeta().name + (note ? ' · ' + note : '');
     }
@@ -514,6 +556,8 @@
       const yearSub = METRIC === 'income' ? '全体居民 · 当年价'
         : METRIC === 'price' ? '年度二手房均价 · 当年价'
           : METRIC === 'ratio' ? '100㎡ 总价 ÷ 年人均收入'
+            : METRIC === 'newhouse' ? '官方公报 · 新建商品房均价（非二手房）'
+              : METRIC === 'newratio' ? '100㎡ × 新房均价 ÷ 年人均收入'
             : '当年价 · ' + meta.unit;
       cells = [
         ['年份', YEARS[S.k], yearSub],
@@ -547,14 +591,18 @@
       const label = METRIC === 'growth'
         ? '阿里地区、三沙市：无公开年度序列'
         : METRIC === 'pgdp'
-          ? (S.k > YEARS.indexOf(2024) ? '2025 年暂无数据 · 灰色为缺数据' : '灰色为当年无数据')
+          ? '灰色为当年无数据'
           : METRIC === 'income'
             ? '灰色：当年未发布或未覆盖（' + YEARS[S.k] + ' 年 ' + stats.n + ' 城）'
             : METRIC === 'price'
               ? '灰色：当年无观测（' + YEARS[S.k] + ' 年 ' + stats.n + ' 城）'
-              : METRIC === 'ratio'
+            : METRIC === 'ratio'
                 ? '灰色：当年缺房价或收入（' + YEARS[S.k] + ' 年 ' + stats.n + ' 城）'
-                : '灰色为当年无数据';
+                : METRIC === 'newhouse'
+                  ? '灰色：当年无官方公报样本（' + YEARS[S.k] + ' 年 ' + stats.n + ' 城）'
+                  : METRIC === 'newratio'
+                    ? '灰色：当年缺新房均价或收入（' + YEARS[S.k] + ' 年 ' + stats.n + ' 城）'
+                    : '灰色为当年无数据';
       nodata.innerHTML = '<i></i>' + label;
     }
   }
@@ -618,7 +666,11 @@
         ? '<div class="src">口径：年度二手房均价（当年价，观察值 2011–2024，不插值、不回推）。来源：' + houseLink() + '</div>'
         : METRIC === 'ratio'
           ? '<div class="src">口径：100㎡ × 当年二手房均价 ÷ 当年全体居民人均可支配收入（人均口径，不是官方发布口径）；缺失不补。</div>'
-          : suppFoot;
+          : METRIC === 'newhouse'
+            ? '<div class="src">口径：官方统计公报的新建商品房均价（非二手房；全口径含住宅、办公、商业，仅萍乡 2025 为商品住宅口径；147 条中 144 条为销售额÷销售面积推算、3 条为直接报告）。来源：各市统计公报，逐城原文见选中城市卡片；2024 年 76 城、2025 年 71 城。</div>'
+            : METRIC === 'newratio'
+              ? '<div class="src">口径：100㎡ × 当年新房均价 ÷ 当年全体居民人均可支配收入（人均口径，不是官方发布口径；与二手房房价收入比不可比）。仅新房均价与收入均有值才计算；缺失不补。</div>'
+              : suppFoot;
       el.innerHTML = '<div class="cn">' + YEARS[S.k] + ' 年的中国城市</div>' +
         '<div class="cp">' + meta.name + ' · 把鼠标移到地图上，或点右侧排行里的城市</div>' +
         '<div class="rows">' + rows + '</div>' + foot;
@@ -630,6 +682,9 @@
     const incv = (incomeArr.get(id) || [])[k];
     const pricev = (houseArr.get(id) || [])[k];
     const ratiov = (ratioArr.get(id) || [])[k];
+    const nhv = (newHouseArr.get(id) || [])[k];
+    const nhr = newHouseRec(id, k);
+    const nrat = (newRatioArr.get(id) || [])[k];
     const info = incomeInfo(id, k);
     const rank = stats.rows.findIndex(r => r.c.i === id) + 1;
     const gdpRows = CITIES.filter(x => x.v[k] != null).sort((a, b) => b.v[k] - a.v[k]);
@@ -657,6 +712,14 @@
         (METRIC === 'ratio'
           ? '<div class="row"><span>二手房均价</span><b>' + (pricev == null ? '—' : fmtInt(pricev) + ' 元/㎡') + '</b></div>' +
             '<div class="row"><span>100㎡ 总价</span><b>' + (pricev == null ? '—' : (pricev / 100).toFixed(1) + ' 万元') + '</b></div>'
+          : '') +
+        (METRIC === 'newhouse'
+          ? '<div class="row"><span>新房房价收入比（100㎡）</span><b>' + (nrat == null ? '—' : nrat.toFixed(1) + ' 年') + '</b></div>' +
+            '<div class="row"><span>100㎡ 总价（新房）</span><b>' + (nhv == null ? '—' : (nhv / 100).toFixed(1) + ' 万元') + '</b></div>'
+          : '') +
+        (METRIC === 'newratio'
+          ? '<div class="row"><span>新房均价</span><b>' + (nhv == null ? '—' : fmtInt(nhv) + ' 元/㎡') + '</b></div>' +
+            '<div class="row"><span>100㎡ 总价（新房）</span><b>' + (nhv == null ? '—' : (nhv / 100).toFixed(1) + ' 万元') + '</b></div>'
           : '');
     }
     const refUrl = INCOME.refs && INCOME.refs[info.ref];
@@ -682,6 +745,19 @@
       src = '<div class="src">来源：' + houseLink() + '</div>';
     } else if (METRIC === 'ratio') {
       src = '<div class="src">口径：100㎡ × 当年二手房均价 ÷ 当年全体居民人均可支配收入（人均口径，未按户均人口/套均面积折算；不是官方发布口径）。<br>房价：' + houseLink();
+      if (incv != null) {
+        src += ' · 收入：' + (refUrl
+          ? '<a href="' + refUrl + '" target="_blank" rel="noopener">' + refLabel + '</a>'
+          : '各市统计公报') + (incomeNote(id, k) ? '（' + incomeNote(id, k) + '）' : '');
+      }
+      src += '</div>';
+    } else if (METRIC === 'newhouse') {
+      src = '<div class="src">口径：新建商品房均价（非二手房；' + (nhr ? newHouseScopeLabel(nhr) : '官方公报口径') + '）' +
+        (nhr ? ' · ' + newHouseBasisLabel(nhr) : '') + '。<br>来源：' +
+        newHouseLink(nhr, YEARS[k]) + (nhr && nhr.retrieved ? ' · 抓取 ' + nhr.retrieved : '') + '</div>';
+    } else if (METRIC === 'newratio') {
+      src = '<div class="src">口径：100㎡ × 当年新房均价 ÷ 当年全体居民人均可支配收入（人均口径，未按户均人口/套均面积折算；不是官方发布口径；与二手房房价收入比不可比）。<br>新房：' +
+        (nhr ? newHouseLink(nhr, YEARS[k]) + ' · ' + newHouseBasisLabel(nhr) + ' · ' + newHouseScopeLabel(nhr) : '当年无官方公报样本');
       if (incv != null) {
         src += ' · 收入：' + (refUrl
           ? '<a href="' + refUrl + '" target="_blank" rel="noopener">' + refLabel + '</a>'
@@ -818,7 +894,7 @@
     // x 轴
     const span = K1 - K0 + 1;
     for (let k = K0; k <= K1; k++) {
-      const on = span <= 26 ? ((YEARS[k] - YEARS[K0]) % 2 === 0) : ((YEARS[k] - YEARS[K0]) % 5 === 0);
+      const on = span <= 3 ? true : span <= 26 ? ((YEARS[k] - YEARS[K0]) % 2 === 0) : ((YEARS[k] - YEARS[K0]) % 5 === 0);
       if (!on) continue;
       const x = xs(k);
       chart.appendChild(svgEl('line', { x1: x, x2: x, y1: y0, y2: y1, stroke: '#f4f4f4' }));
@@ -1107,18 +1183,19 @@
 
   function sliderUnit() {
     return METRIC === 'growth' ? '%' : METRIC === 'gdp' ? '亿元'
-      : METRIC === 'price' ? '元/㎡' : METRIC === 'ratio' ? '年' : '元';
+      : METRIC === 'price' || METRIC === 'newhouse' ? '元/㎡'
+        : METRIC === 'ratio' || METRIC === 'newratio' ? '年' : '元';
   }
   function fmtCfgValue(v) {
     if (v == null || !isFinite(v)) return '—';
     if (METRIC === 'growth') return (v * 100).toFixed(1);
-    if (METRIC === 'ratio') return v.toFixed(1);
+    if (METRIC === 'ratio' || METRIC === 'newratio') return v.toFixed(1);
     return Math.round(v).toLocaleString('zh-CN');
   }
   function cfgStep(dom) {
     const span = dom.hi - dom.lo;
     if (METRIC === 'growth') return Math.max(0.0005, span / 100);
-    if (METRIC === 'ratio') return Math.max(0.1, Math.round(span / 100 * 10) / 10);
+    if (METRIC === 'ratio' || METRIC === 'newratio') return Math.max(0.1, Math.round(span / 100 * 10) / 10);
     return Math.max(1, Math.round(span / 100));
   }
   // 拖动条的域：覆盖当年数据 min–max、自动色阶与已有自定义值；同一指标/年份内只扩不缩，

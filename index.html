@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>中国城市经济地图 · GDP、收入、房价与房价收入比（1995–2025）</title>
-<meta name="description" content="335 个地级单元 1995–2025 年 GDP 增速、GDP 总量、人均 GDP、人均可支配收入、房价与房价收入比的逐年地图与折线图，数据来自 CEIC 汇编面板、各地统计公报与公开房价统计快照。">
-<meta property="og:title" content="中国城市经济地图 1995–2025 · GDP、收入、房价与房价收入比">
-<meta property="og:description" content="335 个地级单元逐年经济指标地图与对比折线：增速、总量、人均 GDP、人均可支配收入、房价、房价收入比。">
+<title>中国城市经济地图 · GDP、收入、房价与新房均价（1995–2025）</title>
+<meta name="description" content="335 个地级单元 1995–2025 年 GDP 增速、GDP 总量、人均 GDP、人均可支配收入、二手房房价、新房均价与房价收入比的逐年地图与折线图；数据来自 CEIC 汇编面板、各地统计公报与公开统计快照。">
+<meta property="og:title" content="中国城市经济地图 1995–2025 · GDP、收入、房价与新房均价">
+<meta property="og:description" content="335 个地级单元逐年经济指标地图与对比折线：增速、总量、人均 GDP、人均可支配收入、二手房房价、新房均价、两类房价收入比。">
 <link rel="stylesheet" href="assets/style.css?v=13">
 </head>
 <body>
@@ -15,10 +15,10 @@
   <div class="hd-in">
     <p class="kicker">数据可视化 · 1995–2025</p>
     <h1>中国城市经济地图</h1>
-    <p class="dek">335 个地级及以上单元，看增速、总量、人均 GDP、人均可支配收入、房价与房价收入比。地图颜色一律按<strong>当年全国中位数</strong>分色，
-      越红越高于典型城市；顶部按钮切换指标，同一把尺子贯穿全部图层。房价收入比按 <strong>100㎡ 总价 ÷ 当年人均可支配收入</strong>计算，单位为年。</p>
+    <p class="dek">335 个地级及以上单元，看增速、总量、人均 GDP、人均可支配收入、二手房房价、官方公报新房均价与两类房价收入比。地图颜色一律按<strong>当年全国中位数</strong>分色，
+      越红越高于典型城市；顶部按钮切换指标，同一把尺子贯穿全部图层。房价收入比按 <strong>100㎡ 总价 ÷ 当年人均可支配收入</strong>计算，单位为年；新房与二手房口径严格分开。</p>
     <div class="hd-meta">
-      <span>数据：各地统计局 / CEIC 汇编，经 <code>dachuang</code> 整理；2025 年部分 GDP、人均 GDP 与收入由各市统计公报及第一财经城市研究所 337 城宏观面板补充，部分人均 GDP 按 GDP÷年末常住人口推算；收入来自第一财经城市研究所面板与各市统计公报；二手房均价来自 Lucewood 公开快照（原始汇编：聚汇数据）</span>
+      <span>数据：各地统计局 / CEIC 汇编，经 <code>dachuang</code> 整理；2025 年部分 GDP、人均 GDP 与收入由各市统计公报及第一财经城市研究所 337 城宏观面板补充，部分人均 GDP 按 GDP÷年末常住人口推算；收入来自第一财经城市研究所面板与各市统计公报；二手房均价来自 Lucewood 公开快照（原始汇编：聚汇数据）；新房均价来自 2024–2025 年各市统计公报（红黑统计公报库转载）</span>
       <span>边界：阿里 DataV</span>
       <span>仅供研究，不得商用</span>
     </div>
@@ -35,6 +35,8 @@
       <button class="metricbtn" data-metric="income" aria-pressed="false">人均可支配收入</button>
       <button class="metricbtn" data-metric="price" aria-pressed="false">房价</button>
       <button class="metricbtn" data-metric="ratio" aria-pressed="false">房价收入比</button>
+      <button class="metricbtn" data-metric="newhouse" aria-pressed="false">新房均价</button>
+      <button class="metricbtn" data-metric="newratio" aria-pressed="false">新房房价收入比</button>
     </div>
     <span class="metric-note">同一套红蓝中位色阶 · 缺口不补</span>
   </div>
@@ -147,7 +149,7 @@
   <ul>
     <li><strong>名义增速</strong>：当年价 GDP 相对上一年的变化率，包含价格因素。官方发布的“实际增速”为不变价，
       地级市层面没有全国统一的可机读面板，故本图一律使用名义增速，<em>不要</em>与新闻里的 5% 直接对比。</li>
-    <li><strong>指标切换</strong>：顶部六个按钮切换 GDP 增速、GDP 总量、人均 GDP、人均可支配收入、房价与房价收入比。六个指标共用同一套
+    <li><strong>指标切换</strong>：顶部八个按钮切换 GDP 增速、GDP 总量、人均 GDP、人均可支配收入、二手房房价、二手房房价收入比、新房均价与新房房价收入比。八个指标共用同一套
       红蓝中位色阶，颜色只表达“相对同年典型城市”，不是绝对高低；水平指标以当年中位数为色彩中点，
       “窗口”和“以 0 为中点”只对增速有效。切换指标时，年份会自动落到该指标最近的有数据年份；“配色”面板里拖动低 / 中 / 高三个把手即可自定义色阶。</li>
     <li><strong>普查修订年</strong>：2004（第一次经济普查）、2015–2016（辽宁挤水分）、2019（第四次经济普查）
@@ -183,6 +185,12 @@
       即一个人在零消费假设下买 100㎡ 住房所需年数。100㎡ 是统一的可负担性假设，按人均可支配收入计算，<strong>未按家庭户规模或套均面积折算</strong>，
       不是官方发布口径。仅房价与收入都有数据的 2016–2024 年计算，各年覆盖 187–236 / 335 城；收入可能为公报直报，也可能为已标注的城乡加权估算，
       估算口径会传递到比值。任一项缺失则比值留空，不补。</li>
+    <li><strong>新房均价（官方公报）</strong>：2024–2025 年各市《国民经济和社会发展统计公报》中的<strong>新建商品房销售均价</strong>（元/㎡，当年价；非二手房、非挂牌价）。
+      147 条中 144 条由“销售额 ÷ 销售面积”推算、3 条为公报直接报告；仅萍乡 2025 为新建商品住宅口径，其余为新建商品房全口径（含住宅、办公、商业）。
+      2024 年 76 城、2025 年 71 城；该层与二手房图层口径不同，不能拼成同一序列或直接比较。</li>
+    <li><strong>新房房价收入比（官方公报）</strong>：口径为 <strong>100㎡ × 当年新房均价（元/㎡） ÷ 当年全体居民人均可支配收入（元/年）</strong>，单位“年”。
+      仅当年新房均价与收入均有值才计算（2024 年 73 城、2025 年 69 城）；100㎡ 与人均口径均为统一假设，不是官方发布口径。该比值使用官方公报新房均价，
+      与二手房房价收入比<strong>不可比</strong>；收入可能为估算，估算口径同样会传递到比值。</li>
     <li><strong>已知口径切换</strong>：阿克苏地区 2016 年水平值由"全口径含石油作业区"改为"含一师不含石油"
       （1199.9 → 792.7 亿元），该年增速按缺失处理，不参与排行与折线。</li>
   </ul>
@@ -191,8 +199,9 @@
 <script src="data/cities.js?v=17"></script>
 <script src="data/income.js?v=4"></script>
 <script src="data/house.js?v=1"></script>
+<script src="data/newhouse.js?v=1"></script>
 <script src="data/y2026.js?v=1"></script>
 <script src="data/geo.js?v=14"></script>
-<script src="assets/app.js?v=23"></script>
+<script src="assets/app.js?v=25"></script>
 </body>
 </html>
